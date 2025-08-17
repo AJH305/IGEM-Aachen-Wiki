@@ -1,0 +1,41 @@
+<header
+    <title Dr. Susanne Heim>
+    <subtitle Historian – Specialized Research on Rubber production in Nazi Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/social/resize-social-header-1.webp>
+    <parent /human-practices/social>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/heim/susanne-heim-videocall-all.webp> <width 20>>
+
+
+<section Reason for Contact>
+We were very happy that we had the chance to interview Dr. Susanne Heim, the expert that unveiled She worked together with <l <path /human-practices/challenges/pruefer> <content Prof. Dr. Dirk Prüfer>> to reflect upon the moral aspects of dandelion research. Thus, we wanted to highlight the social responsibility scientists have.
+
+
+<section Most Significant Points>
+
+<subsection Interdisciplinary Approach>
+Dr. Heim highlighted the importance of integrating knowledge from different fields and thinking creatively, even though researchers in the natural science may not always be trained for humanitarian research. Interdisciplinary collaboration is essential for addressing complex issues.
+
+
+<subsection Ethical Reflection>
+Dr. Heim highlighted the importance for researchers to reflect on ethical aspects. Thus, Susanne Heim embraced this out of her personal experience when she as a trained historian, was involved in workshops about historical dimensions of scientific research for scientists at the Max-Planck-Institute.
+
+
+<subsection Outreach to the Place of Origin>
+Among the important aspects Dr. Susanne Heim tries to incorporate in her advice for scientist to engage with the country of origin of the plant, Taraxacum kok-saghyz, in this case Kazakhstan. Incorporating diverse perspectives and giving back to the source country if the research is successful are vital considerations. Thus, we talked to <l <path /human-practices/history/magzieva> <content Kamila and Sulushash Magzieva>> from the NGO KZ Rubber in Kasachstan.
+
+"It would be highly interesting if you would have contact with Kazakhstan and let people there have their say in your research. I think it would be great to combine your project in a more diverse way and place it in a global context and not just work in the lab with them. Instead, question: where does the plant actually come from? Who has used it so far? What are the alternatives and what are the consequences of this use?"
+
+These insights have significantly shaped our approach to the project and our interactions with stakeholders.
+
+
+<section Inclusion in Our Project>
+Dr. Susanne Heim showed us the importance of being responsible scientists that are aware of the consequences their research might cause. We took this advice to heart and tried to include into our projects different perspectives and aspects. For this reason we introduced the topic of
+<l <path /human-practices/history> <content Dandelion in recent history>>. Further we reached out to
+<l <path /human-practices/history/magzieva> <content Kamila Magzieva and Sulushash Magzieva>> from the NGO KZ Rubber in Kazakhstan and
+<l <path /human-practices/social/hoermann> <content Stefan Hörmann>> from the Fair Rubber association.
+
+
+We are very thankful that Dr. Susanne Heim took the time for this interview. It gave us an incredible inside view into the demanding work of farming dandelions.

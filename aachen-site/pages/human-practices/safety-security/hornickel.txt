@@ -1,0 +1,32 @@
+<header
+    <title Dr. Sarah Katharina Hornickel>
+    <subtitle Genetic Engineering Operator Representative and Export Control Officer at the Philipps-University Aachen, Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/resize-safety-security-header-1.webp>
+    <parent /human-practices/safety-security>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/hornickel/sarah-hornickel.webp> <width 20>>
+
+
+<section Reason for Contact>
+
+During our interview <l <path /human-practices/safety-security/kellmann> <content Dr. Jan Kellmann>> and Dr. Lennart Randau advised us to reach out to discuss the risk assessment process for our project, particularly regarding the classification and management of strains used in our genetic engineering work. We therefore met Sarah Katharina Hornickel, who is the Genetic Engineering Operator Representative of our University.
+
+
+<section Most Significant Points>
+
+<subsection Risk Assessment Responsibilities>
+The genetic engineering project manager is responsible for the correct classification of the genetic engineering work. The classification is based on the characteristics of the recipient organism, the donor organism as well as the genetic information to be transferred and the vectors used for transfer. Many organisms are already classified into security levels by the ZKBS (Central Commission for Biological Safety). If not, alternative sources like the technical rules for biological agents (TRBA) or classifications from others such as BG RCI, DSMZ, ATCC can be used. If an organism has not yet been classified, an individual classification is carried out based on the available information (publications) or the security level of related strains. The responsible authority can also be involved and initiate an official classification in the ZKBS databases, which could benefit other labs as well.
+
+
+<subsection Safety Measures>
+Safety measures like auxotrophy and kill switches are critical components of our biocontainment and biosafety strategy. These mechanisms ensure that genetically modified organisms (GMOs) remain contained and reduce the risk of unintended spread, enhancing overall safety in both laboratory and environmental applications.
+
+
+<subsection S1 Classification>
+Experiments involving S1 organisms, including the transfer of components between different S1 organisms, typically continue to be classified as S1 experiments. It is not planned to increase the risk potential of the GMOs by for example introducing toxins, consequently, our approach is not expected to elevate the risk level beyond S1.
+
+
+<section Inclusion in Our Project>
+We are very thankful that Dr. Sarah Katharina Hornickel took the time for this interview. Her insights provided us with lots of knowledge regarding the classification and risk assessment of our approach. Additionally, by emphasizing safety measures in our laboratory, we are reinforcing our commitment to responsible research practices.

@@ -1,0 +1,15 @@
+[package]
+name = "aachen-site"
+version = "0.1.0"
+edition = "2021"
+
+
+[dependencies]
+aachen-ast = { path = "../aachen-ast" }
+aachen-generation = { path = "../aachen-generation" }
+
+# Web
+dioxus = { workspace = true, features = ["web", "router"] }
+web-sys = { workspace = true, features = ["ScrollToOptions", "DomTokenList", "CssStyleDeclaration"] }
+console_error_panic_hook = { workspace = true }
+async-std = { workspace = true }

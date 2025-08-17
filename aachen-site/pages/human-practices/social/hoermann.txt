@@ -1,0 +1,47 @@
+<header
+    <title Stefan Hörmann>
+    <subtitle Chief Operations Officer of Fair Rubber e.V>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/social/resize-social-header-1.webp>
+    <parent /human-practices/social>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/social/stefan-hoermann-videocall.webp>>
+
+
+<section Reason for Contact>
+When we began our research into natural rubber production, we encountered numerous reports highlighting the harsh conditions under which natural rubber is harvested on plantations. Concerned about the ethical implications of these practices, we reached out to Stefan Hörmann from Fair Rubber e.V. Our goal was not only to gain a deeper understanding of these conditions and the efforts to improve them but also to validate that our project is responsible and beneficial for the world. We wanted to learn more about what Fair Rubber is doing to ensure fair practices in the production of natural rubber from Hevea brasiliensis, with a particular focus on the social realities of rubber farmers.
+
+
+<section Most Significant Points>
+
+<subsection Fair Rubber and Its Goals>
+Fair Rubber advocates for fair pay and sustainable production of natural rubber, focusing on improving the working conditions of rubber producers and guaranteeing social and ecological standards through a certification system. Commercial members of the Fair Rubber Association which source Fairly traded rubber pay a premium of 0,50 EUR per Dry Rubber content. The Fair Rubber Association transfers the premium without deduction to the supply groups.
+
+However, many small farmers struggle to earn a livable wage, often making as little as €1 per day. In Thailand, for instance, 95% of rubber production comes from small farmers who face significant financial challenges <doiref 10.1659/MRD-JOURNAL-D-16-00088.1>. <i "Despite this clear benefit, there is resistance from large companies, particularly in the automotive industry, against the higher costs for fair-traded rubber."> This advocacy for fair pay is essential to ensure that small farmers can support their families and invest in sustainable farming practices.
+
+
+<subsection Challenges Faced by Small Farmers>
+<i "80% of rubber is produced by small farmers, who often use intensive tapping methods that harm the trees and reduce long-term productivity">. Fair Rubber promotes sustainable practices like agroforestry and intercropping to enhance the resilience of plantations, especially in the face of threats like fungal infestations (such as the South American leaf blight and Leaf Fall disease) and climate change.
+
+
+<subsection Regulatory Landscape and Commitment to Improvement>
+New EU legislation on deforestation-free supply chains requires companies to prove that their raw materials do not come from deforested areas. <i "This regulation poses a challenge for many companies, as they often do not know the origin of their raw materials">. In light of these challenges, Stefan Hörmann emphasizes the importance of enhancing existing systems and their social and ecological responsibilities: <i "Fair Rubber continues to advocate for improving existing systems while paying attention to social and ecological responsibilities in rubber production regions."> Dandelions should therefore be the addition, not the exchange.
+
+
+<section Inclusion in Our Project>
+We are very thankful that Stefan Hörmann took the time for this interview. His expertise provided us with valuable perspectives on Fair Rubber's work, the reasons behind it, and the current situation regarding the social context of natural rubber farmers. Together with our insights from the interview with <link <path /human-practices/social/giz-dallinger> <content Jonas Dallinger from the GIZ>>, we were able to explore the broader implications for sustainability and social responsibility in natural rubber production. This allowed us to piece together a bigger picture of the challenges within the social context.
+
+
+Our research into natural rubber production and its challenges led us to explore alternative sources. Although we initially considered whether dandelion could replace the rubber tree, we now view it as a complementary source rather than a substitute. Given the essential role of natural rubber and the threats it faces – such as South American leaf blight (SALB) – our aim is to boost dandelion as an additional source of rubber. This approach acknowledges that around 30 million livelihoods depend on income from rubber trees, and any changes must be mindful of the social context and consequences. We also attempted to reach out to rubber farmers via NGOs, <link <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>>, documentary producers, government officials, and representatives from rubber plantations. Unfortunately, we faced challenges in establishing contact due to language barriers and the concerns of those directly affected about discussing their labor conditions, fearing potential negative consequences.
+
+
+We have integrated these insights into our project by emphasizing the importance of not only finding alternative sources of rubber but also ensuring that these alternatives can coexist with and support existing systems. Our project aims to contribute to a more resilient and sustainable rubber supply chain while considering the well-being of the farmers who depend on it.
+
+
+<tab
+    <row Process | Integration of Part>
+    <row Initial Thought | We were concerned about the harmful conditions in natural rubber production and considered dandelions as a potential replacement for rubber trees.>
+    <row Learning through Interview | While dandelions cannot fully replace rubber trees, it could serve as a supplementary source.>
+    <row Revisioned Thought | We now view dandelion as an additional source of rubber to complement, rather than replace, rubber trees, recognizing the importance of improving existing systems and addressing both social and ecological factors.>
+>

@@ -1,0 +1,31 @@
+<header
+    <title Dr. Jan-Wolfhard Kellmann>
+    <subtitle Deputy Member of ZKBS, and Chief Operating Officer of the Center for Synthetic Microbiology "Synmikro">
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/resize-safety-security-header-1.webp>
+    <parent /human-practices/safety-security>
+>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/kellmann/jan-kellmann.webp> <width 20>>
+
+
+<section Reason for Contact>
+We reached out to Dr. Jan-Wolfhard Kellmann before beginning wet-lab work to better understand the safety challenges associated with conducting genetic engineering in the lab. Dr. Jan-Wolfhard Kellmann, a member of the German Central Committee for Biosafety (ZKBS), advises decision-makers in politics and administration. We wanted to benefit from his expertise to assess the biosafety level of our project.
+
+
+<section Most Significant Points>
+
+<subsection Legal Responsibilities>
+Dr. Kellmann informed us of our duty to report our genetic engineering work to the regional government authority. Initially, we are required to propose a biosafety classification based on our project, which will then be evaluated and adjusted, if necessary, by the authority.
+
+
+<subsection Differences Between Biosafety and Biosecurity>
+When asked about strategies to prevent harm from our genetically modified organisms (GMOs), Dr. Kellmann emphasized the distinction between biosafety and biosecurity. Biosafety involves strategies to prevent harm in scenarios where GMOs are accidentally released into the environment. He highlighted the importance of mandatory safety briefings for all personnel working in GMO labs. Biosecurity, on the other hand, involves defensive measures to prevent malicious third parties from misusing GMOs or genetic tools. He recommended restricting non-team members' access to sensitive information and laboratory spaces by locking doors and encrypting data.
+
+
+<subsection Challenges with Non-Agrobacterium-Mediated Transformation (non-AMT)>
+Dr. Kellmann noted that producing <l <path /non-amt> <content novel bacteria capable of transforming>> other organisms always poses risks. He specifically pointed out that enabling bacteria to transform plants inherently broadens the host range of these organisms. He stressed the strict need to sterilize all organic material before removing it from the lab to minimize the risk of accidental release. Lastly, he advised against using bacteria that are already pathogenic to any organism, as this could exacerbate potential problems.
+
+
+
+<section Inclusion in Our Project>
+We are deeply grateful to Dr. Kellmann for sharing his expertise with us. Following the interview, we updated our safety concept to include mandatory safety briefings for all team members regardless of their workplace, inside or outside the lab. Additionally, we decided against the use of <i Bacillus thuringiensis> for our non-AMT experiments due to its known pathogenicity to insects. Furthermore, we followed up with Aachen's biosafety officer, <l <path /human-practices/safety-security/hornickel> <content Dr. Sarah Hornickel>>, and consulted an expert in biosecurity, <l <path /human-practices/safety-security/vinke> <content Dr. Svenja Vinke>>.

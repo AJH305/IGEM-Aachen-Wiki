@@ -1,0 +1,39 @@
+<header
+    <title Mark Nesbitt from Kew-Gardens, London, England>
+    <subtitle Botanical Garden Obtaining Research on <i Taraxacum kok-saghyz>>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/social/resize-social-header-1.webp>
+    <parent /human-practices/social>
+>
+
+<section Reason for Contact>
+The rubber tree remains the main source of natural rubber. Kew Gardens, which has contributed greatly to the worldwide cultivation of rubber through its seed collection of <i Hevea brasiliensis>, is therefore an important point of reference. Between 1873 and 1876, Kew Gardens received three seed collections, the largest of which included 70,000 seeds from Brazil from Henry Wickham. The germinated seeds were sent to botanical gardens in Colombo (Sri Lanka), Bogor (Indonesia) and Singapore. Virtually all the rubber trees in these regions came from Wickham's collection, so the natural rubber industry is based on a close genetic base <doi 10.17528/cifor/008375>.
+To better understand these processes of the current rubber production, including information on the history and distribution of the rubber tree we contacted Mark Nesbitt form Kew Gardens. He works at the Royal Botanic Gardens, Kew as Senior Research Leader for Interdisciplinary Research, is curator of the Economic Botany Collection and works as visiting Professor in the Department of Geography, Royal Holloway – University of London.
+
+
+<section Most Significant Points>
+To learn more about the global planting of <i Hevea brasiliensis>, Nesbitt gave us the following statement:
+"We encourage and support enquirers to use the full range of historical resources available to answer such questions themselves. Plant histories, like other histories, are complex and nuanced and don't lend themselves to simple summaries."
+"I would start with John Loadman's excellent "Tears of the tree" as the best starting point, which challenges a number of frequently repeated assumptions about the history of rubber."
+
+Kew garden is assigned the following role:
+"Again, Loadman's book is (as far as I know) the only recent study based on primary sources. For a broader perspective, informed by conversations with Kew, see Sathnam Sanghera's "Empireworld", chapter 2."
+
+
+Nesbitt also comments on the measures that have been taken in this regard in the past:
+"Our view on our history is set out in our Manifesto for Change and History, Equity and Inclusion action plan, both on our website. We seek to support a broad range of historical studies to understand Kew's history and its wider impacts, and to openly share the results with our staff, partners and public audiences."
+Nesbitt leads a dedicated department that works closely with his Library, and researchers worldwide, to achieve this.
+
+Mark Nesbitt also explained what current research Kew Gardens is carrying out on rubber plants or other commercially important species and how the focus of research has evolved from the 19th century to the present day.
+
+"I am not aware of any work on rubber. However, coffee is a good example of where work has shifted from an emphasis on plantation agriculture in the 19th century to an emphasis on working in partnership with smallholder farmers today. The focus of research has thus changed significantly."
+
+
+Kew Gardens' collaboration with the rubber industry or governments to promote sustainable rubber production is not a current area of research, says Nesbitt.
+"Although we have recently collected objects from the Fair Rubber Association and other rubber stories to ensure these are represented alongside objects from Indigenous and colonial history. There has been some work in Bolivia in the 2010s working with wild rubber, but I can't find any detail on this."
+
+Finally, we got input about the social consequences of labor practices in the rubber industry at the beginning of the 20th century. To understand the impact of the introduction of rubber plantations on the lives of indigenous workers in the colonized regions, Mark Nesbitt recommended the following literature:
+"This is very well-covered by "The Devil's Milk" by John Tully, which draws attention to the disastrous links between rubber and environment and labour in various parts of the world. "Empireworld" also covers this topic."
+
+
+<section Inclusion in Our Project>
+At the onset of our project, we came across the "2023 Rubber as a Critical Raw Material Act", which underscored the importance of rubber as a vital resource. When researching alternatives to natural rubber production such as dandelions, we find it essential to also implement the history and development of the rubber industry through the cultivation of the rubber tree into our project. Through the interview, we learned that there are catastrophic links between rubber, the environment and labor in different parts of the world and that it is important to be transparent about history and its far-reaching effects. We are very grateful that Mark Nesbitt was able to provide us with some information and recommendations for further reading.

@@ -1,0 +1,29 @@
+<header
+    <title Dandelion in Recent History>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/history.webp>
+    <parent /human-practices>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/humanpracticse-map5-history.webp> <caption Map of Engagement Network> <width 30>>
+
+
+During our visit at <link <path /human-practices/challenges/pruefer> <content Professor Dr. Dirk Prüfer's>> we discovered a dimension of our project that we wanted to highlight in the further course of our project as we saw in the historical dimension and importance which we wanted to highlight as researchers. Prof. Dr. Prüfer showed us some of the historical documents left of the dandelion rubber research done by the National Socialist during the Second World War. With this, one of the most interesting and multidimensional aspects of our project was awakened:
+
+
+To understand the historical documents better and gain an overview of the topic we reached out to <l <path /human-practices/history/blumberg> <content Mareike Blumberg>> who covered her PhD thesis and the background of the dandelion research in Nazi Germany. Dr. Blumberg provided critical insights into the ideologization of science during the Nazi era, particularly their interest in dandelion rubber as a way to reduce reliance on imports. She detailed Nazi plans to cultivate dandelions and their contact to the Soviet Union where the dandelion rubber research started. Most important is the dandelion rubber research which was established in parts of the concentration camp "KL Auschwitz" and was conducted by force laborers. Further Dr. Mareike Blume emphasized the involvement of party elites like Heinrich Himmlert in the project, including research efforts at Auschwitz, where forced labor was used. Her expertise deepened our understanding of this dark chapter in science and its relevance to our research.
+
+
+It was important for us to reflect on our research, the origin of this research field and its historical dimension. Following we contacted <l <path /human-practices/history/heim> <content Dr. Susanne Heim>>, a leading expert on the Nazi regime's research on dandelion rubber, after not only being recommended by Dr. Mareike Blumberg but also inspired by Prof. Dr. Dirk Prüfer's work with her. Dr. Heim, who had supported in the past scientific researchers to reflect about the historical dimensions of their projects, provided critical insights into the ethical implications of using knowledge gained under unethical conditions. She emphasized the importance of historical awareness in scientific research and encouraged interdisciplinary collaboration to address complex moral issues.
+Her advice prompted us to reflect on the origins of our research and consider its <l <path /human-practices/social> <content social consequences>>, guiding us to explore these themes further in our project.
+
+
+After the discussions we had about the general conception and the ethical reflection we wanted to develop a deeper understanding for the ideological incorporation and today's historical reappraisal of it. For this reason we meet <l <path /human-practices/history/koessler> <content Gottfried Kößler>> at the Wollheim Memorial due to his expertise in the Nazi regime's rubber production and its connections to companies like I.G. Farben. Kößler, who helped develop the Wollheim Memorial in Frankfurt, offered critical insights into the role of ideology and forced labor in rubber production, particularly at Buna-Monowitz, a concentration camp linked to Auschwitz. His research shed light on how the Nazi regime used forced labor to reduce production costs, blending economic autarky with military goals. Kößler's expertise also highlighted the ethical implications of these industrial practices, inspiring us to further explore the historical dimensions of dandelion research in our project.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/blumberg/blumberg.webp> <title <link <path /human-practices/history/blumberg> <content Dr. Mareike Blumberg>>> <text PhD thesis Covering the History of Dandelion Rubber in Germany>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/heim/susanne-heim-videocall.webp> <title <link <path /human-practices/history/heim> <content Dr. Susanne Heim>>> <text Historian – specialized research on rubber production in Nazi Germany>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/koessler/koessler-visit-single.webp> <title <link <path /human-practices/history/koessler> <content Gottfried Kößler>>> <text Expert for the rubber production in Nazi Germany and Curator of the Wollheim-Memorial and further exhibitions>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/economic-stakeholders/default-avatar.webp> <title <link <path /human-practices/history/magzieva> <content Kamila Magzieva and her PR-Manager Sulushash Magzieva>>> <text National Coordinator Horizon 2020 in Kazakhstan>>
+>

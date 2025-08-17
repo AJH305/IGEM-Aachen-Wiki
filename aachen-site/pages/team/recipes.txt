@@ -1,0 +1,187 @@
+<header
+    <title Cook Book>
+    <subtitle From Petals to Plate: A Dandelion Recipe Collection>
+    <image https://static.igem.wiki/teams/5088/wiki/hero-header/tarakatecookingbook.jpg>
+    <parent /team>
+>
+
+Dandelions are not just promising in the future of agriculture but are also a highly valuable nutrient source and medicinal plant, known for alleviating gastrointestinal complaints. You may have encountered dandelions as an ingredient in herbal teas or even tried them before. Incorporating dandelions into your diet has numerous benefits: they are rich in healthy bitter substances like taraxacin and laevulin, dietary fibers like inulin, and serve as a source of potassium, magnesium, and phosphorus. They also contain vitamins C and K, as well as pro-vitamin A. With all these nutrients, dandelions have plenty of reasons to earn a spot in your cooking routine. And don't worry – the culinary use of dandelions goes far beyond ordinary tea recipes. You're in the right place for inspiration! Our team tested a variety of exciting dandelion recipes, from savory to sweet, and evaluated each one. Read on to discover our favorite recipe.
+
+
+
+<section Dandelion-Salad>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/recipes/dandelion-salad.webp>>
+
+Let's start with something very healthy but equally delicious. Despite some initial skepticism, our team highly recommends a bitter-fruity salad made with dandelion leaves. It's quick and easy to prepare, especially if you've already picked some fresh dandelion leaves.
+
+<subsection What You Need>
+<list
+    <e 150 g Dandelion Leaves>
+    <e 250 g Strawberries>
+    <e 30 g Pine Nuts>
+    <e 30 ml Olive Oil>
+    <e 45 ml Vegetable Broth>
+    <e A Dash of Agave Syrup or Honey>
+    <e Salt & Pepper>
+>
+
+<subsection How to Prepare>
+
+Wash the dandelion leaves and let them dry. Cut the strawberries into cubes. You can add the pine nuts unprocessed to the salad or roast them – we recommend roasting for a richer flavor. Mix the olive oil, vegetable broth, agave syrup or honey, and spices into a dressing, then season with salt and pepper. Combine all ingredients, toss, and enjoy this healthy side dish.
+
+
+Does this sound delicious? Don't hesitate! Step outside to pick your own fresh dandelion leaves or use dried ones from a local store or online. We hope you enjoy adding dandelion to your kitchen repertoire as much as we do. Bon appétit!
+
+
+
+<section Dandelion-Dill-Butter>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/recipes/dandelion-butter.webp>>
+
+This easy-to-make dandelion-dill-butter is the perfect addition to any BBQ party.
+
+<subsection What You Need>
+<list
+    <e 250 g Soft Butter>
+    <e ~10 Dandelion Blossoms>
+    <e A Handful of Dill>
+    <e Salt & Pepper>
+>
+
+<subsection How to Prepare>
+
+Start by finely chopping the dandelion blossoms and dill. In a bowl, mix the softened butter with the chopped ingredients. Season with salt and pepper to taste. Ensure all ingredients are evenly distributed, and chill in the fridge before serving.
+
+<subsection Our Tip>
+
+You can mix in various herbs or substitute dill with your favorite herb. However, don't overdo it with the herbs, as they might overshadow the delicate flavor of the dandelion blossoms.
+
+
+
+<section Dandelion-Hummus>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/recipes/dandelion-hummus.webp>>
+
+If you love hummus, this dandelion-inspired version is a must-try! Enjoy the versatility and health benefits of dandelions with this delightful dip.
+
+<subsection What You Need>
+<list
+    <e 150 g Pickled Chickpeas>
+    <e 30 ml Sesame Paste>
+    <e 15 ml Olive Oil>
+    <e 1 Lemon>
+    <e 10 g Fresh Ginger>
+    <e 15 Dandelion Blossoms>
+    <e 1 Pinch of Cumin>
+    <e 1 Pinch of Salt>
+    <e A Drizzle of Honey>
+>
+
+<subsection How to Prepare>
+
+Combine all ingredients and blend until smooth. This dip pairs wonderfully with bread, crackers, or even pasta.
+
+
+
+<section Dandelion-Pesto>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/recipes/dandelion-pesto.webp>>
+
+Looking for an alternative to hummus? Dandelion pesto is a flavorful option that works great with bread, crackers, or pasta. Plus, it's quick and easy to prepare.
+
+<subsection What You Need>
+<list
+    <e 30 g Walnuts>
+    <e 170 g Fresh Dandelion Leaves>
+    <e 120 ml Olive Oil>
+    <e 2 Garlic Cloves>
+    <e 1 Pinch of Salt>
+    <e 40 g Grated Cheese>
+>
+
+<subsection How to Prepare>
+
+ Start by toasting the walnuts in a dry pan until lightly golden. Wash the dandelion leaves thoroughly and pat them dry. In a blender or food processor, combine the dandelion leaves, toasted walnuts, garlic cloves, grated cheese, olive oil, and a pinch of salt. Blend until smooth. Adjust the consistency by adding more olive oil if necessary. Taste and season with additional salt if needed.
+
+
+
+<section Dandelion-Cupcakes>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/recipes/dandelion-cupcakes.webp>>
+
+Prefer something sweet? These dandelion cupcakes are not only visually stunning but also irresistibly tasty.
+
+<subsection What You Need>
+<list
+    <e ~30 Dandelion Blossoms>
+    <e 300 g Yogurt>
+    <e 120 g Honey>
+    <e 90 g Sugar>
+    <e 3 Eggs>
+    <e 180 ml Vegetable Oil>
+    <e 405 g Flour>
+    <e 15 g Baking Powder>
+    <e 30 g Vanilla Sugar>
+    <e 1 Pinch of Salt>
+    <e 3 Lemons>
+    <e 400 g Whipping Cream>
+>
+
+<subsection How to Prepare>
+
+Preheat the oven to 170 °C. Squeeze the lemons for their juice. Whisk the eggs with honey, sugar, vanilla sugar, and lemon juice. Pluck the dandelion blossoms and mix them with the yogurt. Gradually add the yogurt and oil to the sugar mixture, then fold in the flour, baking powder, and salt. Pour the batter into cupcake tins and bake for 25 minutes. Let them cool completely before adding whipped cream as frosting.
+
+
+
+<section Dandelion-Risotto>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/recipes/dandelion-risotto.webp>>
+
+Here comes our absolute team favorite: The Dandelion Risotto! It's creamy, delicious, and easy to make – a recipe you definitely should try.
+
+<subsection What You Need>
+<list
+    <e 200 g Risotto Rice>
+    <e 800 ml Vegetable Broth>
+    <e 80 ml Dry White Wine>
+    <e 1 Shallot>
+    <e 75 g Butter>
+    <e 75 g Parmesan>
+    <e A Handful of Fresh or Dried Dandelions>
+    <e Some Olive Oil>
+    <e Salt & Pepper>
+>
+
+<subsection How to Prepare>
+
+Dice the shallot and sauté it in olive oil. After a couple of minutes, add the rice and roast it for 2-3 minutes. Pour in the white wine and let it boil down. Gradually add the vegetable broth while stirring occasionally. Cook the risotto for about 17 minutes until the rice is soft. Turn off the stove and mix in the butter and parmesan. Wait until both are melted before folding in the dandelions. Mix well and serve topped with extra parmesan. Enjoy!
+
+<subsection Our Tip>
+
+If you use dried dandelions, add a pinch of ground saffron to give the risotto a vibrant yellow color.
+
+
+
+<section German Cheesecake with Dandelion>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/recipes/dandelion-cheesecake.webp>>
+
+We have one more sweet treat for you! This German cheesecake is elevated by a unique dandelion cake crust.
+
+<subsection What You Need>
+<list
+    <e 6 Eggs>
+    <e 125 g Butter>
+    <e 275 g Sugar>
+    <e 275 g Flour>
+    <e 1 Vanilla Bean or Some Vanilla Paste>
+    <e 1000 g Curd>
+    <e 100 g Heavy Cream>
+    <e 40 g Starch>
+    <e Two Handfuls of Dandelions>
+>
+
+<subsection How to Prepare>
+
+Scramble one egg, then mix it with butter, 75 g sugar, flour, and dandelions to form a dough. Chill the dough in the fridge for 30 minutes. Preheat the oven to 160 °C. Meanwhile, prepare the cheesecake filling: separate the remaining eggs. Mix the vanilla bean paste, curd, 100 g sugar, heavy cream, starch, and egg yolks together. Add a pinch of salt to the egg whites and whip until stiff, then gradually fold in 100 g sugar. Roll out the dough and fit it into a baking pan. Combine the egg yolk and whipped egg white mixtures, then pour them into the crust. Bake for 70 minutes. Turn off the oven and let the cake rest inside for another 30 minutes. Before serving, cool the cake outside the oven for at least 30 minutes. For the best flavor, let it fully cool down before serving.

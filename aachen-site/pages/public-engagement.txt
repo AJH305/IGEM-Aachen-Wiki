@@ -1,0 +1,33 @@
+<header
+    <title Public Engagement>
+    <subtitle Bridging Science, Society and Diversity>
+    <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/resize-public-engagement-header2.webp>
+>
+
+
+<section Introduction>
+Our Human Practices activities went beyond our project to meaningfully engage with the general public. We organized outreach activities to ensure our project connected with experts and the wider community. These activities aimed to directly engage with the public, gather feedback and address societal concerns. Through education, outreach, and community involvement, we aimed to inspire and involve new communities in synthetic biology and STEM fields. These initiatives were designed to foster dialogue and learning about our specific project and the broader world of synthetic biology and its societal issues.
+
+<section Public Feedback: Exhibition at the Botanical Garden>
+During our public engagement, we hosted an
+<l <path /public-engagement/exhibition-schreiber> <content exhibition at the botanical garden>>, where we interacted with the visitors. With guidance from Jana Schreiber, we designed the exhibition to feature concise and visually engaging materials, thematic coordination, and interactive elements. We aimed to communicate the social and historical implications to diverse audiences effectively.
+This event gave us valuable feedback from the community, especially about concerns regarding the environmental impact of introducing genetically engineered dandelions into agriculture. The feedback we got emphasized the importance of environmental responsibility in our project and underscored the need for good scientific communication to keep the community informed and involved.
+
+
+<section Promoting Women in Science>
+Through outreach to <l <path /public-engagement/women-in-science> <content Dr. Nina Schumacher, the university's women's representative, and Stefanie Riedasch>>, we were inspired to several activities to bridge the gender gap in STEM. They explained that women in academia often face unconscious bias. Expectations surrounding behavior differ for men and women, leading to subtle forms of exclusion. They also highlighted that women frequently leave academia due to the disproportionate burden of care work, which is rarely addressed by institutional support systems. We aimed to inspire and empower young girls and other underrepresented groups in the scientific community.
+
+
+<subsection Girls' Day: "Discover the Wonders of Synthetic Biology">
+One of our key public outreach events was organized as part of Germany's
+<l <path /public-engagement/girls-day> <content Girls' Day>>, a nationwide initiative to encourage young girls to explore careers in STEM. We hosted an event titled "Discover the Wonders of Synthetic Biology", where we invited 25 participants to our lab for a day of interactive, hands-on activities that introduced them to the fundamental concepts of synthetic biology.
+<subsection FLINTA* Science Slam: promote diversity in science>
+We also took active steps to promote diversity in science, as seen through our <l <path /public-engagement/science-slam> <content FLINTA* Science Slam>>. FLINTA* represents Women, Lesbian, Intersex, Non-binary, Trans, and Agender. It allowed underrepresented voices in science, including women, LGBTQ+ individuals, and non-binary scientists, to share their work in a public, accessible format. The goal was to challenge traditional views about who "belongs" in science and highlight marginalized groups' valuable contributions.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/women-in-science-header1.webp> <title <link <path /public-engagement/women-in-science> <content Women in Science>>> <text Dissecting the Status Quo>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-header.webp> <title <link <path /public-engagement/exhibition-schreiber> <content Project Exhibition>>> <text at the Plant Market at the Botanical Garden, Aachen>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/girls-day/girlsday-header.webp> <title <link <path /public-engagement/girls-day> <content Girls' Day>>> <text "Discover the Wonders of Synthetic Biology">>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-header.webp> <title <link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>> <text Celebrating Women in Science>>
+>

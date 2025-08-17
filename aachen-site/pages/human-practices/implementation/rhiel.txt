@@ -1,0 +1,97 @@
+<header
+    <title Sebastian Rhiel>
+    <subtitle Farmer in Hesse, Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/resize-implementation-header-1.webp>
+    <parent /human-practices/implementation>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/rhiel/rhiel1.webp> <width 20>>
+
+
+<quote <text Special crops often need specialized machinery, which can be quite expensive.> <author Sebastian Rhiel>>
+
+
+<section Reason for Contact>
+After talking to the plant and dandelion breeder <l <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>> and hearing him talk about the challenges he faces when working with dandelion and what he wishes to be modified on the plant, we were wondering what are the prerequisites for dandelion to be (widely) adopted as a farming crop. That is the reason why we talked to local farmer Sebastian Rhiel about what the requirements are to implement a new plant into a farmer's repertoire and what such an undertaking would make it worth to take the risks.
+Sebastian Rhiel is a traditional farmer in Aachen who, despite working with common crops like corn and wheat, also keeps cattles to ensure his income.
+
+
+<section Most Significant Points>
+
+<subsection Sowing and Harvesting Challenges>
+After explaining to him the general workflow of handling dandelions we learned from Eikmeyer, according to Sebastian Rhiel, "Sowing should not be a problem", indicating that planting special crops, including dandelions, would generally be manageable for him. He is concerned that the real challenge might berkflow of handling dandelions we learned from Eikmeyer, according to Sebastian Rhiel, "getting it out of the ground without much dirt". Effective harvesting requires specialized equipment to ensure minimal soil contamination.
+
+
+<subsection Crop Cycle and Economic Viability>
+According to Sebastian Rhiel, special crops often have a longer growth cycle, typically around 4-5 years. This extended timeline impacts harvest scheduling and planning, and the risk of crop failure is increased.
+
+For context, wheat yields approximately 8 tons per acre on a standard field under average conditions and is priced at about 250 € per ton according to the Federal Statistical Office of Germany. This provides a useful benchmark for assessing the economic viability of special crops.
+
+
+<subsection "Special crops often need specialized machinery, which can be quite expensive.">
+Rhiel emphasizes that "Buying new, special machines is a big investment that harbors risks. Therefore, [farmers] strongly prefer to only include plants into their repertoire that fit the machines [they] already own."
+
+So, either the plant needs to be morphologically adapted to the already existing machines or new machines to be bought. This can be an additional financial burden and risk on the farmer. Leasing equipment can be an attractive solution, making it more feasible for farmers to cultivate these crops. Companies like Continental (see our interview with
+<l <path /human-practices/economic-stakeholders/venz> <content Dr. Carsten Venz>>) offer these leasing opportunities.
+
+
+<subsection Managing Risks and Financial Support>
+Companies like Continental not only offer leasing opportunities for agricultural machines but also offer to minimize the financial risk for the first years by providing a guaranteed minimum support with performance bonuses, so the farmers can cover the base costs of their investment.
+
+Rhiel liked the idea: "That would be great, but it also depends on the level of base support. By minimizing my financial risk, I can manage the harvest risk, which ultimately falls on the farmer."
+
+Securing financial support helps mitigate the risks associated with crop yields and ensures that farmers can cover primary costs. We noticed however how much the farmer would be dependent on companies like Continental be, at least during their "establishing" phase.
+
+
+<subsection "It is important to have as much information as possible to increase the chance for success.">
+It is important to Sebastian Rhiel to have as much information as possible before including a new crop into his repertoire. Detailed knowledge about factors such as root depth, cultivation conditions, and recommended fertilizers is essential. Resources like handbooks from the federal ministry of agriculture can provide valuable guidance on the most commonly used crops. For this reason we decided to dedicate a part of our
+<l <path /handbook> <content Dandelion Handbook>> to this section.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/rhiel/rhiel-handbook.webp> <caption Consultation Recommendations by the Hessian State Office for Agriculture>>
+
+
+<subsection Dandelion Growth Control>
+Rhiel believes that "I think that you can manage dandelions on my fields. Organic farmers have a lot of thistles on their fields that spread just like dandelions."
+
+This assessment is also important regarding biosafety and matches the input we have gotten from
+<l <path /human-practices/safety-security/thiele> <content Katja Thiele>> from the Julius-Kühne Institute regarding the safety of dandelions as crops.
+
+
+
+<section Inclusion in Our Project>
+We are very thankful that Sebastian Rhiel invited us to his farm and took the time for this interview.
+
+
+In summary, cultivating special crops involves addressing challenges in sowing and harvesting, managing financial risks, and acquiring comprehensive knowledge. Specialized farming equipment, financial support, and thorough information are crucial for successful crop implementation and risk management, as highlighted by Sebastian Rhiel.
+
+
+<subsection Adapting Specific Dandelion Traits>
+In order to help implement dandelion as a crop, adapting morphology traits such as root depth, biomass, and seed size to make dandelions easier to grow, harvest and manage, are essential to make dandelions more suitable for farming. To achieve that it is especially important to unify these traits, so for example no new machines have to be added to the repertoire, minimizing the financial burden on the farmers.
+
+
+<subsection Applying Our MoClo Toolbox>
+Since the morphology of dandelions plays a fundamental role in their viability as a crop, the current challenge is that farmers would either need to invest in costly new machinery to accommodate the plant's natural traits, or we need to modify the plant's morphology to better suit existing agricultural systems. However, as we learned from our interview with <l <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>>, there is a lack of regulatory traits and a strong need for a variety of endogenous parts, making genetic modifications difficult.
+
+
+To address this issue, our team aims to provide researchers with a tool that enables precise genetic alterations in dandelions, improving traits that are important for cultivation such as the seed size and root architecture. This is why we developed our <l <path /part-collection> <content molecular dandelion toolbox>>, designed to open the door for easier genetic access and modifications. Researchers can use this tool to help optimize dandelions for farming applications.
+
+Learn more about our
+<l <path /part-collection> <content MoClo toolbox here>> to see how it works.
+
+<subsection Creating a Helpful <l <path /handbook> <content Dandelion Handbook>>>
+We have learned from Sebastian Rhiel, that a sturdy information foundation (in agriculture).
+
+This is not only true for agriculture but also for science. Therefore, we created a comprehensive
+<l <path /handbook> <content Dandelion Handbook>> designed for the iGEM community to introduce dandelions as a new chassis for synthetic biology projects. With this resource we provide detailed guidelines for working with dandelions and how to use the tools to engineer this plant.
+
+By incorporating these insights we have gotten from the interview, we aim to enhance the practicality, ensuring that our research and development efforts are effectively translated into real-world applications. The guidance from Sebastian Rhiel has provided a valuable perspective that has significantly informed our approach, helping us address practical challenges and optimize the cultivation of special crops.
+
+
+<tab
+    <row Process | Integration of Part>
+    <row Initial Thought | Dandelions can be easily planted and used as any other common crop.>
+    <row Learning through Interview | The integration is a multifaceted process including many risks in all kinds of sectors like specialized equipment, harvesting difficulties, financial risk management, and the importance of practical knowledge>
+    <row Revisioned Thought | Providing clear and fundamental information is essential, which is why we've developed <l <path /handbook> <content a Dandelion Handbook>> to guide the process. Additionally, adapting dandelion morphology to meet farmers' cultivation needs can be achieved through tools like the <link <path /part-collection> <content MoClo toolkit>>, enabling precise genetic modifications.>
+>

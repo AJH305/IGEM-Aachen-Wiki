@@ -1,0 +1,502 @@
+<header
+    <title How To Wiki>
+    <subtitle A Brief Introduction to How This Wiki Works>
+    <image https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp>
+>
+
+
+
+<sec Hello World!>
+
+Every iGEM wiki is unique, and so is this one.
+Additionally, it uses an unconventional technology stack and is able to build pages from plain text files using a custom parser and compile-time page generator.
+
+
+This page first provides guidance on setting up a development environment and
+then describes how page generation works and which building blocks are available for usage.
+
+
+
+<subsec Getting Started>
+
+<subsubsec Getting the Code>
+
+This wiki is hosted on the iGEM GitLab Instance. Thus, getting the code is as easy as running two commands:
+
+<mb
+git clone https://gitlab.igem.org/2024/aachen
+cd aachen
+>
+
+
+<subsubsec Installing Dependencies>
+
+This wiki is built using <elink <url https://www.rust-lang.org/> <content Rust>>,
+the <elink <url https://dioxuslabs.com/> <content Dioxus>> framework,
+together with <elink <url https://tailwindcss.com/> <content TailwindCSS>>.
+
+To install Rust and <m cargo>,
+please follow the instructions at <elink <url https://rustup.rs/> <content rustup.rs>>.
+During the installation, the default values are usually a good choice.
+
+Installing Dioxus 0.6.0 is as easy as running a single command:
+
+<mb
+cargo install dioxus-cli --version 0.6.0
+>
+
+To install TailwindCSS, please follow the instructions at <elink <url https://tailwindcss.com/docs/installation> <content TailwindCSS>>.
+We also suggest the standalone version.
+
+
+
+<subsec Project Structure>
+
+The project consists of three parts:
+<list
+    <e <m aachen-ast>: The Abstract Syntax Tree (AST) for a page shared by <m aachen-generation> and <m aachen-site>.>
+    <e <m aachen-generation>: The procedural macro responsible for generating pages at compile time.>
+    <e <m aachen-site>: The actual Dioxus web project.>
+>
+
+
+
+<subsec Building and Running the Wiki>
+
+To run the wiki and see changes, first navigate to <m aachen-site> (<m cd aachen-site>).
+
+Then, generate the styles using TailwindCSS: <m npx tailwindcss -i ./input.css -o ./assets/tailwind.css --watch>
+(<m --watch> runs TailwindCSS automatically when changes are detected)
+
+And finally, build and serve the wiki using <m dx serve>.
+
+The wiki should now be accessible at <elink <url http://127.0.0.1:8080/aachen/> <content http://127.0.0.1:8080/aachen/>>.
+
+
+To actually export the compiled wiki, run <m dx build --release>.
+The <m target/dx/aachen-site/release/web/public> directory then contains all the files needed for hosting the wiki on a web server.
+
+
+
+<subsec Adjusting the Wiki>
+
+The wiki is made up of handmade pages stored in <m aachen-site/src/handmade_pages> and
+pages that are generated at compile time from text files in <m aachen-site/pages>.
+
+
+Handmade pages can be designed however one desires.
+In the end, it's only important to add them to the list of handmade pages in the <m generate_pages!> call in the <m main.rs> file.
+
+
+Generated pages can only use a set of components (see below),
+but are otherwise easy to use since their paths are simply determined from the file paths,
+and also everything else is automatically taken care of.
+
+Since incremental compilation has gotten pretty good with Dioxus lately, it's sometimes necessary to make "fake changes" to the <m aachen-generation> crate to force recompilation.
+
+
+
+<sec Page Generation>
+
+
+<subsec Text Components>
+
+Before introducing all the text components, let's briefly discuss spacing:
+
+<list
+    <e Multiple spaces back-to-back are treated as a single space.>
+    <e A single line break is treated as a space.>
+    <e A blank line is treated as a line break.>
+    <e Two or more blank lines are treated as a new paragraph.>
+>
+
+Also, some characters have special roles.
+Thus, if you want to use them as text, you have to put a <m \\> in front of them.
+
+These characters are: <m \\ \< \> \|>.
+
+
+But now let's take a look at the available text components:
+
+<table
+    <row
+        Name |
+        Syntax |
+        Short Syntax |
+        Rendered |
+        Description
+    >
+    <row
+        SimpleText |
+        <m Hello World!> |
+        <i none> |
+        Hello World! |
+        A text made up of letters and spaces.
+    >
+    <row
+        FormattedText |
+        <m Hello \<i Wo\<b rld\>\>!> |
+        <i none> |
+        Hello <i Wo<b rld>>! |
+        A text made up of letters, spaces, protected, italic, bold, mono, link and reference elements.
+    >
+    <row
+        Protected |
+        <m \<protected Hello World! <i (FormattedText)>\>> |
+        <i none> |
+        <protected Hello World!> |
+        Protects FormattedText from breaking at spaces and hyphens.
+    >
+    <row
+        Italic |
+        <m \<italic Hello World! <i (FormattedText)>\>> |
+        <m \<i Hello World! <i (FormattedText)>\>> |
+        <i Hello World!> |
+        The FormattedText within is italic.
+    >
+    <row
+        Bold |
+        <m \<bold Hello World! <i (FormattedText)>\>> |
+        <m \<b Hello World! <i (FormattedText)>\>> |
+        <b Hello World!> |
+        The FormattedText within is bold.
+    >
+    <row
+        Mono |
+        <m \<mono Hello World! <i (FormattedText)>\>> |
+        <m \<m Hello World! <i (FormattedText)>\>> |
+        <m Hello World!> |
+        The FormattedText within is monospaced.
+    >
+    <row
+        Internal Link |
+        <m \<link \<path /description\> \<content Hello World! <i (FormattedText)>\>\>> |
+        <m \<l \<path /description\> \<content Hello World! <i (FormattedText)>\>\>> |
+        <l <path /description#the-challenge0> <content Hello World!>> |
+        A link to a page on this wiki.
+    >
+    <row
+        External Link |
+        <m \<elink \<url https://igem.org/\> \<content Hello World! <i (FormattedText)>\>\>> |
+        <m \<el \<url https://igem.org/\> \<content Hello World! <i (FormattedText)>\>\>> |
+        <el <url https://igem.org/> <content Hello World!>> |
+        A link to an external page.
+    >
+    <row
+        DOI Reference |
+        <m \<doiref 10.1093/nar/gkae367\>> |
+        <m \<doi 10.1093/nar/gkae367\>> |
+        <doi 10.1093/nar/gkae367> |
+        A reference that has a DOI.
+    >
+    <row
+        ISBN Reference |
+        <m \<isbnref 978-0517884416\>> |
+        <m \<isbn 978-0517884416\>> |
+        <isbn 978-0517884416> |
+        A reference that has a ISBN.
+    >
+    <row
+        Web Reference |
+        <m \<webref \<author ABC <i (SimpleText)>\> \<title DEF <i (SimpleText)>\> \<url https://igem.org/\>\>> |
+        <m \<web \<author ABC <i (SimpleText)>\> \<title DEF <i (SimpleText)>\> \<url https://igem.org/\>\>> |
+        <webref <author ABC> <title DEF> <url https://igem.org/>> |
+        A reference of a website.
+    >
+    <row
+        References |
+        <m \<references \<doi 10.1093/nar/gkae367\> \<isbn 978-0517884416\> \<web \<author ABC <i (SimpleText)>\> \<title DEF <i (SimpleText)>\> \<url https://igem.org/\>\>\>> |
+        <m \<refs \<doi 10.1093/nar/gkae367\> \<isbn 978-0517884416\> \<web \<author ABC <i (SimpleText)>\> \<title DEF <i (SimpleText)>\> \<url https://igem.org/\>\>\>> |
+        <refs <doi 10.1093/nar/gkae367> <isbn 978-0517884416> <web <author ABC> <title DEF> <url https://igem.org/>>> |
+        A list of references.
+    >
+>
+
+Note that for references, the references section at the bottom of the page is generated automatically.
+If something is wrong with a reference, it is also possible to edit the <m references_cache.json> manually.
+
+
+Also, unnumbered and numbered lists are treated as FormattedText and can be used as follows:
+
+<mb
+\<listing
+    \<entry ABC (FormattedText)\>
+    \<entry DEF (FormattedText)\>
+    ...
+\>
+\<list
+    \<e ABC (FormattedText)\>
+    \<e DEF (FormattedText)\>
+    ...
+\>
+
+\<enumeration
+    \<entry ABC (FormattedText)\>
+    \<entry DEF (FormattedText)\>
+    ...
+\>
+\<enum
+    \<e ABC (FormattedText)\>
+    \<e DEF (FormattedText)\>
+    ...
+\>
+>
+
+Rendered short versions:
+<list
+    <e ABC>
+    <e DEF>
+>
+<enum
+    <e ABC>
+    <e DEF>
+>
+
+Images can be placed as floating elements:
+
+<mb
+\<floatimg \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\> \<width 15\> \<float left\>\>
+FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText
+FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText
+FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText
+>
+
+Rendered version:
+
+<floatimg <url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp> <caption FormattedText> <alt SimpleText> <width 15> <float left>>
+FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText
+FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText
+FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText
+
+
+<subsec Block Components>
+
+In addition to text, a page can contain many other components, which are described below.
+
+
+<subsubsec Header>
+
+The first component of a page is its header. The header at the top of this page was created using the following text:
+
+<mb
+\<header
+    \<title How To Wiki\>
+    \<subtitle A Brief Introduction to How This Wiki Works\>
+    \<image https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\>
+\>
+>
+
+The header image should always be 1920x960 pixels (2:1). If the image you want to use doesn't have this aspect ratio,
+first crop it with e.g. <elink <url https://www.gimp.org/> <content GIMP>>,
+then resize it with e.g. <elink <url https://imagemagick.org/> <content ImageMagick>> (<m magick aachen-team-2024.JPG -resize 1920x960 aachen-team-2024.JPG>),
+convert it to WEBP using the <elink <url https://biohzrdmx.github.io/webp-converter/> <content platform suggested by iGEM>>, and
+finally, upload it to the <elink <url https://tools.igem.org/uploads/teams/5088/wiki/images/> <content iGEM servers>>.
+
+
+The field <m subtitle> and <m image> are optional. In addition, there is the optional <m \<parent /description\>>,
+which allows to specify a direct parent so that the breadcrumbs can be generated properly.
+
+
+<subsubsec Sections>
+
+Sections, subsections, and subsubsections are supported and can be used as follows:
+
+<mb
+\<section FormattedText\>
+\<sec FormattedText\>
+
+\<subsection FormattedText\>
+\<subsec FormattedText\>
+
+\<subsubsection FormattedText\>
+\<subsubsec FormattedText\>
+>
+
+Rendered short versions:
+<sec FormattedText>
+<subsec FormattedText>
+<subsubsec FormattedText>
+
+
+<subsubsec Quote>
+
+Quotes can be used as follows:
+
+<mb
+\<quote \<text FormattedText\> \<author FormattedText\>\>
+>
+
+Rendered version:
+<quote <text FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText FormattedText Text> <author FormattedText>>
+
+
+<subsubsec BlockBlock>
+
+To display blocks of images with text, block blocks can be used:
+
+<mb
+\<blockblock
+    \<block \<image https://static.igem.wiki/teams/5088/wiki/images/examples/roots.webp\> \<title FormattedText\> \<text FormattedText FormattedText\>\>
+    \<block \<image https://static.igem.wiki/teams/5088/wiki/images/examples/plant-care.webp\> \<title FormattedText\> \<text FormattedText FormattedText\>\>
+\>
+>
+
+Rendered version:
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/examples/roots.webp> <title FormattedText> <text FormattedText FormattedText>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/examples/plant-care.webp> <title FormattedText> <text FormattedText FormattedText>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/examples/roots.webp> <title FormattedText> <text FormattedText FormattedText>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/examples/plant-care.webp> <title FormattedText> <text FormattedText FormattedText>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/examples/roots.webp> <title FormattedText> <text FormattedText FormattedText>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/examples/plant-care.webp> <title FormattedText> <text FormattedText FormattedText>>
+>
+
+
+<subsubsec MonoBlock>
+
+MonoBlocks are a bit special in that they take spacing very literally, making them ideal for displaying code like text.
+They can be used as follows:
+
+<mb
+\<monoblock
+Some
+    Text
+!
+\>
+\<mb
+Some
+    Text
+!
+\>
+>
+
+Rendered short version:
+<mb
+Some
+    Text
+!
+>
+
+
+<subsubsec Tables>
+
+Tables are supported with optional caption and can be used as follows:
+
+<mb
+\<table
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    ...
+    \<caption FormattedText\>
+\>
+\<tab
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    \<row FormattedText \| FormattedText \| FormattedText \| ...\>
+    ...
+    \<caption FormattedText\>
+\>
+>
+
+Rendered short version:
+<tab
+    <row FormattedText | FormattedText | FormattedText>
+    <row FormattedText | FormattedText | FormattedText>
+    <row FormattedText | FormattedText | FormattedText>
+    <row FormattedText | FormattedText | FormattedText>
+    <caption FormattedText>
+>
+
+
+<subsubsec Graphics>
+
+Graphics are also supported: Images, videos and plots.
+They can be placed individually, in a matrix or in a slider.
+Plot files must be generated for <m Plotly.js v2.34.0>, e.g. with <m Plotly.py v5.23.0>, and placed in the <m aachen-site/plots> directory.
+Captions and alt text are optional.
+Images can use the optional <m \<width 30\>> tag to set a specific maximum width.
+
+Let's look at how graphics can be used:
+
+<mb
+\<image \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\> \<width 30\>\>
+\<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\> \<width 30\>\>
+
+\<video \<url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1\> \<ratio 16 / 9\> \<caption FormattedText\> \<alt SimpleText\>\>
+\<vid \<url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1\> \<ratio 16 / 9\> \<caption FormattedText\> \<alt SimpleText\>\>
+
+\<plot \<path iris.html\> \<ratio 4 / 3\> \<caption FormattedText\> \<alt SimpleText\>\>
+
+\<matrix
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\>\>
+    \<vid \<url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1\> \<ratio 16 / 9\> \<caption FormattedText\> \<alt SimpleText\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\>\>
+    \<plot \<path iris.html\> \<ratio 4 / 3\> \<caption FormattedText\> \<alt SimpleText\>\>
+\>
+
+\<slider
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\>\>
+    \<vid \<url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1\> \<ratio 16 / 9\> \<caption FormattedText\> \<alt SimpleText\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\>\>
+    \<plot \<path iris.html\> \<ratio 4 / 3\> \<caption FormattedText\> \<alt SimpleText\>\>
+\>
+>
+
+Rendered short version:
+<img <url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp> <caption FormattedText> <alt SimpleText> <width 30>>
+<vid <url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1> <ratio 16 / 9> <caption FormattedText> <alt SimpleText>>
+<plot <path iris.html> <ratio 4 / 3> <caption FormattedText> <alt SimpleText>>
+
+<matrix
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp> <caption FormattedText> <alt SimpleText>>
+    <vid <url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1> <ratio 16 / 9> <caption FormattedText> <alt SimpleText>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp> <caption FormattedText> <alt SimpleText>>
+    <plot <path iris.html> <ratio 4 / 3> <caption FormattedText> <alt SimpleText>>
+>
+
+<slider
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp> <caption FormattedText> <alt SimpleText>>
+    <vid <url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1> <ratio 16 / 9> <caption FormattedText> <alt SimpleText>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp> <caption FormattedText> <alt SimpleText>>
+    <plot <path iris.html> <ratio 4 / 3> <caption FormattedText> <alt SimpleText>>
+>
+
+The plot shown above was generated using the following Python code:
+<mb
+import plotly.express as px
+iris = px.data.iris()
+fig = px.scatter(iris, x='sepal_width', y='sepal_length', color='species')
+fig.show()
+fig.write_html(file = "iris.html", include_plotlyjs = "directory", full_html = False)
+>
+
+
+<subsubsec Gallery>
+
+Image galleries are also supported:
+
+<mb
+\<gallery
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp\> \<caption FormattedText\> \<alt SimpleText\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/ot2-2.webp\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/dandelion.webp\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/ot2.webp\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/plant-care.webp\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/potting.webp\>\>
+    \<img \<url https://static.igem.wiki/teams/5088/wiki/images/examples/roots.webp\>\>
+\>
+>
+
+Rendered version:
+<gallery
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp> <caption FormattedText> <alt SimpleText>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/ot2-2.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/dandelion.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/ot2.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/plant-care.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/potting.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/examples/roots.webp>>
+>

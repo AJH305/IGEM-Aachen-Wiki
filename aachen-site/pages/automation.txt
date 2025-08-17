@@ -1,0 +1,36 @@
+<header
+    <title Automation>
+    <subtitle Increasing Throughput and Reliability with Robotics>
+    <image https://static.igem.wiki/teams/5088/wiki/images/lab/automation/automation-hero.webp>
+>
+
+
+
+<sec Why Automation is Important>
+
+Automation plays a crucial role in modern laboratories, especially when processing large numbers of samples.
+By automating tasks like pipetting, we can significantly increase our throughput and reduce the time required to complete experiments.
+Moreover, automation helps minimize human error, particularly in pipetting, where intra- and inter-individual variability can lead to significant discrepancies in results.
+A study has demonstrated that manual pipetting can introduce considerable imprecision, emphasizing the importance of automation in maintaining consistency and reliability in lab work <doi 10.1515/cclm-2016-0810>.
+
+
+
+<sec Automation using Opentrons OT-2>
+
+<floatimg <url https://static.igem.wiki/teams/5088/wiki/images/lab/automation/ot-2-setup.webp> <caption Opentrons OT-2 Setup> <width 15> <float left>>
+
+While our lab doesn't typically deal with an exceptionally high volume of samples, the need for repeating experiments and avoiding pipetting errors makes automation with the Opentrons OT-2 a valuable asset.
+Thanks to sponsorships from Opentrons, both past and present, iGEM Team Aachen has access to two OT-2 robots, along with a variety of additional materials and instruments.
+These resources have allowed us to efficiently set up large batches of PCR and Golden Gate reactions, as well as other repetitive tasks, ensuring both accuracy and consistency across our experiments.
+Most importantly, the OT-2 helped us immensely in evaluating and characterizing all the parts in our <l <path /part-collection> <content Part Collection>>.
+
+
+
+<sec Automatic Timelapse Creation>
+
+<floatimg <url https://static.igem.wiki/teams/5088/wiki/images/lab/automation/timelapse-setup.webp> <caption Timelapse Setup> <width 15> <float left>>
+
+Beyond typical lab work, our team also utilized automation in creating a <el <url https://video.igem.org/w/h5aPYoVT6MGe2xESi734Uw> <content timelapse of the growth of a dandelion>>.
+
+The setup was composed of a Raspberry Pi 4 Model B with a Camera Module 3.
+It automatically took pictures every 5 minutes for about a month. The code running on the Raspberry Pi can be found in our <el <url https://gitlab.igem.org/2025/software-tools/aachen/-/tree/main/Timelapse> <content git repository>>.

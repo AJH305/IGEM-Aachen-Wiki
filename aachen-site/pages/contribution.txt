@@ -1,0 +1,96 @@
+<header
+    <title Contribution>
+    <subtitle Our contribution to the iGEM community – Testing the 35SCaMV promoter in <i Taraxacum> and <i N. benthamiana>>
+    <image https://static.igem.wiki/teams/5088/registry/contribution/contribution-hero.webp>
+>
+
+
+<section Introduction>
+Our team focussed on introducing the non-model plant <i Taraxacum kok-saghyz> (TKS) and <i Taraxacum officinale> (TO) to the iGEM community. TKS, also known as Russian dandelion, has recently gained significant attention due to its ability to produce natural rubber. Up until now natural rubber is solely produced by Hevea brasiliensis, the para rubber tree which is native to the amazon rainforest. Driving global demand for natural rubber, its cultivation has led to significant deforestation in tropical rainforests. It has become clear that an alternative source for a more sustainable future is needed. In our Project, we propose to utilize TKS in order to ease the environmental impact caused by the increasing demand. As non-model chassis, TKS and TO lack tools and protocols, which are taken for granted in other plant chassis. In order to bridge this gap, we have tested well established Plant SynBio parts from the <el <url https://technology.igem.org/distribution/handbook/> <content distribution kit>>, as well as developed a suite of novel endogenous regulatory TKS parts.
+
+
+In order to test these constructs we had to develop and <l <path /plant> <content optimize current protocols>> going through <l <path /engineering> <content multiple DBTL cycles>>. These transformation protocols range from multiple transient to stable methods which can easily be used in future iGEM projects.
+
+
+<section Parts & Toolbox>
+In the early stages of our project we noticed a severe lack of genetic tools for the engineering of <i Taraxacum kok-saghyz> (TKS) and <i Taraxacum officinale> (TO). Interviews with <l <path /human-practices/challenges/pruefer> <content Prof. Dr. Dirk Prüfer>> and <l <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>> underscored that this lack is one of the major bottlenecks hampering ambitious engineering efforts which would pave the way for dandelion to become a crop of the future.
+
+
+In our discussions with several experts we talked about <l <path /human-practices/legal-political/political> <content changes to European Union (EU) regulations>> regarding genetically modified organisms (GMOs). The EU Parliament is considering exempting certain plants developed through New Genomic Techniques (NGTs) from existing GMO laws. To align with these potential regulatory shifts and ensure that these engineered plants could be used within the EU, we chose to focus on developing <b endogenous regulatory elements>.
+
+
+However, to set these ambitious plans into motion, we first needed a suitable starting ground. For this, we performed extensive literature research, compiling a <l <path /transcriptomics> <content list of various regulatory elements>> which have previously been used. One of the parts which stood out for its extensive use was the Cauliflower Mosaic virus 35S promoter <refs <doi 10.1016/j.phytochem.2012.04.015> <doi 10.1016/j.xinn.2022.100345> <doi 10.1111/pbi.12672> <doi 10.3390/molecules24152703> <doi 10.3389/fpls.2023.1228961> <doi 10.1093/jxb/erz512>>, which shows ubiquitous gene expression across a wide range of plant species <doi 10.1016/j.cpb.2020.100179>. Lucky for us, this exact promoter was included in the iGEM distribution kit under the registry page: <el <url https://parts.igem.org/Part:BBa_J428074> <content BBa_J428074>>.
+
+
+Even though the CaMV35S promoter is one of the most used parts in Plant Synthetic Biology, we were surprised to find that not much information was contained on the corresponding iGEM registry page. In order to document our efforts and help future iGEM teams with useful information, we have added much needed information to this page.
+
+
+In our project we were heavily relying on the 35S promoter and in the following we describe how we used it to be able to test genetic regulatory elements in both <i Nicotiana benthamiana>, <i Taraxacum kok-saghyz> and <i Taraxacum officinale>.
+
+
+<subsection Tarakate – Test construct RUBY [BBa_K5088676]>
+
+
+In the beginning of our project, we created a plasmid termed <el <url https://parts.igem.org/Part:BBa_K5088676> <content Tarakate – Test construct RUBY [BBa_K5088676]>> which includes the RUBY reporter <doi 10.1038/s41438-020-00390-1> previously introduced to the iGEM competition by the <el <url https://2021.igem.org/Team:Bielefeld-CeBiTec> <content iGEM team Bielefeld 2021>>. RUBY is a reporter that ultimately results in the biosynthesis of betalain, a pigment which results in red coloration of plant tissue. We chose this reporter, because successful expression is directly visible by eye and does not require any additional equipment for the measurement of the reporter. The coding sequence is driven by the <el <url https://parts.igem.org/Part:BBa_J428074> <content 35S promoter>>, the 5'UTR region of the Tobacco Mosaic Virus (TMV), called <el <url https://parts.igem.org/Part:BBa_J428087> <content omega sequence>> and the <el <url https://parts.igem.org/Part:BBa_J428089> <content 35S 3'UTR>>. We used this plasmid extensively in the beginning of our project in order to familiarize ourselves, optimize and troubleshoot different transformation protocols and were able to generate RUBY expression in Nicotiana benthamiana (Figure 1, 2, 3) using the leaf infiltration method established by the iGEM Team Bielefeld 2021, generated transient RUBY expression in TO and TKS using leaf infiltration (Figure 4) as well as in TKS using the cut-dip budding method <doi 10.59717/j.xinn-life.2023.100040> (Figure 5).
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/ruby-nb.png> <caption <b Figure 1:> A) <i Nicotiana benthamiana> plants infiltrated with <i A. rhizogenes> K599 and <i A. tumefaciens> GV3101 P19 (negative control). B) <i N. benthamiana> plants treated with <i A. rhizogenes> K599 harboring Test construct RUBY and <i A. tumefaciens> GV3101 P19. The transgenic plants exhibit a strong red pigmentation compared to the WT due to the production of betalains. Photos were taken 3 days after infiltration (dai).>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/nb-ruby-spectrum.png> <caption <b Figure 2:> Absorbance spectrum [450nm-600nm] of <i N. benthamiana> infiltrated plants with Tarakate – Test construct RUBY. Shown are two curves from two individual plants. Plotted is the mean absorbance values of 2 technical replicates of 2 different infiltration spots of a single leaf of one plant. The <el <url https://static.igem.org/mediawiki/2021/0/0c/T--Bielefeld-CeBiTec--21_betalain_mesurement.pdf> <content protocol for Betalain extraction>> was taken from iGEM Bielefeld 2021.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/nb-ruby-platereader.png> <caption <b Figure 3:> Boxplot showing the absorbance level at 535nm of transgenic <i N. benthamiana> plants and non-treated Nicotiana benthamiana plants. This measurement was done in 96 well plate format in clear plates. Each point corresponds to a single infiltration spot which was determined by two technical replicates. Protocol was taken from <el <url https://doi.org/10.1111/nph.20021> <content Chiang et al 2024>> <doi 10.1111/nph.20021>.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/tks-ruby-leaf-infiltration.png> <caption <b Figure 4:> A) WT TKS showing no RUBY expression. B) Successful RUBY expression in TKS C) Two leaf disks from samples of B) were excised and <el <url https://static.igem.org/mediawiki/2021/0/0c/T--Bielefeld-CeBiTec--21_betalain_mesurement.pdf> <content Betalain was extracted>> according to the method introduced by iGEM Bielefeld 2021. The absorbance spectrum was measured in a 96 well plate using a platereader.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/cdb-tks-ruby.jpg> <caption <b Figure 5: Expression of the RUBY reporter in Taraxacum kok-saghyz using cut-dip-budding transformation.>
+(A) <i T. kok-saghyz> bud after transformation. (B) Close-up of the transformed bud showing pigmented tissues, indicating RUBY expression. (C) Development of roots with distinctive red pigmentation characteristic of RUBY expression. (D) Absorbance spectrum showing a clear peak around 535 nm in the transformed line (TKS_pRUBY_CDB) compared to the wild type (TKS_WT), demonstrating successful integration and expression of the RUBY reporter.>>
+
+Next, we used the exact same architecture as the RUBY plasmid, but exchanged the coding sequence for GFP. This plasmid was the next step into the direction of quantitative characterization of endogenous regulatory parts of TKS. This plasmid was named <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>> and tested in <i N. benthamiana>. Our results show a clear difference between WT plants treated with <i A. rhizogenes> K599 and <i A. tumefaciens> GV3101 P19 [negative control] (Figure 6 A, B) and plants infiltrated with the GFP plasmid (Figure 6 C, D).
+
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/nb-pgfp.png> <caption <b Figure 6:> WT <i N. benthamiana> plants treated with <i A. rhizogenes> K599 and <i A. tumefaciens> GV3101 P19 (negative control) under A) normal light conditions and B) under long-wave UV light (395nm). Nb infiltrated with <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>> under C) normal light conditions and D) under long-wave UV light (395nm).>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/nb-pgfp-plot.png> <caption <b Figure 7:> Boxplot showing successful GFP expression in <i N. benthamiana>. Data was generated from individual leaf disks placed abaxial side down into 96 black well plates with clear bottom. 5µl of water was placed in the wells in order for the disks to adhere to the plate. Expression was measured from the bottom using the following parameters: Excitation: 408nm ±6nm; Emission: 510nm ±6nm (average from matrix scan).>>
+
+
+<subsection Tarakate – Consensus measurement construct [BBa_K5088677]>
+
+For our part characterization, we built the plasmid: <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>> (Figure 8). This plasmid consists of two genes for ratiometric characterization of genetic regulatory elements. The first cassette uses the exact same regulatory elements as the previous two plasmids and is used to integrate endogenous parts of TKS in either the Promoter + 5'UTR or the 3'UTR position. The mCherry cassette is used to normalize the data in order to reduce variability and increasing consistency between experiments. The Consensus measurement construct was tested in <i N. benthamiana> and showed great signal-to-noise ratio for both fluorescent reporters (Figure 9, 10 and 11).
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/consensus-sbol.png> <caption <b Figure 8:> SBOL scheme of <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/nb-consensus-construct.png> <caption <b Figure 9:> WT Nb plants treated with A. rhizogenes K599 and A. tumefaciens GV3101 P19 (negative control) under (A) normal light conditions and (B) under long-wave UV light (395nm). Nb infiltrated with Tarakate – Test construct GFP under (C) normal light conditions and (D) under long-wave UV light (395nm). [Note: In our ratiometric measurement construct we opted to use eGFP over avGFP which was used in the other GFP construct; avGFP favors UV light and therefore the signal under long-wave UV is brighter compared to here; read more about our choice of reporters <el <url https://2024.igem.wiki/aachen/engineering> <content here>>].>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/nb-consensus-35s-egfp.png> <caption <b Figure 10:> Boxplot showing successful mCherry expression from the <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>> in N. benthamiana. Data was generated from individual leaf disks placed abaxial side down into 96 black well plates with clear bottom. 5µl of water was placed in the wells in order for the disks to adhere to the plate. Expression was measured from the bottom using the following parameters: Excitation: 470nm ±6nm; Emission: 507nm ±6nm (average from matrix scan).>>
+
+
+<img <url https://static.igem.wiki/teams/5088/registry/contribution/nb-consensus-35s-mcherry.png> <caption <b Figure 11:> Boxplot showing successful mCherry expression from the Tarakate – Consensus measurement construct in N. benthamiana. Data was generated from individual leaf disks placed abaxial side down into 96 black well plates with clear bottom. 5µl of water was placed in the wells in order for the disks to adhere to the plate. Expression was measured from the bottom using the following parameters: Excitation: 570nm ±6nm; Emission: 610±6nm (average from matrix scan).>>
+
+
+<subsection Developing a Comprehensive Handbook
+for the iGEM Community>
+
+<subsubsection A Comprehensive Guide to Dandelion Engineering for Future iGEM Teams>
+
+Our journey with dandelions began with a simple goal: to explore the potential of dandelion as a sustainable source of natural rubber. However, engineering efforts of this scale cannot be solved by a single iGEM team. This is why we wrote this handbook as a guide for future iGEM teams, sharing our insights, challenges, and solutions to pave the way for continued progress.
+
+
+This handbook results from our efforts, designed to be a practical guide for researchers, innovators, and fellow iGEM teams. It compiles the protocols we've refined, insights we've gathered from experts and our own research, and lessons we've learned, making it easier for others to work with dandelions.
+
+
+Inside, you'll find practical advice, historical context, and detailed protocols. Whether you're focused on sustainable rubber production, synthetic biology, or simply curious about the potential of dandelions, we hope this handbook serves you well.
+
+
+We look forward to seeing what new discoveries others will make with dandelions.
+
+<l <path /handbook> <content Read more about our Dandelion Handbook>>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/home/handbook-v2.webp>>

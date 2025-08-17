@@ -1,0 +1,37 @@
+<header
+    <title Dr. Svenja Vinke>
+    <subtitle Post-Doctoral Researcher at the University of Harvard and Member of the Safety & Security Committee of iGEM>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/resize-safety-security-header-1.webp>
+    <parent /human-practices/safety-security>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/vinke/interview-vinke.webp> <width 30>>
+
+
+<section Reason for Contact>
+During our interviews with <link <path /human-practices/safety-security/kellmann> <content Dr. Jan Kellmann>> and <link <path /human-practices/safety-security/hornickel> <content Dr. Sarah Hornickel>>, we realized that part of our project has a dual-use concern. Therefore, we also recognized the need of consulting a biosecurity expert. This led us to meet Dr. Svenja Vinke at the European iGEM meetup in Bielefeld, where she was conducting a workshop on biosafety and biosecurity. We subsequently reached out to her to benefit from her expertise and insights on the subject. Dr. Vinke is a postdoctoral researcher at Harvard University and a member of the iGEM Safety & Security Committee.
+
+
+<quote <text The only way, how this system can actually change, [is] by having more and more people aware that biosecurity risks exist.> <author Dr. Svenja Vinke>>
+
+<section Most Significant Points>
+
+<subsection Neglect of Biosecurity in Project Planning>
+Dr. Vinke emphasized that many iGEM and research teams often overlook biosecurity during the initial planning stages, despite its importance in preventing harm during a real-world application. To raise awareness for this topic, she joined the iGEM Safety & Security Committee, which promotes early consideration of biosecurity concerns.
+
+
+<subsection Evaluating Dual-Use Risks and Biosecurity Frameworks>
+A major biosecurity concern is the so-called "dual-use "aspect, describing the unintended use of civil research and innovations for military purposes. Every research and innovation project has these dual-use aspects, Dr. Vinke stressed. When it comes to evaluating these dual-use concerns, Vinke recommended using biosecurity scans from the Biosecurity Bureau of the Netherlands. However, she pointed out that these frameworks rely on older methodologies and may not fully apply to modern technologies. They can, however, serve as a starting point. The key question to ask when evaluating biosecurity is whether the project has the potential to cause harm, a question that evolves with (bio-)technological advancements.
+
+
+<subsection Challenges in Assessing the non-AMT Project>
+Dr. Vinke found that our non-AMT project, which involves developing an orthogonal virulence plasmid, presents unique challenges from a biosecurity perspective. Since our project enables novel bacteria to transform plants, the created bacteria could be used in malicious ways. The difficulty lies in two factors: firstly, none of the novel bacteria used is a pathogen, which typically triggers greater concern. Secondly, we are developing a tool rather than a product. Tools, she explained, are particularly hard to assess because they can be applied in a wide range of ways, both beneficial and harmful. As an example, Vinke pointed out that our orthogonal plasmid could be used to create plant pathogens which then are used in biological warfare. However, she believes that such misuse is unlikely at this time, as it would not be cost-effective or logistically practical compared to other existing methods for destroying crops. Still, the dual-use nature of tools requires careful evaluation to ensure that their potential for misuse is minimized.
+
+
+<subsection Traceability in Biosecurity vs. Biosafety>
+Vinke pointed out that traceability is more critical in biosafety than in biosecurity. While a genetic barcode can help trace a plasmid in cases of accidental release, it is less useful against malicious intent since it could be removed. However, synthetic plasmids are inherently traceable due to their design, making a barcode optional but potentially helpful in unintended releases.
+
+
+<section Inclusion in Our Project>
+We are deeply thankful to Dr. Svenja Vinke for sharing her expertise and insights in the field of biosecurity. One of the key takeaways from our discussion is that the potential for misuse of our project may grow over time, with increasing (bio-) technological advancements. Additionally, we have reassessed our project with a greater focus on biosecurity and have begun incorporating some of the frameworks that Dr. Vinke recommended, which also helps raise awareness for this concern in our team.

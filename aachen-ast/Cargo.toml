@@ -1,0 +1,14 @@
+[package]
+name = "aachen-ast"
+version = "0.1.0"
+edition = "2021"
+
+
+[dependencies]
+# Page Generation
+quote = { workspace = true, optional = true }
+proc-macro2 = { workspace = true, optional = true }
+
+
+[features]
+generation = ["dep:quote", "dep:proc-macro2"]

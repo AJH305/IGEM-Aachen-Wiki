@@ -1,0 +1,33 @@
+<header <title Women in Science>
+<image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/women-in-science-header1.webp>
+<parent /public-engagement>
+>
+
+
+Our this year's iGEM team, founded by two women and composed of more women than men, embarked on a journey to understand the gender disparity in STEM fields. While gender distribution tends to be balanced at the start of academic careers, the representation of women declines significantly as they climb the career ladder. Many women also leave academia altogether. We were eager to explore the causes behind this trend and what actions we could take to contribute to a more diverse and inclusive scientific environment.
+
+We consulted <link <path /public-engagement/women-in-science/women-representative> <content Dr. Nina Schumacher and Stefanie Riedasch, Women's Representatives>> at Philipps-University Aachen, who explained that women in academia often face unconscious bias. Expectations surrounding behavior differ for men and women, leading to subtle forms of exclusion. They also highlighted that women frequently leave academia due to the disproportionate burden of care work, which is rarely addressed by institutional support systems.
+
+
+To gain further insight, we interviewed two generations of female PIs: <link <path /public-engagement/women-in-science/kahmann-buerstenbinder> <content Prof. Regine Kahmann>>, former director of the Department of Organismic Interactions at the Max-Planck-Institute, and <link <path /public-engagement/women-in-science/kahmann-buerstenbinder> <content Prof. Katharina Bürstenbinder>>, a recently appointed PI at Aachen University, shared their experiences. Both scientists emphasized that success in academia requires full dedication, often at the cost of a traditional work-life balance. Interestingly, they did not see gender as the main factor influencing their careers but acknowledged the importance of mentorship. Prof. Bürstenbinder, who had access to mentorship early on, found it invaluable, while Prof. Kahmann navigated her career without it but strongly recommended seeking support.
+
+
+We also spoke with <link <path /public-engagement/women-in-science/sommer> <content Kaja Sommer>>, who completed her PhD in developmental biology but already decided during her PhD research against continuing in academia due to challenges in balancing work and family life. Her experience reflects the broader issue of work-life balance struggles that often push women away from academic careers, highlighting the need for more flexible and supportive structures within the scientific community.
+
+
+Recognizing the importance of early exposure to science, as part of Germany's annual <link <path /public-engagement/girls-day> <content Girls' Day>>, we organized an event titled "Discover the Wonders of Synthetic Biology". We invited 25 girls, aged 9 to 15, for a day of hands-on scientific experience in our lab. By the end of the day, we observed a marked increase in their enthusiasm for science, with many expressing newfound confidence in their abilities. This event underscored the power of early engagement in fostering interest and potential future careers in STEM.
+
+
+To further address the underrepresentation of women and other FLINTA* (Women, Lesbian, Intersex, Non-binary, Trans, and Agender) individuals in science, we organized a <link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>. This event provided a platform for scientists to present their research in an engaging and accessible way to a wider audience, breaking down barriers between the scientific community and the public. The feedback we received emphasized the need for ongoing dialogue and inclusive events that highlight the contributions of underrepresented groups in science.
+
+
+Through interviews, educational outreach, and community events, our team has tackled the issue of gender disparity in STEM from multiple angles. By promoting mentorship, advocating for flexible career paths, and inspiring the next generation through initiatives like <link <path /public-engagement/girls-day> <content Girls' Day>> and the <link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>, we aim to foster a more inclusive scientific landscape. Our efforts reflect our commitment to driving change and ensuring that science is accessible, equitable, and diverse.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/women-representative.webp> <title <link <path /public-engagement/women-in-science/women-representative> <content Dr. Nina Schumacher and Stefanie Riedasch>>> <text Women's Representatives at the Philipps-University Aachen, Germany>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/buerstenbinder-single.webp> <title <link <path /public-engagement/women-in-science/kahmann-buerstenbinder> <content Prof. Regine Kahmann & Prof. Katharina Bürstenbinder>>> <text Two Generations of Female PIs>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/kaja-sommer.webp> <title <link <path /public-engagement/women-in-science/sommer> <content Kaja Sommer>>> <text PhD Student, Developmental Biology Department>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/girls-day/girlsday-header.webp> <title <link <path /public-engagement/girls-day> <content Girls' Day>>> <text "Discover the Wonders of Synthetic Biology">>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-header.webp> <title <link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>> <text Celebrating Women in Science>>
+>

@@ -1,0 +1,75 @@
+<header
+    <title Dr. Fred Eickmeyer>
+    <subtitle Dandelion Breeder and Managing Director of ESKUSA>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/resize-implementation-header-1.webp>
+    <parent /human-practices/implementation>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/eickmeyer/eickmeyer-gruppe-nah.webp> <caption Dr. Fred Eickmeyer with iGEM Aachen Student Team Members> <width 30>>
+
+
+<quote <text Breeding is a weighted compromise of traits.> <author Dr. Fred Eickmeyer>>
+
+
+<section Reason for Contact>
+Through our interview with <link <path /human-practices/challenges/pruefer> <content Prof. Dr. Dirk Prüfer>>, we realized the importance of looking beyond the laboratory and considering the practical aspects of cultivation and agriculture. To gain deeper insight into the real-world challenges of dandelion breeding, we sought to speak with individuals directly involved in the agricultural practice. Our goal was to better understand the breeding and engineering targets necessary for successful field applications and to learn more about the process of developing desirable traits in dandelions.
+
+
+For this reason, we visited Dr. Fred Eickmeyer, a professional plant breeder and head of ESKUSA, the leading company in seed production for <i Taraxacum kok-saghyz>. As an external plant breeder collaborating with Continental, the fourth-largest tire manufacturer in the world, Eickmeyer has focused on improving the rubber-producing capabilities of <i T. kok-saghyz> and developing seed harvesting methods for large-scale industrial applications.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/eickmeyer/eickmeyer-plants.webp> <caption Dandelions in greenhouse> <width 30>>
+
+
+<section Most Significant Points>
+
+<subsection The Initial Breeding Efforts>
+At the start of our visit, Dr. Fred Eickmeyer explained how his initial efforts focused on increasing the rubber yield of <i Taraxacum kok-saghyz> by crossbreeding plants with high rubber content in their roots. Utilizing NMR spectroscopy for high-throughput screening, he was able to raise the rubber content to 20%. However, he found that plants with higher rubber content faced difficulties growing under field conditions, resulting in lower overall yields. Dr. Eickmeyer highlighted the importance of a balanced breeding approach, suggesting that targeting rubber content between 15% and 18% would optimize plant health and yield without compromising performance in the field.
+
+<subsection Challenges of Dandelion Breeding and the Cultivation>
+During our discussion about the challenges of dandelion breeding and cultivation, Dr. Eickmeyer emphasized the significant time investment required for breeding a single trait through classical methods, which can take years or even decades. One of the specific challenges in dandelion breeding is the plant's high variability – morphology can differ significantly, even among identical clones. Since dandelion remains largely a wild plant and is not yet domesticated like common crops, another key goal is to breed for greater uniformity. This, combined with the time-intensive nature of traditional breeding, presents a unique challenge in developing <i Taraxacum kok-saghyz> as a reliable agricultural crop.
+
+
+<section Proposed Engineering Targets>
+
+
+<subsection Increase of Biomass>
+Dr. Eickmeyer shifted his focus from purely increasing rubber content to improving other traits in <i Taraxacum kok-saghyz> (TKS). One of the primary targets is increasing the plant's biomass, which would naturally result in higher rubber yields without compromising overall plant growth. To achieve this, crossbreeding with <i Taraxacum officinale> (common dandelion), which has a much larger root system, was considered. Initial crossbreeding attempts failed due to genetic incompatibility, but some success has been found with a diploid variety of <i T. officinale>, which is now being bred with TKS to enhance biomass.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/eickmeyer/eickmeyer-dandelions-hands.webp> <caption Dandelion flower and Dandelion seed head> <width 30>>
+
+
+<subsection Importance of Seed Size>
+Another key limitation in scaling up TKS cultivation is the small seed size. Dr. Eickmeyer pointed out that this presents challenges for standard sowing practices, as the small seeds require shallow planting, and conventional farming equipment struggles to handle them efficiently. This makes large-scale sowing difficult. Mechanizing both the sowing and harvesting processes will be critical for the future scalability of TKS as a commercial crop.
+
+
+<subsection Reducing Pesticide Use>
+Pesticide use is a significant concern in dandelion farming because many common herbicides specifically target dandelions. Dr. Eickmeyer proposed that engineering dandelions with larger leaves could help combat this issue. Larger leaves would naturally cover the ground surrounding the plant, preventing weed growth and reducing the need for chemical pesticides. This approach would benefit both farming efficiency and environmental sustainability.
+
+
+<subsection Seed Harvesting and Flower Synchronization>
+Dr. Eickmeyer identified the lack of flower synchronization in TKS as a key challenge, leading to harvesting periods that extend over several weeks. Synchronizing flowering times would greatly improve harvesting efficiency. Another challenge in seed harvesting is the presence of the pappus, the fluffy seed structure, which complicates collection. Specialized harvesting equipment, similar to a vacuum cleaner, has already been developed to capture the seeds in flight, separating them from the pappus before drying and storing.
+
+
+<subsection Plant Morphology>
+In addition to biomass, leaf and root morphology were also key engineering targets discussed with Dr. Eickmeyer. He emphasized that modifications to these structures, whether through selective breeding or genetic engineering, would make the plant more suitable for mechanized harvesting. Such improvements would boost overall yield and reduce labor costs, making TKS a more economically viable crop for large-scale rubber production.
+
+
+<section Inclusion in Our Project>
+After learning about these various engineering targets, we completely shifted the focus of our project. While we initially aimed to increase rubber yield, our discussions with Dr. Eickmeyer revealed more critical agricultural factors – such as seed size, flower synchronization, biomass production, and the variability of dandelion morphology in the field. These are practical challenges we hadn't anticipated in the lab. We realized that modifying leaf and root structures, whether through selective breeding or genetic engineering, would significantly enhance the plant's suitability for mechanized harvesting, ultimately improving yield and reducing labor costs.
+
+
+Engaging with potential users early on highlighted the importance of involving stakeholders from the very beginning. Initially, we underestimated the scope of these challenges, as they are often overlooked in the scientific literature. It was only by consulting with experts and those directly involved in cultivation that we began to understand the full range of issues, from technical hurdles to real-world farming practices. As a result, we shifted the focus of our project from simply increasing rubber yield to developing the foundational genetic tools needed to engineer plant morphology and developmental traits, making <i Taraxacum kok-saghyz> a more viable crop for large-scale rubber production.
+
+
+We wanted to learn more about the challenges of harvesting dandelions on a large scale, so we reached out to <link <path /human-practices/implementation/frank> <content Johannes Frank>>, one of the few dandelion farmers, who was personally recommended to us by Dr. Eickmeyer. Additionally, we wanted to explore how feasible it would be for other farmers to incorporate dandelions into their existing crop rotations and understand the potential challenges they might face. To gain this perspective, we spoke with <link <path /human-practices/implementation/rhiel> <content Sebastian Rhiel>>, a local crop and livestock farmer, and <link <path /human-practices/implementation/gaebert> <content Jana Gäbert>>, a farmer and representative of an agricultural cooperative in Brandenburg, Germany.
+
+
+<tab
+    <row Process | Integration of Part>
+    <row Initial Thought | We initially believed that increasing the rubber yield of Taraxacum kok-saghyz (TKS) through genetic engineering would be the main focus for developing dandelions into a viable rubber crop. We were primarily focused on lab-based solutions, without fully considering the practical agricultural challenges involved in large-scale cultivation.>
+    <row Learning through Interview | Through our discussions with Dr. Fred Eickmeyer, we gained a deeper understanding of the real-world challenges of breeding and cultivating dandelions. Dr. Eickmeyer highlighted critical issues like the need to balance rubber yield with field performance, the difficulty in handling small seed sizes with conventional equipment, the importance of flower synchronization for efficient harvesting, and the high variability of dandelion morphology. He also emphasized the importance of increasing biomass, enhancing leaf and root morphology, and reducing pesticide use through breeding larger-leafed plants.>
+    <row Revisioned Thought | After engaging with Dr. Eickmeyer and other agricultural experts, we shifted our focus from solely increasing rubber yield to addressing key agricultural challenges. We realized that developing the necessary genetic tools to improve biomass, seed size, flower synchronization, and plant morphology is essential to making Taraxacum kok-saghyz a viable, large-scale crop for rubber production. This insight reshaped our project's goals, as we now prioritize practical farming solutions alongside genetic advancements.>
+>

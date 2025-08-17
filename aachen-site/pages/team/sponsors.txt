@@ -1,0 +1,133 @@
+<header
+    <title Sponsors>
+    <image https://static.igem.wiki/teams/5088/wiki/images/sponsors/sponsors-hero.webp>
+    <parent /team>
+>
+
+
+On behalf of our entire team, we would like to sincerely thank all of our sponsors and supporters.
+Your belief in our mission and your generous contributions have been critical to our success.
+Whether through financial backing, resources, or services, your support has allowed us to compete at a high level and push the boundaries of what we can achieve as students.
+This competition has been an incredible learning experience for all of us, and none of it would have been possible without your involvement.
+Your trust and investment in our team have empowered us to grow, innovate, and reach new milestones.
+Thank you for being an integral part of our project and turning our vision into reality.
+
+
+We have grouped our sponsors according to the level of their contribution to our project.
+
+
+Platinum recognition is reserved for sponsors who have made a generous contribution of €5,000 or more.
+
+Gold recognition is awarded to sponsors who have donated between €1,000 and €5,000 or provided material donations worth €4,000.
+
+Silver recognition is given to those who have contributed either €500 to €1,000 in monetary donations or material donations valued between €1,000 and €4,000.
+
+Bronze recognition is designated for sponsors who have contributed less than €500 in monetary donations or provided material donations valued at under €1,000.
+
+
+
+<sec Platinum Sponsors>
+
+<list
+    <e LabForward>
+    <e Opentrons>
+>
+
+<gallery
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/platinum/labforward.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/platinum/opentrons.webp>>
+>
+
+
+<sec Gold Sponsors>
+
+<list
+    <e Behring-Röntgen Stiftung>
+    <e City of Aachen>
+    <e Cultivarium>
+    <e Department of Biology (University of Aachen)>
+    <e Department of Chemistry (University of Aachen)>
+    <e Hessen Trade & Invest>
+    <e Lions Club Braunschweig>
+    <e SYNMIKRO Aachen>
+    <e VAAM (Fachgruppe Umwelt)>
+    <e Venture Farm>
+>
+
+<gallery
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/gold/br-stiftung.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/gold/city-aachen.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/gold/cultivarium.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/gold/synmikro.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/gold/uni-aachen.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/gold/vaam.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/gold/venture.webp>>
+>
+
+
+<sec Silver Sponsors>
+
+<list
+    <e AG Bange>
+    <e AG Søgaard-Andersen>
+    <e Geneious>
+    <e New England Biolabs>
+    <e Semadeni>
+>
+
+<gallery
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/silver/ag-bange.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/silver/geneious.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/silver/new-england-biolabs.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/silver/semadeni.webp>>
+>
+
+
+<sec Bronze Sponsors>
+
+<list
+    <e AG Brune>
+    <e AG Erb>
+    <e AG Höfer>
+    <e AG Thanbichler>
+    <e Beckman Coulter>
+    <e Biomers>
+    <e Dunn Labortechnik GmbH>
+    <e Gender Equality Officer (University of Aachen)>
+    <e GenScript>
+    <e IDT>
+    <e Jena Bioscience>
+    <e MACHEREY-NAGEL>
+    <e Merck Life Science>
+    <e Microcosm earth Center>
+    <e Microsynth>
+    <e NZYtech>
+    <e Studibedarf>
+    <e Twist Bioscience>
+    <e Unveil Bio>
+    <e Zymo Research>
+>
+
+<gallery
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/beckman-coulter.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/biomers.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/dunn.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/genscript.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/idt.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/jena-bioscience.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/merck-life-science.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/microsynth.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/nzytech.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/studibedarf.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/twist-bioscience.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/uni-aachen.svg>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/unveil-bio.webp>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/sponsors/bronze/zymo-research.webp>>
+>
+
+
+<sec Additional Sponsors>
+
+<list
+    <e AG Bürstenbinder>
+>

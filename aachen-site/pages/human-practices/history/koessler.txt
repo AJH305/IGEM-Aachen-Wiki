@@ -1,0 +1,54 @@
+<header
+    <title Gottfried Kößler>
+    <subtitle Expert for the Rubber Production in Nazi Germany and Curator of the Wollheim-Memorial in Frankfurt and Further Exhibitions>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/history.webp>
+    <parent /human-practices/history>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/koessler/koessler-visit-group.webp> <width 30>>
+
+
+<section Reason for Contact>
+We were very happy that we had the chance to visit the <elink <url http://www.wollheim-memorial.de/en/memorial> <content Wollheim-Memorial in Frankfurt>> and interview Gottfried Kößler, an expert for the rubber production in Nazi Germany and the connection to the industries and companies such as I.G. Farben. Gottfried Kößler was in the leading position for creating an exhibition about the role of the company I.G. Farben in the rubber production. Among further engagements and a teaching profession he was responsible for the concept of the Wollheim-Memorial in Frankfurt, which dedicated to Norbert Wollheim who was among Jewish deportees that were sorted into the concentration camp Buna-Monowitz close to Auschwitz which was dedicated to the synthetic rubber production. Norbert Wollheim was the first surviving forced laborer who sued successfully after the end of the Second World War the successor companies of I.G. Farben.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/koessler/koessler-wollheim-memorial.webp> <caption Wollheim-Memorial in Frankfurt, Germany> <width 30>>
+
+<section Most Significant Points>
+
+<subsection Dandelion Rubber Research in Nazi Germany's Industrial Complex>
+The search for alternative rubber sources like dandelion rubber began as early as the 1920s due to high costs of natural rubber importations. However, under Nazi rule, this research took a more sinister turn. Gottfried Kößler emphasizes that the Nazi regime's push for self-sufficiency led to the brutal exploitation of forced labor in concentration camps such as Auschwitz. The camps provided the Nazis with "cheap" labor making what was previously economically unfeasible viable. Kößler explains, <i "The fundamental idea of forced labor, especially in large concentration camps like Auschwitz, was that they had labor that essentially cost nothing.">
+
+
+<subsection Nazi Ideology and Economic Autarky>
+Nazi economic policy was deeply intertwined with its militaristic and ideological goals. Gottfried Kößler points out that, "Research into essential goods like rubber was immediately subsidized after the Nazis took power in 1933." Pushing an already existing research field: The Versailles Treaty's restrictions on explosives production led Germany to seek alternatives in other sectors, including synthetic materials. Research into synthetic rubber, initially a response to economic challenges in the 1920s, became a national priority under the Nazis, who focused on autarky from products like natural rubber from Southeast Asia.
+
+
+<subsection IG Farben and the Development of Synthetic Rubber>
+ IG Farben, a chemical conglomerate, played a pivotal role in the development of synthetic rubber, particularly the creation of Buna, a synthetic alternative to natural rubber. Although Bruna was already developed in the 1920s, it was not economically viable for large-scale production due to high costs. With the Nazi regime's rise to power and its focus on economic autarky, the research was revitalized. Further Gottfried Kößler explained: "It's hard to separate military build-up from the economy in Nazi Germany. The drive for autarky and rearmament started immediately after the Nazis took power in 1933."
+
+
+<subsection Economic and Ethical Implications of Forced Labor>
+The use of forced labor from concentration camps was a means to overcome economic barriers, making production cheaper and supporting the war economy. This dark collaboration between industry and the Nazi regime highlights the complex and disturbing links between scientific research, economic policy, and human exploitation during that time:
+
+
+"I know the logic behind the Nazi's thinking. And actually you could say that during the war, the system of forced labor and forced labor camps grew at the same time, and that meant that real labor tended to be cheaper. And the basic idea of forced labor, especially forced labor in large concentration camps like the one in Auschwitz, with these satellite camps, where Unamonicia was one, was that you had labor that actually cost nothing. The reason was the racist and anti-Semitic ideology of the National Socialist regime."
+
+
+This strategy enabled the establishment of not only the research center for the dandelion (See our interview with <link <path /human-practices/history/blumberg> <content Mareike Blumberg>>) but also synthetic rubber factories like Buna-Monowitz at a lower cost, exploiting thousands of prisoners. The labor-intensive synthetic rubber production meant that forced labor was integral to the industry's functioning during the war.
+
+
+<subsection Concentration Camp Buna-Monowitz>
+<floatimg <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/koessler/koessler-map.webp> <caption Map of the concentration camps Auschwitz and Buna-Monowitz> <width 15> <float left>>
+The Buna-Monowitz camp, established near Auschwitz, was directly tied to the production of synthetic rubber. Prisoners were forced to work under brutal conditions, and many perished due to exhaustion and maltreatment. This exploitation of human labor was a calculated move by the Nazi regime and IG Farben to make the synthetic rubber industry more profitable, reflecting a chilling disregard for human life in the pursuit of industrial and military objectives.
+
+
+<subsection The Legacy of Forced Labor and the Pursuit of Justice>
+After the war, the survivors of the concentration camp Buna-Monowitz, like Norbert Wollheim, sought justice for the atrocities they endured. Wollheim's successful lawsuit against IG Farben's successor companies marked a significant moment in the recognition of corporate complicity in Nazi crimes. However, as Gottfried Kößler notes, much remains undisclosed due to the limited opening of archives from successor companies. The Wollheim Memorial in Frankfurt stands as a symbol of these efforts.
+
+
+<section Inclusion in Our Project>
+Through visiting the memorial and interviewing Gottfried Kößler, we received an inside view of the general overview of the ideological implementation of the rubber research. Further it was of high interest to us to experience the reappraisal of this topic. This gave us the inspiration for <link <path /public-engagement/exhibition-schreiber> <content our own exhibition>>. Further we decided to continue emphasizing the historical dimensions of denlion research, thus we interviewed <link <path /human-practices/history/heim> <content Dr. Susanne Heim>> and <link <path /human-practices/history/blumberg> <content Dr. Mareike Blumberg>>.
+
+We are very thankful that Gottfried Kößler took the time for this interview. It gave us an incredible inside view into the ideological dimension within Nazi Germany of rubber research.

@@ -1,0 +1,62 @@
+<header
+    <title Johannes Frank>
+    <subtitle Dandelion Farmer in Bavaria, Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/resize-implementation-header-1.webp>
+    <parent /human-practices/implementation>
+>
+
+
+<image <width 20> <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/frank/resize-johannes-frank.webp>>
+
+
+<quote <text "The dandelion crop is too underdeveloped to be cultivated well on a large scale"> <author Johannes Frank>>
+
+
+<section Reason for Contact>
+We were happy that we had the chance to talk to Johannes Frank as he is among those farmers who work closely together with dandelion breeder <link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>> from whom we received Johannes Frank's contact. Johannes Frank is one of the few farmers who plant and harvest dandelions.
+
+
+<section Most Significant Points>
+<subsection Labor-Intensive Cultivation>
+Initially, dandelion cultivation required extensive manual labor, including hand-weeding and manual harvesting. Despite technological advancements, dandelions remain labor-intensive, with only 2.7 hectares of Johannes Frank's 70-hectare farm dedicated to the dandelion.
+
+
+<subsection Cultivation Challenges>
+Dandelion cultivation is hindered by various factors, such as the sensitivity of the plants to being sown on previously used fields and their need for specific conditions to germinate. For instance, they require shallow planting and regular watering to ensure germination, which complicates large-scale farming, as we learned from Johannes Frank.
+
+
+<subsection Underdeveloped Crop>
+"The dandelion crop is too underdeveloped to be cultivated well on a large scale". Dandelions are not yet well-developed as a crop, making them economically challenging to grow on a large scale. For more information about the economic side of the dandelion framing see our interview with <link <path /human-practices/economic-stakeholders/venz> <content Dr. Carsten Venz>> from Continental.
+
+
+<subsection Market Viability>
+Currently, dandelions' market value is comparable to wheat and sugar beet, but their cultivation is more complicated and costly, which impacts their profitability. The economic viability of dandelions is inconsistent, with some years being profitable and others not.
+
+
+<subsection Genetic Engineering Potential>
+To improve dandelion cultivation, genetic engineering could play a crucial role in developing varieties that are more vigorous and better suited for deeper planting. This would address one of the main challenges in achieving a more uniform and manageable crop.
+
+
+<subsection Future Prospects>
+The future of dandelion cultivation as an industrial crop depends on simplifying and standardizing the cultivation process, improving plant vigor, and possibly developing new techniques for efficient rubber production from dandelion roots. There is also an emphasis on reducing costs to make dandelion-derived rubber competitive with natural rubber from rubber trees.
+
+
+<section Inclusion in Our Project>
+Thanks to the interview with Johannes Frank, we realized possible application targets on the dandelion that are interesting for genetic engineering in order to help facilitating the cultivation and harvest:
+
+    <list
+    <e root morphology (increase rubber yield to 15-18 % to increase profit)>
+    <e synchronization of flowering to increase the harvesting yield>
+    <e leaf positioning for facilitated harvesting>
+    <e seed size in order to be able to plant the seeds deeper>
+    >
+
+We are very thankful that Johannes Frank took the time for this interview. It gave us an incredible inside view into the demanding work of farming dandelions.
+
+
+<tab
+    <row Process | Integration of Part>
+    <row Initial Thought | Rubber content is the most important trait to be adapted.>
+    <row Learning through Interview | The rubber content is already high enough to have sufficient yield. But other morphological traits are minimizing the harvest.>
+    <row Revisioned Thought | Other plant morphologies of dandelions are more crucial to be adapted in order to facilitate planting and harvesting.>
+>

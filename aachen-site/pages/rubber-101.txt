@@ -1,0 +1,319 @@
+<header
+    <title Rubber 101 – Stretching Boundaries>
+    <subtitle Exploring the Complex World of Natural and Synthetic Rubber>
+    <image https://static.igem.wiki/teams/5088/wiki/images/rubber/rubber-hero.webp>
+>
+
+<section Abstract>
+
+Rubber, both natural and synthetic, is a cornerstone of modern industry, underpinning critical sectors such as transportation, healthcare, and manufacturing. In 2022, global rubber production reached nearly 30 million metric tons, with a near-equal split between natural and synthetic sources. Natural rubber, primarily harvested from the latex of Hevea brasiliensis, remains irreplaceable due to its unique mechanical properties. Conversely, synthetic rubber, derived from petrochemicals, offers versatility and tailored characteristics for specialized applications. The rubber supply chain, dominated by smallholder farmers in Southeast Asia, supports millions of livelihoods but also faces significant challenges, including environmental degradation, labor issues, and vulnerability to diseases like South American Leaf Blight (SALB) <refs <doi 10.1093/aob/mcm133> <doi 10.1016/j.indcrop.2022.114562> <doi 10.1016/j.compag.2020.105442>>. Additionally, the impacts of climate change further threaten the sustainability of rubber production. This overview explores the complexities of the rubber industry, examining the balance between economic benefits and the imperative for environmental and social sustainability. It investigates alternative rubber sources, agricultural practices, and the molecular properties that underpin rubber's essential role in global industries, providing insights into the current state and future prospects of rubber production.
+
+
+<section Introduction>
+
+Rubber is a fundamental material in modern society, integral to industries ranging from transportation and healthcare to manufacturing and consumer goods. Its unique properties, such as elasticity, resilience, and durability render it indispensable across a myriad of applications. The global <b demand for rubber> has surged alongside industrial advancements and the expansion of the automotive sector, highlighting its critical importance to the world economy.
+
+
+Natural rubber, derived primarily from the <b Para rubber tree> (<i Hevea brasiliensis>), is predominantly cultivated in Southeast Asia, where climatic and soil conditions are ideal. This region relies heavily on smallholder farmers who manage rubber plantations, significantly contributing to local economies and providing livelihoods for millions <doi 10.1016/j.compag.2020.105442>. However, small-scale operations presents <b challenges in ensuring sustainable and ethical production practices>. The decentralized nature of these farms complicates traceability and regulation of the supply chain, hindering efforts to address environmental and social issues.
+
+
+Synthetic rubber offers properties that can be tailored to meet specific industrial needs, including enhanced resistance to chemicals and oils. Its production, driven by advancements in chemical engineering, has expanded to keep pace with increasing global demand. However, synthetic rubber has inherent limitations that prevent it from fully replicating the unique qualities of natural rubber. Despite its adaptability, synthetic rubber often lacks the superior elasticity, tensile strength, and resilience that characterize natural rubber, especially under dynamic stress and extreme conditions.
+
+
+Additionally, synthetic rubber's reliance on petroleum raises significant sustainability concerns. The extraction and processing of oil for synthetic rubber production contribute substantially to environmental degradation, including increased greenhouse gas emissions, pollution, and the acceleration of climate change.
+
+
+The rubber industry stands at a crossroads, balancing the need to meet growing demand with the imperative to address significant environmental and social challenges. Issues such as deforestation, biodiversity loss, pollution from chemical inputs, and labor concerns, including child labor, are pressing and demand attention. Additionally, threats from diseases like South American Leaf Blight (SALB) and the broader impacts of climate change jeopardize both yield and the long-term viability of rubber production <doi 10.1093/aob/mcm133>.
+
+
+In response, there is growing interest in alternative rubber sources, such as guayule and the Russian dandelion, which offer potential solutions to some of the industry's sustainability issues.
+
+<section Rubber by the Numbers>
+
+In 2022, global rubber production reached 29.6 million metric tons, divided almost equally between natural and synthetic rubber <webref <title Rubber Industry> <author Malaysian Rubber Council (MRC)> <url https://www.myrubbercouncil.com/industry/world_production.php>>. Of this total, <b 14.6 million metric tons> were natural rubber, with 89% originating from Asia. Thailand and Indonesia lead the global market, producing an average of 4.6 million and 3.2 million metric tons per year, respectively, between 2012 and 2021. Together, these two countries account for 60% of global natural rubber production.
+
+
+Approximately <b 85% of natural rubber is produced by smallholder farmers> on plantations ranging from 0.5 to 10 hectares. This highly fragmented and dispersed cultivation makes traceability difficult and complicates efforts to regulate the supply chain. Despite these challenges, rubber production remains a critical livelihood for many; it is estimated that up to <b 30 million people worldwide> are either fully or partially dependent on rubber cultivation as their primary source of income <doi 10.1016/j.compag.2020.105442>.
+
+
+The remaining portion of global rubber production, around 15 million metric tons, consists of synthetic rubber. The natural and synthetic rubber markets have grown together to meet increasing global demand. In 2023, the global rubber market was valued at USD 46.95 billion and is projected to grow at a compound annual growth rate of 5.08% between 2024 and 2030. This growth is mainly driven by the tire industry, which consumes 73% of the world's natural rubber supply. As global demand for rubber continues to rise, both higher production and improved yields are necessary to keep pace with this growing need.
+
+
+However, the growth in natural rubber production is not without significant social and environmental costs. The expansion of rubber plantations, particularly in Southeast Asia, has contributed to widespread deforestation. Since 1993, over <b 4 million hectares of tropical rainforest have been cleared> to make way for rubber cultivation, and around 1 million hectares of rubber plantations are now located in Key Biodiversity Areas, which are essential for conserving biodiversity and maintaining ecosystem services. The environmental impact is further compounded by pollution and social issues such as the displacement of local communities, child labor, and gender inequality.
+
+
+Rubber's global significance extends beyond tires; there are approximately 50,000 different rubber products in use today, from industrial components and medical devices to everyday consumer goods. As demand continues to grow, balancing the economic benefits of rubber production with the urgent need for environmental and social sustainability will remain a key challenge for the industry moving forward.
+
+<section The Rubber Industry>
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/rubber/rubberproduction.png> <caption <b Figure 1>: Overview of rubber harvesting, transport, processing, and shipping.> <alt Overview of rubber harvesting, transport, processing, and shipping.>>
+
+
+Natural rubber plays a critical role in a wide range of industries, particularly in the production of tires, where it is an essential raw material. The majority of today's world's natural rubber consumption is dedicated to tire manufacturing, contributing between 20% and 40% of the total weight of a tire. The unique properties of natural rubber, such as elasticity and resilience, are fundamental to the structural integrity of tires, enabling them to support vehicle loads and withstand mechanical stresses. These characteristics make natural rubber irreplaceable in the tire industry, where performance, safety, and durability are paramount. Given the tire industry's heavy reliance on natural rubber, ensuring a consistent and reliable supply becomes crucial, highlighting the importance of understanding its complex supply chain.
+
+
+The supply chain for natural rubber is notably complex and highly fragmented, involving multiple layers of actors from smallholder farmers to manufacturers. This intricate network begins with millions of smallholders globally, cultivating rubber on small plots of land. These farmers tap rubber trees daily to extract latex, which they must decide to sell based on fluctuating market prices. The choice of dealer or processor can change daily, making the supply chain highly dynamic and dependent on real-time market conditions.
+
+
+Once harvested, the latex undergoes several stages of refinement and processing to be converted into usable raw rubber. Smallholders typically sell their latex to one of approximately 100,000 dealers, who then pass it on to processing factories. These factories, numbering around 500 globally, are responsible for converting raw latex into the natural rubber used by tire manufacturers and other producers.
+
+
+A notable characteristic of the natural rubber industry is the multiple routes that rubber can take before reaching its final destination. Rubber from the same farm may be sold to several different factories, which mix it with rubber from other farms. By the time the rubber reaches manufacturers, it has often passed through several layers of intermediaries and processing steps. This mixture from various sources means that the same plots of land are likely to supply rubber to a wide range of manufacturers, creating a common pool of raw material that feeds into multiple products across the industry.
+
+
+<section Natural Rubber Production>
+
+<subsection Plants That Produce Rubber>
+
+While more than 2,500 plant species are known to produce natural rubber <web <author J E Bowers> <title Natural Rubber-producing Plants for the United States.> <url https://books.google.com/books/about/Natural_Rubber_producing_Plants_for_the.html?id=66zy2DWRn14C>>, only a few generate the quality and volume required for industrial use <doi 10.1080/07388550701775927>. The <b Para rubber> tree remains the primary source of the world's natural rubber <doi 10.1007/s002530051627>. Table 1 shows the global rubber production and yield for different plant species. <i Hevea brasiliensis> is the main source of natural rubber, producing 14.6 million metric tons in 2022 with yields between 500 and 3,000 kg per hectare per year. In comparison, <i Parthenium argentatum> and <i Taraxacum kok-saghyz> have much lower production, both under 1 million metric ton. Their yields range from 300 to 2,000 kg/ha/year for <i P. argentatum> and 150 to 900 kg/ha/year for <i T. kok-saghyz>.
+
+
+<table
+    <row <b Plant Species> | <b Rubber Source> | <b Global Production (Mt/y)> | <b Yield (kg/ha/y)>>
+    <row <i H. brasiliensis> | Bark laticifers | 14.6 (2022) | ~500-3,000>
+    <row <i P. argentatum> | Bark parenchymal cells | \<1 | 300-2,000>
+    <row <i T. kok-saghyz> | Root laticifers | \<1 | 150-900>
+    <caption <b Table 1:> Global production volume and yield per plant species. Table was adapted from <doi 10.1111/pbi.13181>>
+>
+
+<subsubsection <i Hevea brasiliensis> – The Para Rubber Tree>
+
+Originating in the Amazon rainforest, <i Hevea brasiliensis> is currently the most significant source of commercially used natural rubber. Its journey from Brazil to global plantations began in 1876 when Henry Wickham transported seeds to British India. Of the thousands of seeds collected, just 2,000 successfully germinated, forming the genetic foundation of today's rubber plantations.
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/rubber/henry-wickham.jpg> <caption <b Figure 2>: Henry Wickham, who in 1876 directed an operation smuggling 70,000 rubber tree seeds. Image taken from the Bilblioteca National Digital Brasil> <alt Henry Wickham, who in 1876 directed an operation smuggling 70,000 rubber tree seeds.>>
+
+
+The reliance on this small genetic base has made <i H. brasiliensis> plantations highly susceptible to diseases, especially fungal pathogens. For example, South American Leaf Blight (SALB) has made it difficult to grow this species in its native habitat. As a result, most global production is now concentrated in Southeast Asia.
+In addition to disease challenges, rubber plantations face environmental and health-related issues. The expansion of rubber cultivation in Southeast Asia is one of the major contributors leading to the deforestation of tropical rainforest.
+
+
+While these environmental and disease-related concerns are pressing, there are also specific health considerations associated with natural rubber. The latex from <i H. brasiliensis> contains proteins that can cause allergic reactions in some individuals, which is particularly problematic for those using medical products made from natural rubber. Although this issue affects a smaller portion of the population, it underscores the need for alternative rubber sources that are hypoallergenic.
+
+
+These combined challenges have driven scientific efforts to explore and develop new sources of natural rubber, focusing on species that address environmental sustainability, disease resistance, and health concerns.
+
+
+<subsubsection Parthenium argentatum – Guayule>
+
+A contender for natural rubber production is <i Parthenium argentatum>, or guayule, a desert shrub native to the arid regions of Mexico and Texas <doi 10.1016/j.indcrop.2010.04.018>. Its rubber is comparable to <i Hevea> in quality but offers a critical advantage: it does not contain the proteins that cause latex allergies, making it suitable for healthcare applications <doi 10.1016/j.indcrop.2009.09.012>.
+Guayule produces rubber in its bark, requiring extraction through mechanical or chemical means, contrasting with <i H. brasiliensis>, which stores rubber in a fluid latex form. While guayule has potential as an alternative rubber source, it requires substantial water input for optimal yields, despite being a desert plant. To make guayule competitive for large-scale rubber production, advances in farming practices, rubber extraction methods, and overall efficiency are necessary.
+
+
+<subsubsection <i Taraxacum kok-saghyz> – The Russian Dandelion>
+
+One of the most promising candidates for natural rubber production is <i Taraxacum kok-saghyz> (TKS), commonly known as the Russian dandelion. Native to Central Asia, it produces rubber with properties similar to <i H. brasiliensis>, offering several unique advantages. TKS can grow in temperate climates and can be cultivated as an annual crop, potentially expanding regions for rubber farming and mitigating environmental damage caused by tropical deforestation.
+
+
+Despite these advantages, TKS remains underdeveloped as a crop, with obstacles such as poor weed competition and complex breeding due to high genetic variation and self-incompatibility. Significant improvements in agricultural traits, achieved through genetic and conventional breeding methods, are required for TKS to become a viable commercial source of natural rubber.
+
+
+<subsection Rubber Agricultural Practices>
+
+<subsubsection The Status Quo – <i H. brasiliensis>>
+
+<i H. brasiliensis> trees are typically planted at a density of around 550 trees per hectare. After planting, the trees require about 6 to 7 years of growth before they can be tapped for latex extraction. Once mature, they provide latex for approximately 20 to 30 years before productivity declines, necessitating replanting. On average, these plantations produce around <b 1,500 kilograms of latex per hectare> annually, though this can vary widely based on climate, cultivars, and agricultural practices.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/overview/rubber101/hevea-brasiliensis.jpg> <caption <b Figure 3>: A <i Hevea brasiliensis> (rubber tree) being tapped for latex.>>
+
+
+Many farmers face significant economic challenges, as their livelihoods are closely tied to fluctuating market prices.
+
+
+The establishment of rubber plantations has often led to the clearing of tropical forests, particularly in regions like the Greater Mekong Subregion. This deforestation has severe consequences for biodiversity, as ecosystems are disrupted or lost to make way for rubber monocultures. Monoculture systems weaken ecological resilience and exacerbate environmental issues.
+
+
+Proper management practices – such as fertilization, disease control, and canopy maintenance – are crucial for maintaining tree health and optimizing yields. However, these practices often rely on chemical inputs like pesticides and fertilizers, which pose significant environmental risks. Disease outbreaks, such as South American Leaf Blight (SALB) and leaf fall diseases, can cause substantial economic losses, prompting many plantations to depend heavily on pesticides. This extensive use of chemicals exacerbates soil and water pollution, with potential long-term effects on human health and biodiversity.
+
+
+Farmers are highly vulnerable to the volatility of global rubber prices. Boom-and-bust cycles affect incomes, and during price declines, many struggle to maintain livelihoods. Factors such as climate change and disease outbreaks add further uncertainty, reducing yields and increasing financial strain.
+
+
+In some regions, foreign investments in large-scale rubber plantations have created social challenges. Land concessions to corporations often displace local populations, leading to landlessness and marginalization. This adds to the challenges faced by smallholders already grappling with economic vulnerability and environmental degradation.
+
+<subsubsection <i T. kok-saghyz Cultivation>>
+
+Despite its potential, large-scale cultivation of <i T. kok-saghyz> has yet to be fully realized. Pilot projects and breeding programs are underway in several countries, including the U.S., Canada, Germany, the Netherlands, Spain, and China.
+
+
+The plant is adaptable to various soils and environmental conditions but thrives in temperate climates with high moisture and humus content. Its tolerance to salt, cold, and drought makes it suitable for diverse regions.
+
+
+One of the main agronomic challenges for TKS cultivation is effective weed control. In contrast to native <i Taraxacum> species, TKS has limited competitive ability against local weeds. Weed regulation is particularly critical in the early growth stages, as the plant's leaves form a rosette structure close to the soil surface, which makes it slow to establish complete soil coverage. This delay allows weeds to thrive, and chemical weed control is often necessary until the rosettes expand enough to naturally suppress weed growth. Determining the optimal planting density is crucial to accelerate soil coverage and minimize the need for weed management.
+
+
+Research suggests that a planting density between 2.47 and 4.94 million plants per hectare balances rubber yield and root size. Higher densities promote faster soil coverage but reduce root size, lowering yields. Achieving this balance is key, as rubber yield depends on both root biomass and rubber concentration. Current trials yield 400 to 900 kg of natural rubber per hectare in six months without overwintering. However, to compete with traditional sources, TKS must achieve yields exceeding 1,000 kg/ha, a benchmark not yet consistently met.
+
+
+Another limitation in scaling up TKS cultivation is the small seed size, which poses difficulties in standard sowing practices. The seeds require shallow planting, but handling them efficiently with conventional equipment has proven challenging, reducing the effectiveness of large-scale sowing. Mechanizing both the sowing and harvesting processes is a key area for improvement. Changes in leaf and root structure, through selective breeding or genetic modifications, could enhance the plant's suitability for mechanized harvesting, thereby improving yield and reducing labor costs.
+While progress is being made, challenges in achieving required yield thresholds, weed control, and mechanization must be addressed for TKS to become a viable alternative in the natural rubber market.
+
+
+<subsection Rubber Extraction and Processing>
+
+Rubber is harvested from <i Hevea brasiliensis> trees through a process known as tapping, which involves making a precise cut into the bark to allow latex to flow into collection cups. Trees are typically tapped every two days, with each collection yielding about a cupful of latex containing approximately 50 grams of solid rubber.
+
+
+After collection, the latex is sieved to remove impurities and stabilized with ammonia to prevent premature solidification. Coagulation follows, where an acid is introduced to extract the rubber over about 12 hours, forming a mass known as coagulum. This wet rubber is then repeatedly washed to remove residual impurities.
+
+
+Drying methods, including air drying, smoke drying, or mechanical dewatering, remove moisture to achieve a stable form. The dried rubber is rolled into sheets or formed into blocks for easier handling and transport. Vulcanization, an essential step discovered by Charles Goodyear, enhances durability, elasticity, and strength by heating the rubber and adding sulfur or other chemicals to create cross-links between the polymer molecules.
+
+
+Before vulcanization, rubber processing includes mastication (shearing to reduce polymer chain size), mixing (adding fillers and additives), shaping (through extrusion or molding), and curing (establishing cross-links). Once cured, rubber is ready for further refinement and can be shaped into various forms depending on its intended use. Additives enhance properties such as flexibility, resilience, or resistance to environmental factors, making rubber suitable for a wide range of applications.
+
+<subsection Challenges Facing Natural Rubber Production>
+
+<subsubsection Disease>
+
+One of the most significant threats to natural rubber production is disease, particularly South American Leaf Blight (<b SALB>) caused by the fungus <i Microcyclus ulei>. Confined to South and Central America, SALB has devastated rubber tree populations and poses a constant threat to Southeast Asia's plantations. SALB affects leaves, causing repeated defoliation, weakening trees, and leading to reduced latex yields or tree death. Though SALB has not yet spread to Southeast Asia, the disease is closely monitored due to the catastrophic consequences it could have on global rubber supply chains.
+Management strategies include using more disease-tolerant clones, and fungicide application. However, these measures are costly and labor-intensive, adding additional burdens to smallholder farmers.
+
+
+Other fungal diseases, such as Colletotrichum leaf fall and Corynespora leaf fall, also threaten rubber trees. The monoculture cultivation of <i H. brasiliensis> lacks genetic diversity, making plantations particularly vulnerable to disease outbreaks. Reduced latex yields directly impact smallholder incomes, exacerbating economic vulnerability. The potential for widespread crop failure could lead to poverty, migration, and a shift away from rubber farming, which is often the only source of income for rural communities. In the most severe cases, entire plantations may need to be abandoned, as seen in parts of South America where SALB has rendered rubber cultivation economically unviable.
+
+<subsubsection Climate Change>
+
+Climate change already poses significant challenges to rubber production, threatening sustainability and the livelihoods of millions of farmers. Rubber trees thrive in tropical regions with stable rainfall and moderate temperatures. Shifts in weather patterns and the onset of more extreme climatic conditions are threatening this delicate balance, potentially causing widespread disruptions to rubber production.
+
+
+Unpredictable precipitation leads to prolonged dry seasons or excessive rainfall, stressing trees and reducing latex output. Increased humidity and extended wet seasons favor the proliferation of fungal diseases like Pestalotiopsis, potentially decimating production affected regions. Without effective management and resistant clones, latex yields could be severely compromised.
+
+
+Temperature fluctuations affect latex flow, with both high and low extremes reducing yields. Climate change may alter the geographic distribution of rubber cultivation, rendering traditional areas less favorable while making marginal areas more suitable. This shift may mitigate some of the losses in current production areas but could come with significant ecological costs, particularly if new plantations are established in ecologically sensitive regions.
+
+
+Extreme weather events, such as storms and high winds, damage plantations, with increased frequency and intensity expected. Soil and water management challenges, including runoff and waterlogging, further threaten tree health.
+
+<section Chemical Properties>
+
+Rubber, whether natural or synthetic, is primarily composed of cis-1,4-polyisoprene, a polymer made up of repeating isoprene units. The specific "cis" configuration of the hydrogen atoms around the double bonds in the polymer chain is critical in determining elasticity and flexibility. This molecular arrangement allows the polymer chains to stretch under force and return to their original shape when the force is removed, giving rubber its distinctive elastic properties.
+
+
+In cis-1,4-polyisoprene, the isoprene units are connected through 1,4-addition, with double bonds retaining the cis configuration. This linear, flexible structure is responsible for the high tensile strength, flexibility, and resilience of natural rubber. It allows significant deformation under stress while maintaining structural integrity, making rubber suitable for applications requiring durability and elasticity.
+
+
+Although synthetic versions of polyisoprene can be produced, replicating the exact properties of natural cis-1,4-polyisoprene is challenging. The specific arrangement of polymer chains in natural rubber contributes to its superior mechanical properties, such as elasticity and tear resistance. Synthetic rubbers often do not achieve the same level of elasticity or mechanical performance, highlighting the unique qualities of the natural cis-1,4-polyisoprene structure.
+
+<subsection Natural Rubber Quality>
+
+The quality of natural rubber is intricately tied to its molecular characteristics, particularly molecular weight and the presence of non-rubber components. Higher molecular weight rubber exhibits superior elasticity and mechanical properties, essential for industrial applications like automotive manufacturing.
+
+
+Only a select few species, such as <i Hevea brasiliensis>, <i Taraxacum kok-saghyz>, and <i Parthenium argentatum>, produce rubber with an average molecular weight exceeding <b 1,000 kg/mol>, ensuring necessary mechanical strength and resilience. The structure and regulation of polymer chain elongation also play crucial roles in determining rubber quality.
+
+
+Cross-linking, the process by which polymer chains are bonded together, influences mechanical performance, particularly elasticity, toughness, and solvent resistance. Properly controlled cross-linking imparts strength and durability, but excessive cross-linking can make the material brittle, reducing elasticity. Insufficient cross-linking results in rubber that is too soft, compromising utility in industrial applications.
+
+
+The composition and amount of non-rubber components, such as lipids, proteins, and impurities, also influence quality. Excessive non-rubber components can interfere with processing and reduce longevity, leading to variability in material behavior during manufacturing and affecting elasticity, strength, and durability.
+
+
+From an industrial perspective, purity is a key criterion for rubber quality. Variability in molecular weight or the presence of impurities can lead to product failures, especially in high-performance applications where consistency and reliability are paramount.
+
+
+Table 2 compares the properties of natural rubber produced by different plant species. <i Hevea brasiliensis> has a rubber molecular weight of 1,310 kg/mol and forms gel during processing, which can affect the quality. It is also allergenic, making it problematic for medical use. Its tensile strength and modulus are high, though its elongation is medium.
+
+
+<i Parthenium argentatum>, with a molecular weight of 1,280 kg/mol, does not form gel and is non-allergenic, making it suitable for hypoallergenic applications. It also has high tensile strength and elongation, but a low modulus, meaning it is more flexible.
+
+
+<i Taraxacum kok-saghyz> has the highest molecular weight at 2,180 kg/mol. Like <i P. argentatum>, it does not cause allergic reactions, and it exhibits high tensile strength and modulus, with medium elongation. This makes it a promising alternative for producing strong and durable rubber.
+
+
+<table
+    <row <b Plant Species> | <b Rubber Mw (kg/mol)> | <b Gel> | <b Allergenic> | <b Tensile Strength> | <b Modulus> | <b Elongation>>
+    <row <i H. brasiliensis> | 1,310 | Yes | Yes | High | High | Medium>
+    <row <i P. argentatum> | 1,280 | No | No | High | Low | High>
+    <row <i T. kok-saghyz> | 2,180 | Yes | No | High | High | Medium>
+    <caption <b Table 2:> Different rubber properties from different plant species.>
+>
+
+
+<section Molecular Basics>
+
+Natural rubber is a critical biopolymer produced by plants, essential for numerous industries due to its unique mechanical properties. The molecular basis of rubber production is highly conserved across different plant species, with cis-1,4-polyisoprene being the primary component. While the overall mechanism remains similar, significant variations exist in the specific tissues where rubber is synthesized, regulatory pathways, and the molecular weight and composition of the resulting rubber <doi 10.1007/s002530051627>.
+
+
+At the molecular level, rubber biosynthesis relies on a complex network of genes and enzymes that produce isopentenyl pyrophosphate (IPP), the fundamental monomer for rubber polymerization. Genomic studies have provided insights into the genetic framework underlying rubber production. For instance, the genome of <i Hevea brasiliensis> has revealed 94 genes related to rubber biosynthesis, distributed across 20 gene families. Eighteen of these genes are involved in the cytosolic Mevalonate (MVA) pathway, generating IPP, while 22 function in the plastidic Methylerythritol Phosphate (MEP) pathway, contributing additional IPP.
+
+
+Additional genes are associated with the synthesis of allylic pyrophosphates, essential for initiating polymerization. Proteins like Rubber Elongation Factors (REF) and Small Rubber Particle Proteins (SRPP) are integral to the formation and growth of rubber molecules within rubber particles <refs <doi 10.1093/jxb/erm093> <doi 10.1093/jxb/err363> <doi 10.1111/pbi.13181>>.
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/rubber/rubber-synthesis.webp> <caption <b Figure 4>: Schematic overview of rubber biosynthesis pathway.
+The rubber synthesis pathway involves three phases: (i) formation of isopentenyl pyrophosphate (IPP), (ii) condensation of IPP with dimethylallyl pyrophosphate (DMAPP) to form allylic pyrophosphates (APP) which are needed for the initiation and (iii) the elongation of the rubber molecule (cis-1,4-polyisoprene) through sequential addition of IPP units. The rubber molecules are stored in rubber particles, which are cytosolic structures surrounded by a single phospholipid membrane. The elongation of the rubber molecule also occurs in the rubber particles, facilitated by several proteins, and especially the membrane bound rubber transverase complex.
+(i) The top section shows the two IPP synthesis pathways: the mevalonate (MVA) pathway in the cytosol and methylerythritol phosphate (MEP) pathway in the chloroplast.
+(ii) In the middle section rubber biosynthesis initiation is shown. IPP and its stereoisomer DMAPP can form different allyl pyrophosphates. In this figure geranyl pyrophosphate (GPP) initiates the rubber synthesis by binding to the rubber transferase complex on the rubber particle surface.
+(iii) The bottom section depicts elongation, where IPP units are added to the growing cis-1,4-polyisoprene chain, releasing pyrophosphate (PP) as a byproduct.>>
+
+<subsection Rubber Particles and Laticifers>
+
+Rubber biosynthesis occurs on the surface of rubber particles produced within the cytosol of cells. This process is evident in specialized laticifers found in the bark of <i Hevea brasiliensis> and the roots of <i Taraxacum kok-saghyz>, as well as in adapted bark parenchyma cells in <i Parthenium argentatum>.
+
+
+Rubber particles are surrounded by a single phospholipid membrane, critical for the biosynthesis process. This membrane sequesters biosynthetic proteins that catalyze the addition of new monomeric units, facilitating particle growth. The particles comprise an inner rubber core, a surrounding biomembrane, and free monomeric units in the cytosol, allowing controlled polymerization and preventing premature coagulation.
+
+
+Laticifers are specialized tubular cells responsible for the production and storage of latex. They form an extensive network throughout the plant, enabling efficient transport and storage. Laticifers compartmentalize rubber particles within the cytoplasmic matrix, preventing premature coagulation and ensuring latex remains fluid until harvested.
+
+<subsection Natural Rubber Synthesis>
+
+<subsubsection The MVA and MEP Pathways>
+
+Natural rubber biosynthesis relies on two key metabolic pathways: the mevalonate (MVA) pathway and the methylerythritol phosphate (MEP) pathway, operating in the cytosol and plastids, respectively. Both pathways produce isopentenyl pyrophosphate (IPP) and dimethylallyl pyrophosphate (DMAPP), essential isoprenoid precursors.
+
+
+The MVA pathway begins with acetyl-CoA converted into mevalonic acid (MVA), followed by enzymatic steps forming IPP. Simultaneously, the MEP pathway starts with pyruvate and glyceraldehyde 3-phosphate (G3P), following distinct reactions to synthesize IPP and DMAPP.
+
+
+These precursors serve as building blocks for the polymerization of cis-1,4-polyisoprene, forming the molecular backbone of natural rubber.
+
+
+This complex interaction between compartments and multi enzymatic pathways makes it almost intractable to produce rubber in microbial biotechnology chassis, such as <i S. cerevesiae> or prokaryotic systems like <i E. coli>.
+
+<section Synthetic Rubber>
+
+<subsection History>
+
+The history of synthetic rubber is intertwined with the global demand for natural rubber and challenges due to supply limitations. Natural rubber became increasingly important during the industrial revolution, particularly with the rise of the automotive industry. However, the limited geographical range of rubber tree cultivation posed significant supply risks, especially during periods of geopolitical instability.
+
+
+In response, efforts to develop synthetic alternatives began during <b World War I>. Germany pioneered the development of <b Buna rubber>, providing an alternative despite limitations compared to natural rubber. Continued research led to advancements like Buna-S (styrene-butadiene rubber, SBR) in the 1930s, offering improved performance.
+
+
+During <b World War II>, the need for synthetic rubber intensified as Japan's occupation of Southeast Asia cut off around 90% of the world's natural rubber supply. The United States launched the <b U.S. Synthetic Rubber Program> in 1942, leading to mass production of <b SBR> essential for the war effort.
+
+
+Post-war industrialization saw synthetic rubber production surpass natural rubber. Innovations led to materials like <b neoprene>, <b nitrile rubber>, and <b ethylene propylene diene monomer (EPDM)>, catering to specific requirements. Despite synthetic alternatives, natural rubber remained crucial in applications requiring its unique properties.
+
+<subsection Properties and Application>
+
+Synthetic rubber is an artificial elastomer synthesized from petroleum byproducts. It finds extensive use in the automotive industry and offers tailored physical and chemical properties. However, its production, reliant on petroleum, raises significant sustainability concerns. As the global focus shifts toward reducing fossil fuel dependence, synthetic rubber's environmental impact poses a challenge for long-term sustainability.
+
+
+Advantages of synthetic rubber include superior thermal stability and resistance to oils and chemicals, making it suitable for high-temperature or harsh chemical environments. Enhanced resistance to oxidizing agents increases product lifespan. Drawbacks include lower elasticity and mechanical properties under dynamic stress compared to natural rubber.
+
+
+Types of synthetic rubber include:
+
+<list
+    <e <b Styrene-Butadiene Rubber (SBR)>: Widely used in tire manufacturing for good abrasion resistance and aging stability.>
+    <e <b Polyisoprene>: Mimics natural rubber structure, produced through isoprene polymerization.>
+    <e <b Neoprene>: Synthesized from 2-chlorobutadiene, known for oil and weathering resistance.>
+    <e <b Nitrile Rubber>: Made from butadiene and acrylonitrile, offering excellent resistance to oils and fuels.>
+    <e <b Silicone Rubber>: Composed of silicone polymers, valued for stability and resistance to extreme temperatures.>
+>
+
+Despite synthetic rubber's versatility, natural rubber remains indispensable where superior mechanical properties are required. Both types possess distinct qualities, limiting substitution. Natural and synthetic rubber remain essential in their respective domains due to their unique attributes.
+
+
+<section The Future of Rubber Production>
+
+The future of rubber production hinges on addressing the myriad challenges that threaten the industry's sustainability while meeting ever-growing global demand.
+
+
+One avenue for securing the future is developing and cultivating alternative rubber-producing crops, such as the Russian dandelion (<i Taraxacum kok-saghyz>). These plants offer potential to diversify rubber sources, reduce dependency on <i Hevea brasiliensis>, and mitigate environmental impacts associated with tropical plantations. The Russian dandelion can be cultivated in temperate regions, expanding geographical scope and reducing pressure on tropical ecosystems.
+Advancements in agricultural practices and biotechnology hold promise for enhancing yields and disease resistance. Genetic engineering and selective breeding could produce crops with improved traits, higher latex yields, and an improved plant morphology, which allows for automated agricultural practices. Implementing sustainable farming practices, including agroforestry and intercropping, can enhance biodiversity, improve soil health, and reduce reliance on chemical inputs.
+Addressing social challenges is equally important. Improving smallholder livelihoods through fair pricing, access to technology, and education can foster sustainable practices and enhance community resilience. Certification schemes and supply chain transparency initiatives can promote ethical labor practices and environmental stewardship.
+Recycling and material innovation offer pathways to reduce demand for new rubber. Developing efficient methods for recycling rubber products, particularly tires, can decrease waste and lower pressure on natural resources. Exploring alternative materials and composites that can replace rubber in certain applications may contribute to a more sustainable balance.
+In conclusion, the future of rubber production depends on a multifaceted approach embracing alternative sources, sustainable agricultural practices, technological innovation, and social responsibility. By addressing environmental and social challenges head-on, the industry can move toward a more sustainable and resilient future, ensuring this vital material continues to support global industries for generations to come.

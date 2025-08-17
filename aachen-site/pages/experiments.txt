@@ -1,0 +1,1097 @@
+<header
+    <title Experiments>
+    <image https://static.igem.wiki/teams/5088/wiki/hero-header/experiments-01.jpg>
+>
+
+
+
+<section Plant Protocols>
+
+<subsection Growth and Cultivation of Plants>
+
+<subsubsection Material>
+<list
+<e Small plastic pots (7 x 7 x 8.5 cm)>
+<e Big plastic pots (11 x 11 x 12 cm)>
+<e Big-sized trays (60 x 40 x 7 cm) + lids (on a big tray can be stored for an efficient watering 35 pots)>
+<e Small sized trays (40 x 30 x 7 cm) + lids (on a small tray can be stored for an efficient watering 24 pots)>
+>
+
+
+
+<subsubsection Growth Conditions>
+
+<table
+    <row | <b <i Taraxacum kok-saghyz>> | <b <i Taraxacum officinale>> | <b <i Nicotiana benthamiana>>>
+    <row <b Temperature> | 18°C - 24°C | 18°C - 24°C | 22°C>
+    <row <b Humidity> | 60% humidity | 60% humidity | 60% humidity>
+    <row <b Light Conditions> | 16h/8h long-day conditions | 16h/8h long-day conditions | 16h/8h long-day conditions>
+    <row <b Cold Period Required> | Vernalization period for flowering required | No cold period required | No cold period required>
+    <row <b Germination Time and Conditions> | 1-2 weeks, 9 seeds on moistened soil, germination with lids, Germination capacity 40-50% | 1-2 weeks, 9 seeds on moistened soil, germination with lids | 1-2 weeks, Seeds are sown on moistened soil, germination with high humidity>
+    <row <b Pricking> | After 14 days, Afterwards cultivation in 80% loam soil and 20% clay granulate mix | After 14 days, Afterwards cultivation in 80% loam soil and 20% clay granulate mix | After 10 days, Afterwards cultivation in 80% loam soil and 20% clay granulate mix>
+>
+
+<subsection CTAB and Plant DNA Extraction>
+
+<subsubsection Abstract>
+
+Method to extract gDNA from higher plant tissue. During our project we used this method to amplify putative regulatory elements to further use them in test construct assembly. In addition, gDNA was isolated from potential CRISPR shoots and PCR amplified to verify the genotype.
+
+<subsubsection Material>
+
+<list
+<e 3× CTAB Extraction Buffer (3% CTAB (w/v); 1.4M NaCl; 0.8M Tris-HCl, pH 8.0; 0.5M EDTA, pH 8.0 (autoclaved))>
+<e 2-β-Mercaptoethanol (0.3%)>
+<e Chloroform alcohol (24:1 v/v)>
+<e 5M NaCl>
+<e 3M Potassium Acetate>
+<e Ice-cold 100% Isopropyl Alcohol>
+<e 70% Ethanol>
+<e 1x TE Buffer (10mM Tris-HCl, pH 8.0; 1mM EDTA, pH 8.0, autoclaved)>
+<e Liquid nitrogen>
+<e Pre-chilled mortar and pestle>
+<e Wide-bore pipette tips>
+<e Filter paper or tissue paper>
+>
+
+
+<subsubsection Protocol>
+<enum
+<e <b Preheat the extraction buffer:>
+Preheat the 3× CTAB extraction buffer in a water bath at 65°C. Add 0.3% 2-β-mercaptoethanol to the extraction buffer immediately before use (caution: 2-β-mercaptoethanol produces fumes and is toxic, handle with utmost care)>
+<e <b Grind plant samples:>
+Grind 50 mg of plant material into a fine powder using liquid nitrogen in a pre-chilled mortar and pestle>
+<e <b Add extraction buffer:>
+Add 800 μL of preheated 3× CTAB extraction buffer to the ground plant material. Mix gently with the pestle>
+<e <b Incubate:>
+Transfer the mixture to a 2 mL microcentrifuge tube and incubate in a water bath at 60-65°C for 1 hour. Mix by inverting the tube gently every 20 minutes>
+<e <b Chloroform extraction:>
+After cooling the mixture to room temperature, add an equal volume of chloroform
+alcohol (24:1) and gently invert to mix>
+<e <b Centrifuge:>
+Centrifuge at 13,000 rpm for 15 minutes at room temperature>
+<e <b Transfer aqueous phase:>
+Carefully transfer the upper aqueous phase (containing DNA) to a new 1.5 mL tube using a wide-bore pipette tip. Repeat chloroform extraction if necessary until the upper aqueous phase is clear>
+<e <b Precipitate DNA:>
+Add half the volume (approximately 350 μL) of 6 M NaCl to the aqueous phase, followed by 1/10th the volume (70 μL) of 3 M potassium acetate and 500 μL of ice-cold 100% isopropyl alcohol. Invert gently to precipitate DNA>
+<e <b Incubate:>
+Incubate the mixture at -20°C for 30 minutes>
+<e <b Centrifuge and discard supernatant:>
+Centrifuge at 13,000 rpm for 5 minutes, discard the supernatant, and drain the DNA pellet by inverting the tube on tissue paper>
+<e <b Wash with ethanol:>
+Wash the DNA pellet with 500 μL of 70% ethanol, invert once, and centrifuge again at 13,000 rpm for 5 minutes>
+<e <b Air-dry the pellet:>
+Discard the ethanol, invert the tube on filter paper, and allow the DNA pellet to air dry at room temperature for 15 minutes>
+<e <b Re-suspend DNA:>
+Re-suspend the DNA pellet in 50 μL of 1× TE buffer. Incubate the sample at 50°C for 1-2 hours to ensure complete re-suspension of the DNA>
+<e <b Storage:>
+Store the DNA at -20°C for future use>
+>
+
+<subsection Protoplast Transformation>
+
+<subsubsection Abstract>
+Protoplast transformation is a powerful system for testing transient gene expression. This method allows for high throughput, enabling the use of transformed protoplasts in a variety of applications.
+
+<subsubsection Material>
+
+K3:
+
+
+<list
+<e 4.4 g/l Murashige and Skoog medium (MS)>
+<e 2mM Xylose>
+<e 0.4M sucrose (600 mosmol/l)>
+<e pH of 5.7>
+>
+Note: To ensure that the solution is sterile, sterilize using a 0.22µm filter.
+
+
+K3+:
+
+
+<list
+<e K3 solution>
+<e 1% Cellulase R-10>
+<e 0.5% Mazerozym R-10>
+<e pH of 5.7>
+>
+
+W5P (50ml):
+
+
+<list
+<e 0.15M NaCl>
+<e 0.17M CaCl2>
+<e 5mM KCl>
+<e 5.5mM Glucose>
+<e pH of 5.7>
+>
+Note: To ensure that the solution is sterile, sterilize using a 0.22µm filter.
+
+
+W5 solution (50ml):
+
+
+<list
+<e 2mM MES>
+<e 154mM NaCl>
+<e 125mM CaCl2>
+<e 5mM KCl>
+<e pH of 5.7>
+>
+Note: To ensure that the solution is sterile, sterilize using a 0.22µm filter.
+
+
+MMG solution (50ml):
+
+
+<list
+<e 4mM MES pH 5.7>
+<e 0.4M mannitol>
+<e 15mM MgCl2>
+<e pH of 5.7>
+>
+Note: To ensure that the solution is sterile, sterilize using a 0.22µm filter.
+
+WI solution (50ml):
+
+
+<list
+<e 4mM MES>
+<e 0.5M mannitol>
+<e 20mM KCl>
+<e pH of 5.7>
+>
+Note: To ensure that the solution is sterile, sterilize using a 0.22µm filter.
+
+
+PEG Solution (20ml):
+
+
+<list
+<e 30% PEG 4000>
+<e 0.2M Mannitol>
+<e 100mM CaCl2>
+>
+Note: This solution should be prepare at least 1h before transfection.
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/experiments/protoplast.webp> <width 30>>
+
+<subsubsection Protocol>
+
+
+<enum
+<e Gather 12 plants that are 4 weeks old. 12 plants have a yield for up to 1x10⁷ protoplasts in total. Cut off the third to fifth leaf under the sterile bench.>
+<e Scratch leaves with sandpaper on the abaxial side to get rid of the first cell layer. Then immediately submerge in 10 ml enzyme solution in Petri dishes with the scratched side facing down in solution.>
+<e Incubate the Petri dishes with leaves in the dark at 30°C in an incubator for 4h>
+<e Do softly swirling motions after incubation time to release protoplasts>
+<e Soak up the solution in the Petri dishes using a wide bore serological pipette (be very gentle and soak it up very slowly, to not destroy the very sensitive protoplasts!)>
+<e Fill it in the cell strainer (100 µm) on top of the 50 ml falcon>
+<e Centrifuge the cell suspension at 500 xg for 10 minutes and 4°C>
+<e Three distinct layers should be visible: a pellet (cell debris), relatively clear K3 medium, and a top layer of floating protoplasts (ideally this layer should be several millimeters thick)>
+<e Use a long Pasteur pipette and a peristaltic pump, carefully position it at the bottom of the Falcon tube through the protoplast layer (with the pump turned off), gently tap the Pasteur pipette every few seconds to dislodge protoplasts sticking to it, start the peristaltic pump and soak up the pellet and medium until the protoplast layer reaches the "bend" of the Falcon tube.>
+<e Carefully fill up to 45 ml with W5P buffer and centrifuge at 300 xg for 5 minutes and 4°C>
+<e The protoplasts should now be in the pellet, remove the supernatant and fill up to 25 ml with W5 buffer, and keep on ice for 30 min>
+<e Count protoplasts meanwhile under the microscope using a hemocytometer>
+<e The protoplasts should be settled at the bottom after 30 min on ice, remove supernatant and resuspend at 2x10⁵ protoplasts/ml with MMG solution (now room temperature)>
+>
+
+<b Protoplast transfection>
+
+
+<enum
+<e Use 15 ml tubes and cut off tips>
+<e Add 20 μg Plasmid-DNA>
+<e Add 100 μl protoplast solution and mix gently>
+<e Add 110 μl PEG solution und mix by gently tapping>
+<e Incubate in the dark for 15 min>
+<e Dilute with 440 μl W5 solution and mix by gently tapping or inverting>
+<e Centrifuge at 50 xg for 1 min>
+<e Remove supernatant and resuspend in 250 μl WI solution (amount for 5 wells of 384 well plate)>
+<e Incubate protoplasts in tubes in the dark at 21°C for 24h>
+>
+
+<b Measurement>
+
+
+<enum
+<e Use 384 well plate, black, clear bottom>
+<e Pipette 50 μl in each well (5 wells for every sample)>
+<e Measure in plate reader under appropriate settings (see measurement section)>
+>
+
+<subsection Dandelion Leaf Infiltration via Agrobacterium>
+
+<subsubsection Abstract>
+
+A method to achieve transient gene expression in <i Taraxacum officinale> and <i Taraxacum kok-saghyz> leaves within four days.
+
+<subsubsection Material>
+
+<b Cultivation of the main culture:>
+
+
+<list
+<e LB>
+<e 250 ml baffled flask>
+<e Appropriate antibiotics>
+<e <i Agrobacterium rhizogenes> K599 containing test construct>
+<e <i Agrobacterium tumefaciens> GV3101 P19>
+<e <i Agrobacterium rhizogenes> K599 Wildtype (for negative control)>
+>
+
+
+<b Infiltration buffer>
+
+
+<list
+<e Sterile 10mM MgCl2 solution>
+<e 10µM acetosyringone>
+<e Sterile ddH2O>
+>
+
+<b Infiltration solution>
+
+
+<list
+<e <i Agrobacterium> cultures>
+<e Infiltration buffer>
+<e 50ml Falcon tubes>
+<e Centrifuge>
+<e Photometer>
+<e Aluminum foil>
+<e Incubator>
+<e Bunsen Burner>
+>
+
+<b Leaf Infiltration>
+
+
+<list
+<e Infiltration solution>
+<e 1ml B. Braun Injektion F syringes>
+<e Waterproof marker>
+<e 12 <i Taraxacum kok-saghyz> and <i Taraxacum officinale> plants between 3 - 4 weeks old>
+>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/experiments/leaf-infiltration.webp> <width 30>>
+
+<subsubsection Protocol>
+
+<enum
+<e For leaf infiltration, two Agrobacterium strains are used in each infiltration experiment: one strain contains the tested gene expression construct, and the other contains the RNA silencing suppressor, P19. Begin by preparing 50 ml of the main culture with the Agrobacterium containing the test construct and add appropriate antibiotics. (Don't forget to prepare a culture with an Agrobacterium Wildtype negative control. You will need the negative control later for the leaf disk measurement assay!)>
+<e Incubate at 28°C and 220 rpm until all cultures reach an OD of 0.6 - 0.8. Measure the OD after 4, 5, and 6 hours. If one strain is growing faster than the others, it is advisable to dilute the strain accordingly to synchronize their growth.>
+<e For the infiltration buffer, mix 10mM MgCl2 solution, 10 µM acetosyringone, and sterile ddH2O. Prepare 50 ml for each bacteria culture and an extra for later dilution and measurement.>
+<e Once the main cultures have reached an OD600 between 0.6 - 0.8, one can continue with this step. Transfer the main cultures into 50 ml falcons and centrifuge at 3,000 xg for 10 minutes. After centrifugation, discard the supernatant completely. Then, resuspend the pellet in 50 ml of infiltration buffer and centrifuge it again at 3,000 xg for 10 minutes. Once again, discard the supernatant and resuspend the pellet in 5 ml of the infiltration buffer. Measure the OD of the dissolved pellet in a 1:10 dilution (900 μl of infiltration solution and 100 μl of dissolved pellet) to calculate a final OD of 0.2 for a total volume of 25 ml. This calculated amount of the dissolved Agrobacterium pellet will then be added to a 25 ml infiltration solution filled in a flask. Incubate the finished infiltration solution in a small flask in a shaker at 28°C for 3 hours, covering the flask with aluminum foil to keep it in the dark.>
+<e 3 hours before the infiltration, plants were prepared and overwatered to ensure their stomata were fully open.>
+<e After the 3-hour incubation, add 25 ml of P19 strain infiltration solution to the 25 ml infiltration solution containing the strain with the test constructs, which were prepared in parallel. When combined, the final volume of each strain's infiltration solution will be 50 ml.>
+<e To infuse the leaves, use a 1 ml syringe to fill it with the infiltration solution. Gently press the syringe against the underside of the leaf and inject the solution slowly to prevent squirting. You can mark the infiltration sites with permanent markers.>
+<e After 4 days, there should be transient expression.>
+>
+
+<subsubsection Buffer>
+
+<b Infiltration solution>
+
+
+
+50ml 0.1M MES (pH 5.7)
+
+
+<list
+<e Measure and adjust pH with KOH>
+<e Fill to 50ml with ddH2O>
+<e Sterilize the solution using a syringe and a 0.2 µm filter>
+>
+
+50ml 0.1M MgCl2
+
+
+<list
+<e Dissolve 476.055 mg (molar mass: 95.211 g/mol) in 50 mL ddH2O>
+<e be careful, it is an exothermic reaction and gets warm after adding the water!
+It is recommended to add a little bit of water first, then the MgCl2, and then fill it up to 50 mL in the falcon>
+<e sterile filtrate solution or autoclave it (last one if a higher volume is prepared!)>
+>
+
+<subsection Tobacco Leaf Infiltration via <i Agrobacterium>>
+
+<subsubsection Abstract>
+
+Leaf infiltration is a simple and effective method for characterizing transient gene expression in plants. Tobacco (<i Nicotiana benthamiana>) infiltration is particularly common, and we adapted a protocol from <el <url https://static.igem.org/mediawiki/2021/4/4e/T--Bielefeld-CeBiTec--21_Agroinfiltration.pdf> <content iGEM team Bielefeld 2021>>. A key adaptation was the use of <i Agrobacterium tumefaciens> GV3101, which carries the viral silencing suppressor gene P19 to enhance gene expression by preventing post-transcriptional gene silencing.
+
+<subsubsection Materials>
+
+<list
+<e Acetosyringone>
+<e Infiltration solution>
+<e 1 ml syringes>
+<e Plate reader>
+>
+
+<subsubsection Protocol>
+
+<list
+<e Inoculate a 50ml <i Agrobacterium> culture and let it grow until OD600 0.6-0.8 at 28°C. (Don't forget to prepare a culture with an <i Agrobacterium> Wildtype negative control. You will need the negative control later for the leaf disk measurement assay!)>
+<e Centrifuge the bacterial cultures at 4000 xg for 10 min>
+<e Add acetosyringone to infiltration solution to final concentration of 500µM>
+<e Resuspend pellet in 5ml infiltration solution>
+<e Dilute <i Agrobacterium> suspensions to OD600 1 in 7.5ml infiltration solution containing acetosyringone>
+<e Leave the suspension in the dark for 3h under agitation>
+<e Mix both <i Agrobacterium> strains for a final OD of 0.5 for each strain.>
+<e Press with a 1ml syringe lightly from below against a tobacco leaf and squeeze in the solution gently>
+<e Cut out leaf discs after 3 days and measure the desired output in a plate reader>
+>
+
+Infiltration solution for 50 ml
+
+
+<list
+<e 5ml 0.1M MES (pH 5.7) (do not autoclave!)>
+<e 5ml 0.1M MgCl2>
+<e 50µl Acetosyringone (500mM stock solution)>
+<e Fill ddH2O to 50ml>
+>
+
+<subsection Sterile Plant Transformation>
+<subsubsection Abstract>
+
+A rapid testing system for stable transformation of dandelions with consistent experimental setups.
+
+<subsubsection Materials>
+<list
+<e 70% EtOH>
+<e 12% sodium hypochlorite>
+<e Sterile ddH2O>
+<e 0.5x Murashige and Skoog (MS)>
+<e ventilated agar plates>
+<e Sterile round bleached coffee filters (autoclaved in an aluminum foil bag)>
+<e Scalpel>
+<e Forceps>
+<e Bunsen burner>
+>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/experiments/sterile-trafo-scheme-tks-01.webp> <width 30>>
+
+
+<subsubsection Protocol>
+<b Put seeds on plates>
+
+
+<enum
+<e Soak seeds for 3 minutes in 70% EtOH>
+<e Treat seeds with 1.5% sodium hypochlorite for 10 min>
+<e Rinse thoroughly several times in sterile ddH2O>
+<e Incubate seeds for at least 2 hours to allow imbibition promote swelling>
+<e Plate out seeds with sterile forceps>
+>
+
+<b Transformation>
+
+
+<enum
+<e Prepare the sterile workspace by flaming 1-2 forceps and a scalpel using a Bunsen burner and 70% ethanol. Place them in a sterile Petri dish>
+<e Use the Petri dish lid as a cutting surface. Pour the bacterial culture into an empty Petri dish to use as an immersion bath>
+<e With the sterilized forceps, transfer the first seedling onto the cutting surface and cut at the hypocotyl-root junction with the scalpel>
+<e Work quickly with a few seedlings at a time, as the cut hypocotyls dry out rapidly under sterile conditions. Avoid leaving cut seedlings on the surface for too long>
+<e Place the cut seedlings (without roots) into the bacteria solution and incubate them for about 7 minutes>
+<e Use forceps to place a coffee filter onto a 0.5x MS plate>
+<e Gently remove the seedlings from the bacterial suspension and place them on the 0.5x MS plate with the coffee filter>
+<e Repeat the process until all seedlings have been treated>
+<e Place the plates in growth chamber under appropriate growth conditions for 3 days>
+<e Replace the infected seedlings after 3 days on 0.5x MS plates containing 300 mg/L cefotaxime>
+<e Observe after 10 days after infection (dai)>
+>
+
+<subsubsection Buffer and Media>
+<b MS Medium>
+
+
+Material
+<list
+<e 0.05% (w/v) MES>
+<e 1% (w/v) Sucrose>
+<e 0.22% (w/v) Murashige & Skoog medium (MS)>
+<e 0.8% (w/v) plant agar>
+<e KOH>
+<e Required antibiotics or inducer>
+>
+
+
+Protocol
+
+Dissolve 0.2 g MES, 2 g Sucrose, 0.88 g MS, and 3.2 g plant agar in 400 ml ddH2O. Adjust pH to 5.6 using KOH. Autoclave medium.
+
+<subsection Cut-Dip-Budding>
+
+<subsubsection Abstract>
+
+Cut-dip-budding (CDB) is a fast and low-effort plant transformation method that achieves stable transformation of the shoot and root tissue within 14 days without tissue culture <doi 10.59717/j.xinn-life.2023.100040>. This is our adapted version using an inoculation solution.
+
+<subsubsection Material>
+<list
+<e <i Agrobacterium rhizogenes> strain containing the test construct>
+<e Appropriate antibiotics>
+<e LB medium>
+<e Baffled flasks>
+<e 0.1M MES (pH 5.7)>
+<e 0.1M MgCl2>
+<e ddH2O>
+<e 100µM Acetosyringone>
+<e 50ml falcons>
+<e 4-6 week old dandelion plants>
+<e Non-sterile Petri dishes>
+<e 1:1 earth & vermiculite mix (50% vermiculite, 50% earth)>
+<e Scalpel>
+>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/experiments/cdb.webp> <width 30>>
+
+<subsubsection Protocol>
+<list
+<e Prepare 50 ml main culture with the required antibiotics and let them grow until an OD of ~1. (Don't forget to prepare cultures for a <i Agrobacterium> WT control!)>
+<e For the inoculation solution mix 0.1M MES (pH 5.7), 0.1M MgCl2, sterile ddH2O and 100µM Acetosyringone. Prepare 50 ml for each bacterial culture>
+<e Once the main culture has reached OD600 1, transfer it into a 50ml falcon and centrifuge it at 3500 xg for 10 min. After centrifugation, discard the supernatant and resuspend the pellet again in the inoculation solution>
+<e Store inoculation solutions for 3 h in a flask in the dark>
+<e Fill ventilated Petri dishes half full with a 1:1 vermiculite and earth mix. The plates were moistened with normal tap water>
+<e Use 3-6 week old plants for the experiment. To prepare the plants, start by cleaning the roots with water and then cutting the roots with a diameter of 2mm into segments that are 2-3 cm long. After cutting the roots, pool the root segments in the <i Agrobacterium> infiltration solution without bacteria. Then, inoculate the segments in the inoculation solution for 30 minutes>
+<e Following the inoculation period, put the root segments on plates and keep them in the dark overnight. The next day, move the plates to a well-lit incubator (16 hours light/8 hours dark; approximately 110 µmol*m-2*s-1; 22°C/20°C temperature). Every 4-5 days, the plates have to be moistened (Don't overwater!)>
+<e After 14 days, the first transgenic roots and shoots emerge. After a longer period of time, more transgenic plant material emerges>
+>
+
+<b Infiltration solution for 50ml>
+<list
+<e 5ml 0.1M MES (pH 5.7) (do not autoclave!)>
+<e 5ml 0.1M MgCl2>
+<e 100µl Acetosyringone (100mM stock)>
+<e Fill ddH2O to 50ml>
+>
+
+<section Measurement>
+
+<subsection Betalain Extraction>
+
+<subsubsection Abstract>
+
+Betalain extraction is used to verify the expression of the RUBY reporter spectrophotometrically.
+
+<subsubsection Materials>
+
+<list
+<e Plate reader>
+<e 96-well plate clear bottom>
+<e Beetroot for betalain standard curve>
+<e Liquid nitrogen>
+<e Retsch machine with 5mm metal beads>
+<e 35% EtOH pH 5>
+>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/experiments/betalain-mesurement.webp> <width 30>>
+
+<subsubsection Protocol>
+
+<b Betalain standard>
+
+<list
+<e Weigh 2 mg beetroot and put in 2 ml microcentrifuge tube>
+<e add 1 ml EtOH>
+<e Freeze the microcentrifuge tube in liquid nitrogen>
+<e Put the microcentrifuge tube in the Retsch MM200 with one 5mm beads (settings: P8, 20 Hz, 1 min) (balance the weight on both sides)>
+<e Centrifuge at 1100 rpm for 1 minute>
+<e Transfer the supernatant in a new 2 ml microcentrifuge tube and dilute with 35% EtOH to 2ml>
+<e Measure the Betalain Standard + dilutions absorption at 535 nm in the plate reader>
+>
+
+
+<b Betalain extraction:>
+
+<list
+<e Punch out parts of the infiltrated leaf with cork borer 0.7 mm and put it into 1.5 ml reaction tube>
+<e Add 120µl 35 % EtOH (pH 5) to leaf disc and grind with electric drill>
+<e Again add 100 µl to clean the pestle (200 mL volume)>
+<e Centrifuge at 11.000 rpm at RT for 2 min>
+<e Transfer supernatant (~200µl) to clear 96-well plate and measure the absorption spectrum>
+<e The expected betalain peak should be at 535 nm>
+>
+
+
+<b Plate reader settings:>
+<list
+<e Wavelength start: 300 nm>
+<e Wavelength end: 700 nm>
+<e Wavelength increment: 2 nm>
+<e Bandwidth (1): 5 nm>
+<e Bandwidth (2): 9 nm>
+<e Number of flashes: 25>
+<e Rest period: 0 ms>
+>
+
+<subsection Ratiometric Assays>
+
+<subsubsection Abstract>
+
+A challenge of leaf infiltration and protoplast assays is the variability in transformation efficiency, complicating quantitative measurements across biological replicates. To solve this, we adopted a ratiometric approach, incorporating mCherry as a secondary reporter driven by the Arabidopsis ubiquitin promoter, allowing for normalization and more accurate quantification <doi 10.1038/nmeth.3659>.
+
+<subsubsection Materials>
+
+<list
+<e Plate reader>
+<e 96-well or 384-well plate black, clear flat bottom>
+<e Forceps>
+<e 0.7 mm cork borer>
+>
+
+<subsubsection Protocol for Leaf Disk Measurement>
+<list
+<e Fill every well with 10µl ddH2O>
+<e Punch out the leaf disks using a cork borer. Then, place them with a forceps in the 96-well plate abaxial side down>
+<e Make sure to close the lid in between to prevent dehydration>
+<e We performed all ratiometric leaf disk assays in a plate reader (BMG labtech, CLARIOstar Plus)>
+<e Settings for eGFP (Ex: 472nm ± 6nm, Em: 515nm ± 6nm)>
+<e Settings for mCherry (Ex: 570nm ± 6nm, Em: 610nm ± 6nm)>
+>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/experiments/leaf-infiltration-measurement.webp> <width 30>>
+
+<subsubsection Protocol for Protoplast Measurement>
+
+<list
+<e All ratiometric protoplast measurements were performed using a plate reader (TECAN INFINITE M PLEX)>
+<e Measure autofluorescence (Ex 472 nm, Em 685 nm)>
+<e Measure mCherry (Ex 570 nm, Em 610 nm)>
+<e Measure eGFP (Ex 480 nm, Em 515 nm)>
+>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/experiments/protoplast-meassurement.webp> <width 30>>
+
+<subsection Fluorescence-Based Screening>
+
+<subsubsection Abstract>
+
+We utilized fluorescence-based screening with a binocular microscope to pre-screen transformed plants. This process allowed us to selectively identify and isolate transformed tissue for part characterization, ensuring that only successfully expressing regions were analyzed.
+
+<subsubsection Materials>
+
+We investigated the transformed roots under a high quality fluorescence binocular microscope LEICA TL3000 Ergo using the filters from LEICA MZ10F. Additionally, we took photos utilizing camera Leica DMC4500.
+
+
+
+<subsection Fluorescence Imaging>
+
+<subsubsection Abstract>
+Fluorescent imaging was employed to check for the expression of reporter genes in transfected protoplasts. This method allowed us to visualize the fluorescence signals emitted by eGFP and mCherry in protoplasts 15-24 hours post-transformation. By using this technique, we could assess the success of the transformations and the activity of regulatory elements within the transient expression system.
+
+<subsubsection Material>
+We investigated protoplasts from either <i T. kok-saghyz> or <i T. officinale> under a high quality fluorescence microscope. Hereby one of two setups was used.
+<enum
+<e
+<list
+<e Microscope: Leica STELLARIS 8>
+<e Objective: HC FLUOTAR L 25x/0.95 W VISIR>
+<e Detector: HyD S>
+<e eGFP (Ex: 489nm / Em: 494nm - 535nm)>
+<e mCherry (Ex: 587nm / Em: 593nm - 634nm)>
+<e Autofluorescence (Ex: 472nm / Em: 665nm - 705nm)>
+>>
+<e <list
+<e Microscope: Nikon Ti>
+<e Objective: Plan Apo VC 20x DIC N2>
+<e Camera: Andor Zyla VSC-01427>
+<e eGFP (Ex: 470nm / Em: 500nm - 550nm)>
+<e mCherry (Ex: 575nm / Em: 619nm - 675nm)>
+>>
+>
+
+<subsubsection Protocol>
+Protoplasts were placed under the microscope, and assessed for quality using transmission light. Afterwards, greyscale images were recorded for all desired fluorescence measurements. Afterwards, Images were analyzed, colorized and overlaid using <protected ImageJ 1.54d>. The contrast was adjusted to be the same between all images recorded on the same device.
+
+
+
+
+<section Microbial Methods>
+
+<subsection Growth and Cultivation>
+
+<table
+    <row <b Bacterium> | <b Temperature> | <b Medium>>
+    <row Escherichia coli | 37 °C | LB>
+    <row Agrobacterium | 28 °C | LB>
+    <row Ensifer fredii | 28 °C | LB>
+    <row Mesorhizobium loti | 28 °C | LB>
+    <row Neorhizobium galegae | 28 °C | LB>
+    <row Ochrobactrum cytisi | 28 °C | LB>
+    <row Rhizobium etli | 28 °C | LB>
+    <row Rhizobium leguminosarum | 28 °C | LB>
+    <row Sinorhizobium meliloti 1021 | 28 °C | LB>
+>
+
+
+<table
+    <row <b Antibiotic> | <b Final Concentration for E. coli [µg/ml]> | <b Final Concentration for Alphaproteobacteria [µg/ml]>>
+    <row Kanamycin | 50 | 100>
+    <row Gentamicin | 10 | 30>
+    <row Spectinomycin | 50 | 100>
+    <row Cefotaxime | - | 300>
+>
+
+
+<subsection Preparation of Chemically Competent <i Escherichia coli>>
+
+<subsubsection Abstract>
+The preparation of chemically competent E. coli cells enables the efficient introduction of plasmids through heat shock transformation. The protocol was taken from <el <url https://www.protocols.io/view/preparing-chemically-competent-e-coli-for-transfor-rm7vznd5rvx1/v1/materials> <content here>>.
+
+<subsubsection Protocol>
+
+<b Preculture Growth>
+
+<enum
+<e Streak cell stock on an LB agar plate and grow overnight at 37°C>
+<e Inoculate a single colony from the plate into LB liquid culture and grow overnight with shaking>
+<e Prepare TFB1/TFB2 solutions and store overnight before preparing cells the next day>
+>
+
+<b Competent Cell Preparation>
+<enum
+<e Inoculate an <i E. coli> culture in LB in a 1L flask with MgSO₄ and supplement with MgSO4>
+<e Grow cells by shaking until OD600 = 0.4 – 0.6. This typically takes 1.5-2 hours for most cell lines>
+<e Pre-chill buffers TFB1 and TFB2 on ice. Pre-chill p1000 tips at -20°C>
+<e Gently pellet the culture by centrifugation at 4,000 xg for 10 minutes at 4°C>
+<e Gently resuspend the cell pellet in ice-cold TFB1 (0.4x original volume)>
+<e Pour off media, place cell pellet on ice, and resuspend gently while working on ice>
+<e Incubate the resuspended cells on ice for 15 minutes>
+<e Gently pellet the culture again by repeating centrifugation at 4,000 xg for 10 minutes at 4°C>
+<e Gently resuspend cells in ice-cold TFB2 (1/25th original volume)>
+<e Incubate the resuspended cells on ice for 15 minutes>
+<e Label and pre-chill microfuge tubes on ice>
+<e Aliquot the cells into microfuge tubes on ice>
+<e Flash-freeze the aliquoted tubes by submerging in liquid nitrogen, then store at -80°C>
+>
+
+
+<subsubsection Buffer>
+
+<b TfB1 (Prepare 300ml)>
+<list
+<e 30mM KOAc (98.15 g/mol) 0.883g>
+<e 10mM CaCl2•2H2O (147.01 g/mol) 0.441g>
+<e 50mM MnCl2•4H2O (197.91 g/mol) 2.969g>
+<e 100mM RbCl (120.92 g/mol) 3.628g>
+<e 15% Glycerol 45ml (100% glycerol stock)>
+<e dH2O 220ml, add up until to 290ml>
+>
+*pH to 5.8 with 1.75M Acetic Acid 10-20 drops (SLOWLY)
+*add up until to 300mL with dH2O and 0.2 µm-filter sterilize
+
+
+<b TfB2 (Prepare 300ml)>
+<list
+<e 100mM MOPS (209.26 g/mol) 6.278g>
+<e 75mM CaCl2•2H2O (147.01 g/mol) 3.308g>
+<e 10mM RbCl (120.92 g/mol) 0.363g>
+<e 15% Glycerol 45ml (100% glycerol stock)>
+<e dH2O 220ml, add up until to 290ml>
+>
+*pH to 6.5 with 2M KOH 2-4ml (SLOWLY)
+
+
+<b 2M KOH: 1.122 g (56.11 g/mol) in 10 mL dH2O>
+*add up until to 300 mL with dH2O and 0.2 µm-filter sterilize
+
+
+<b 1M MgSO4 (Prepare 45 ml)>
+Add 11.09g MgSO4•7H2O (246.47 g/mol) to 40ml, add up until 45ml and 0.2 µm-filter sterilize
+
+
+<subsection Heat shock transformation of <i Escherichia coli>>
+
+<subsubsection Abstract>
+Method to introduce foreign plasmid DNA into <i E. coli>.
+
+<subsubsection Material>
+
+<list
+<e LB medium>
+<e LB agar plates with antibiotics>
+<e Heat block>
+>
+
+<subsubsection Protocol>
+
+<list
+<e Thaw stocks of competent cells (100µl in 1.5 ml reaction tube) on ice>
+<e Add DNA (retransformation: 1 µl; cloning 5 µl) and incubate the suspension for 30 min on ice (can be skipped for retransformation)>
+<e Heat shock is done by incubating the cells for 45 seconds at 42°C>
+<e Put samples back on ice for 5 min>
+<e Add 0.5 ml of LB medium and incubate for 1 hour (Amp) or 2 hours (Kan, Cam, Spec etc.) at 37°C shaking in order to obtain antibiotic resistance>
+<e Spread out 25 µl of bacterial suspension on preheated agar plates with required antibiotics>
+<e In case of cloning, spin down cells at 3000 xg for 5 minutes, discard supernatant and resuspend in 50-100 µl before plating out>
+<e Incubate over the night at 37 °C>
+>
+
+<subsection Preparation of Electrocompetent <i Agrobacterium> and Rhizobia>
+
+<subsubsection Abstract>
+
+The preparation of electrocompetent <i Agrobacterium> cells enables the efficient introduction of plasmids through electroporation.
+
+<subsubsection Material>
+
+<list
+<e 10% glycerol solution>
+<e Liquid nitrogen>
+>
+
+
+<subsubsection Protocol>
+
+
+<enum
+<e Streak out Agrobacterium from a cryo-stock on to a solid LB agar plate containing appropriate antibiotics if needed>
+<e Let the plates incubate for 2 days at 28°C>
+<e Inoculate a pre-culture from agar plate of your Agrobacterium strain in 5 ml LB medium (small Erlenmeyer flask, not in tubes) to stationary phase ~ 36-48h (28°C, vigorous shaking)>
+<e Prepare 2 x 100ml LB medium in 2x 500 ml flask>
+<e Inoculate with pre-culture, (which is grown to stationary-phase) to an OD600 of ~0.05>
+<e Prepare 600ml of a 10% glycerol solution and sterile filtrate it (do not autoclave glycerol). Cool the solution down before the protocol starts>
+<e Grow the cells until OD600 of 0.8-0.9 (28°C, vigorous shaking) (timing might be hard, for some strains) Do not take cultures which have higher ODs>
+<e ~30 min before you plan to prepare your cells set the centrifuge to 4°C>
+<e Transfer the cells to 4x 50 ml Falcon conical tubes>
+<e Place tubes on ice for 20 min>
+<e Centrifuge cells 4°C for 15 min at 4,000 xg>
+<e Pour off media completely and resuspend cells in each tube completely but gently with 45 ml of ice-cold 10% glycerol solution>
+<e Centrifuge cells 4°C for 15 min at 4,000 xg>
+<e Pour off media completely and resuspend cells in each tube completely but gently with 45 ml of ice-cold 10% glycerol solution>
+<e Centrifuge cells 4°C for 15 min at 4,000 xg>
+<e Pour off media completely and resuspend cells in each tube completely but gently with 10 ml of ice-cold 10% glycerol solution and combine all of them in one falcon>
+<e Centrifuge cells 4°C for 15 min at 4,000 xg>
+<e Pour off media completely and resuspend cells in each tube completely but gently with 1 ml of ice-cold 10% glycerol solution>
+<e Distribute the cells in 1.5ml microfuge tubes in 100μl aliquots, snap freeze in Liquid nitrogen, store in -80°C, cells are good for at last 6 months>
+>
+
+<subsection <i Agrobacterium> Electroporation>
+
+<subsubsection Abstract>
+Method to introduce foreign plasmid DNA into <i Agrobacterium>.
+
+
+<subsubsection Material>
+<list
+<e Electroporation cuvettes>
+<e Electroporator for electroporation of microorganisms>
+>
+
+<subsubsection Protocol>
+<list
+<e Use 30-50µl of ice cold suspension of electrocompetent bacterial cells>
+<e Mix with 1-4µl plasmid DNA (1-100ng) in a sterile centrifuge tube>
+<e Load mixture into chilled electroporation cuvette (gap = 2mm)>
+<e Set electroporation parameters to 2.5 kV, 25 μF capacitance, and 400 Ohm resistance>
+<e Place electroporation cuvette into cuvette holder and electroporate>
+<e Immediately add 1 ml LB medium to electroporated cell suspension>
+<e Transfer suspension to 1.5 ml centrifuge tube>
+<e Incubate tube at 28°C under constant shaking at 600 rpm (3 h)>
+<e Plate 60µl of each suspension onto LB plates with required antibiotics>
+<e Incubate for two days at 28°C>
+<e Verify colonies by colony PCR>
+>
+
+<subsection Cryostock Preparation>
+
+<subsubsection Abstract>
+
+Cryostock preparation is used to preserve bacterial cultures for long-term storage at -80°C by mixing cells with a cryoprotectant like glycerol. This ensures the bacteria remain viable for future use without continuous subculturing.
+
+
+<subsubsection Material>
+<list
+<e Bacterial culture>
+<e Sterile glycerol>
+<e Cryo tubes>
+<e Liquid nitrogen>
+>
+
+<subsubsection Protocol>
+<list
+<e Spin down 4 mL of your overnight culture grown to mid-log phase at 3500 xg>
+<e Resuspend pellet in LB with 20% sterile glycerol and appropriate antibiotics>
+<e Freeze stocks in liquid nitrogen>
+>
+
+<subsection Bacterial Growth Curve>
+
+<subsubsection Abstract>
+Understanding bacterial growth phases is crucial for optimizing plant transformation efficiency, as their growth stage directly affects transformation success. Growth curves can be monitored either through plate reader measurements or by manually sampling larger cultures grown in Erlenmeyer flasks.
+
+To ensure consistent and reliable results, it is recommended to inoculate cultures in Erlenmeyer flasks and manually measure their optical density (OD) every hour using a photometer. This method provides more precise tracking of bacterial growth, allowing for better timing in downstream transformation experiments. Despite these refinements, the fundamental procedure remains unchanged.
+
+
+<subsubsection Material>
+<list
+<e Plate Reader>
+<e 96 well plate>
+>
+
+<subsubsection Protocol>
+<list
+<e Prepare pre cultures of <i Agrobacterium> strains of interest and let them grow overnight in LB>
+<e Prepare a 96-well plate with LB media containing different strains of interest and an appropriate amount of replicates>
+<e Add <i Agrobacterium> culture to wells to create an OD600 of 0.1 in 200µl>
+<e Do not forget negative controls>
+<e Incubate plate for 48h shaking at 28°C>
+<e Measure OD600 of the plate in a plate reader to receive results>
+>
+
+<subsection Characterization of Antibiotic Resistances in Liquid Culture>
+
+<subsubsection Abstract>
+
+Antibiotic tests are essential for identifying effective antibiotics, ensuring accurate selection and improved efficiency in transformation experiments.
+
+<subsubsection Material>
+<list
+<e Plate reader>
+<e 96-well plate clear flat bottom>
+<e various antibiotics of interest>
+>
+
+<subsubsection Protocol>
+
+<list
+<e Prepare pre cultures of Agrobacterium strains of interest and let them grow overnight in LB without antibiotics>
+<e Prepare 96-well plate with LB media containing different antibiotic concentrations of antibiotics of interest>
+<e Fill wells with plain LB medium for negative and positive controls>
+<e Add Agrobacterium culture to wells to create an OD600 of 0.1 in 200µl>
+<e Incubate plate for 48 h shaking at 28°C>
+<e Measure OD600 of the plate in a plate reader to receive results>
+>
+
+<subsection Characterization of Antibiotic Resistances on Solid Medium>
+
+<subsubsection Abstract>
+
+Antibiotic tests are essential for identifying effective antibiotics, ensuring accurate selection and improved efficiency in transformation experiments.
+
+<subsubsection Material>
+<list
+<e Agar plates with different antibiotics>
+>
+
+<subsubsection Protocol>
+<list
+<e Prepare LB slant agar plates containing different concentrations of antibiotics of interest>
+<e Dilute overnight cultures to the same OD and evenly spread out an appropriate amount>
+<e Incubate plates for 48h at 28°C>
+<e Evaluate bacterial growth on plates to get a rough estimate of the appropriate necessary antibiotic concentration>
+<e For more precise results prepare small agar plates with consistent antibiotic concentrations and repeat the experiment>
+>
+
+<section Toolbox Protocols>
+
+<subsection PCR>
+
+<subsubsection Abstract>
+PCR is a widely used technique to amplify specific DNA fragments. In our experiments, we use PCR both for template generation and to modify DNA sequences by removing unwanted restriction sites.
+
+<subsubsection Material>
+<list
+<e Thermocycler>
+<e PCR reagents>
+>
+
+<subsubsection Protocol>
+<b Reaction setup>
+
+<table
+    <row <b Component> | <b 50 µl Reaction> | <b Final Concentration>>
+    <row Q5 High-Fidelity 2X Master Mix | 25 µl | 1X>
+    <row 10 µM Forward Primer | 2.5 µl | 0.5µM>
+    <row 10 µM Reverse Primer | 2.5 µl | 0.5 µM>
+    <row Template DNA | 2 µl | \< 1,000 ng>
+    <row Nuclease-Free Water | to 50 µl | - >
+>
+
+<b Thermocycler Program>
+
+<table
+    <row <b Step> | <b Temperature> | <b Time>>
+    <row Initial Denaturation | 98°C | 30sec>
+    <row - | 98°C | 10sec>
+    <row 25-35 Cycles | Tm | 30 sec>
+    <row - | 72°C | 30 sec/kb>
+    <row Final Extension | 72°C | 2min>
+    <row Hold | 10°C | - >
+>
+
+<subsection Restriction Digest>
+
+<subsubsection Abstract>
+Restriction digest is used to cut DNA at specific restriction sites, producing distinct fragment patterns. In our workflow, it is used to pre-screen potential cloning constructs, allowing us to verify their integrity before proceeding to sequencing.
+
+
+<subsubsection Material>
+<list
+<e Restriction enzymes with appropriate reaction buffer>
+>
+
+<subsubsection Procedure>
+<enum
+<e Mix appropriate amount of DNA with selected restriction enzyme and suitable reaction buffer for the amount of time and at the recommended temperature>
+<e Load digested DNA on gel and analyze restriction patterns>
+>
+
+<subsection Agarose Gel Electrophoresis>
+
+<subsubsection Abstract>
+
+Agarose gel electrophoresis is used to verify the presence of desired DNA fragments. In our experiments, it also serves to purify PCR samples by separating amplified products from template DNA for further downstream applications such as cloning.
+
+
+<subsubsection Material>
+<list
+<e Agarose>
+<e 1% TAE buffer>
+<e Midori Green DNA stain>
+<e Loading dye>
+>
+
+<subsubsection Protocols>
+<list
+<e Weigh out 1 g of agarose and dissolve it in 100 ml of 1x TAE buffer by heating the mixture (e.g., microwave) until the solution becomes completely clear>
+<e Allow the agarose solution to cool to approximately 60°C and then add 4 µl of Midori Green DNA stain for every 100 ml of agarose solution to visualize the DNA bands>
+<e Pour the agarose solution into the gel casting tray and insert combs>
+<e Let the gel solidify at room temperature>
+<e Prepare your samples by mixing them with loading dye (if not pre-mixed) to allow visualization during electrophoresis>
+<e Carefully load the DNA ladder into one well, and then load your samples into the remaining wells>
+<e Run the gel at 100 V for 30 - 60 minutes, or until the dye front has migrated an appropriate distance through the gel>
+<e After electrophoresis, transfer the gel to a gel imager>
+<e If necessary, excise desired DNA bands under UV light>
+>
+
+<subsection Golden Gate Reaction>
+
+<subsubsection Abstract>
+Golden Gate is a molecular cloning method that enables the efficient and precise assembly of DNA fragments using Type IIS restriction enzymes and T4 ligase. By recognizing non-palindromic recognition sequences, the enzymes cut outside their recognition sites, allowing for the seamless assembly of multiple DNA parts in a single reaction without leaving unwanted scars between the fragments.
+
+<subsubsection Material>
+<list
+<e Type IIS restriction enzymes>
+<e Appropriate buffer>
+<e T4 DNA Ligase>
+<e ddH2O>
+>
+
+<subsubsection Protocol>
+
+<b Reaction Setup>
+
+<table
+    <row <b Reagent> | <b 20 µl reaction>>
+    <row Assembly Parts (20 fmol) | 1 µl of each part>
+    <row T4 DNA Ligase Buffer (10X) | 2 µl>
+    <row PaqCI (R0745; 10 u/μl) | 1 µl>
+    <row PaqCI Activator | 0.75 µl>
+    <row T4 DNA Ligase | 1 µl>
+    <row Nuclease-free Water | to 20 µl>
+>
+<table
+    <row <b Reagent> | <b 20 µl reaction>>
+    <row Assembly Parts (20 fmol) | 1 µl of each part>
+    <row T4 DNA Ligase Buffer (10X) | 2 µl>
+    <row BsaI or BsmBI | 1 µl>
+    <row T4 DNA Ligase | 1 µl>
+    <row Nuclease-free Water | to 20 µl>
+>
+
+<subsubsection Cycler Conditions>
+
+<table
+    <row <b INSERT NUMBER> | <b SUGGESTED ASSEMBLY PROTOCOL>>
+    <row For 1-4 Inserts | 37°C, 1 hr → 55°C, 5 min>
+    <row For 5-10 Inserts | (37°C, 1 min → 16°C, 1 min) x 30 → 55°C, 5 min>
+    <row For 11-20 Inserts | (37°C, 5 min → 16°C, 5 min) x 30 → 55°C, 5 min>
+>
+
+
+<subsection Colony PCR of <i Agrobacterium> and <i Escherichia coli>>
+
+<subsubsection Abstract>
+This rapid screening method is used to verify the presence of desired DNA inserts directly from bacterial colonies.
+
+<subsubsection Material>
+<list
+<e Thermocycler>
+<e OneTaq 2X Master Mix with Standard Buffer (NEB)>
+>
+
+<subsubsection Steps>
+<list
+<e Resuspend part of a single colony in 20 µl ddH2O>
+<e Boil suspension for 10 min at 99 °C>
+<e Spin down suspension for 5 min>
+<e Prepare reaction mix and use 1 µl of supernatant as DNA template>
+<e Always vortex thawed MasterMix and keep reagents on ice>
+>
+
+<b Reaction assembly>
+
+<table
+    <row <b Component> | <b 25 µl Reaction> | <b Final Concentration>>
+    <row OneTaq MasterMix (2X) | 12.5 µl | 1X>
+    <row Forward Primer | 0.5 µl | 10 µM>
+    <row Reverse Primer | 0.5 µl | 10 µM>
+    <row Template | 1 µl | variable>
+    <row ddH2O | to 25 µl | - >
+>
+<b Thermocycler Program>
+
+<table
+    <row <b Step> | <b Temperature> | <b Time>>
+    <row Initial Denaturation | 94 °C | 30 sec>
+    <row - | 94 °C | 30 sec>
+    <row 30 Cycles | Tm | 30 sec>
+    <row - | 68 °C | 1 min/kb>
+    <row Final Extension | 68 °C | 5 min>
+    <row Hold | 8 °C | - >
+>
+
+<section General Media and Buffer>
+
+<subsection Antibiotic Stock Solutions>
+
+Dissolve the stated amount of antibiotic in the specified solution:
+
+
+<table
+    <row <b Antibiotic> | <b Stock Concentration> | <b Solution>>
+    <row Ampicillin | 100 mg/ml | ddH2O>
+    <row Gentamicin | 10 mg/ml | ddH2O>
+    <row Spectinomycin | 50 mg/ml | ddH2O>
+    <row Chloramphenicol | 40 mg/ml | 95% EtOH>
+    <row Kanamycin | 100 mg/ml | ddH2O>
+    <row Cefotaxim | 150 mg/ml | ddH2O>
+    <row Streptomycin | 300 mg/ml | ddH2O>
+>
+
+<subsection LB (Luria Bertani) Medium>
+<list
+<e Dissolve 5g Yeast extract, 5g NaCl and 10g Tryptone in 1l ddH2O>
+<e To prepare LB agar add 15g of agar to 1l of LB medium>
+<e Autoclave the medium>
+>
+
+
+<subsection TB (Terrific Broth) Medium>
+<list
+<e Dissolve 12g tryptone, 24g yeast extract and 4ml 100% glycerol in 900ml ddH2O>
+<e Prepare KPO4 buffer separately (0.17M KH2PO4 and 0.72M K2HPO4 dissolved in ddH2O)>
+<e Autoclave both mixtures separately and then pour 100ml of the buffer into the TB medium>
+>
+
+<section Other Materials>
+<list
+<e Monarch® DNA Gel Extraction Kit Protocol (NEB #T1020)>
+<e NucleoSpin® Plasmid (MACHEREY-NAGEL)>
+<e ZymoPURE II Plasmid Midiprep Kit>
+<e NucleoBond® PC 100 (MACHEREY-NAGEL)>
+>
+

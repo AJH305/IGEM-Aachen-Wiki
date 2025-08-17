@@ -1,0 +1,210 @@
+<header
+    <title Plant Transformation for Dandelion>
+    <image https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/planttransformation-01.webp>
+>
+
+<section Abstract>
+
+Plant projects pose substantial challenges within the short timeframe of an iGEM season. Stable transformations in plants can take months to achieve, even in model species like <i Arabidopsis thaliana>, and even longer for non-model species.
+Part characterization in plants is complicated by lengthy engineering cycles, low throughput, and the complex regulation of gene expression across various tissues and developmental stages. Although faster systems for part characterization exist, they are largely confined to a few well-established plant models.
+To expand the accessibility of plant synthetic biology for iGEM teams, there is a <b significant need for rapid, easy-to-use, non-sterile transformation protocols, as well as efficient transient testing systems>. Non-model species, in particular, often lack these established methods, which limits the availability of regulatory parts necessary for effective engineering.
+
+In response to these challenges, our team focused on <i Taraxacum kok-saghyz> (TKS), a non-model species with significant potential for natural rubber production. Unlike traditional rubber trees, which are restricted to tropical regions and require nutrient-rich soils, TKS can thrive in a broader range of climates.
+However, breeding the desired traits to make TKS commercially viable would take decades – too long to effectively address the pressing issues of deforestation and biodiversity loss linked to rubber cultivation.
+
+
+Recognizing those challenges, we developed four transformation techniques for dandelion. Our primary focus was on fast, transient screening methods to achieve high-throughput part characterization for our toolbox:
+
+<b 1) Leaf Infiltration>
+
+<b 2) Protoplast Transformation>
+
+In addition, we established a stable transformation method capable of regenerating stably transformed <i Taraxacum> shoots within 14 days:
+
+<b 3) Cut-Dip-Budding>
+
+We also implemented a sterile transformation protocol for enhanced transformation efficiency and greater experimental control, particularly for characterizing gene expression in roots:
+
+<b 4) Sterile Transformation>
+
+
+
+
+<section Plant Transformation>
+
+<subsection 1) Leaf Infiltration>
+
+Leaf infiltration is a technique used to introduce foreign DNA, proteins, or molecules into plant tissues, enabling transient gene expression without stable transformation and commonly used in <i Nicotiana benthamiana>.
+It involves infiltrating a solution to the leaf surface, allowing for rapid, non-permanent expression of target genes.
+This method offers several benefits, including fast results, cost-effectiveness by bypassing the need for transgenic plants, and versatility in testing gene constructs or protein interactions.
+
+
+We utilized the method outlined in "Genetic transformation technologies for the common dandelion, <i Taraxacum officinale>" <doi 10.1186/s13007-021-00760-3>.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/leaf-infiltration-1.webp> <caption Figure 1: Illustration of plant transformation in <i Taraxacum> via leaf infiltration> <alt Illustration of plant transformation in Taraxacum via leaf infiltration. Experiments were conducted using Agrobacterium rhizogenes K599 and the RNA silencing suppressor P19 in Agrobacterium tumefaciens GV3101. Both strains were cultured to an optical density (OD600) of 0.6-0.8, harvested by centrifugation, and washed twice with infiltration buffer. The infiltration solution was adjusted to an OD600 of 0.1 in infiltration buffer, supplemented with 10 µM acetosyringone, and incubated in the dark for 3 hours.
+Three-to-four-week-old Taraxacum plants were infiltrated by injecting the solution into the abaxial surface of the leaves using a 1 mL syringe without a needle. Four days post-infiltration, the plants were screened for gene expression to assess transformation efficiency> <width 30>>
+
+
+Experiments were conducted using <i Agrobacterium rhizogenes> K599 and the RNA silencing suppressor P19 in <i Agrobacterium tumefaciens> GV3101. Both strains were cultured to an optical density (OD600) of 0.6-0.8, harvested by centrifugation, and washed twice with infiltration buffer to remove proteins from <i Agrobacterium> that stress the plants and hinder the transformation process.
+The infiltration solution was adjusted to an OD600 of 0.1 in infiltration buffer, supplemented with 10 µM acetosyringone, and incubated in the dark for 3 hours.
+
+Three-to-four-week-old <i Taraxacum> plants were infiltrated by injecting the solution into the abaxial surface of the leaves using a 1 mL syringe without a needle. Four days post-infiltration, the plants were screened for gene expression to assess transformation efficiency (Figure 2).
+
+Read more detailed protocol here (<l <path /experiments#dandelion-leaf-infiltration-via-agrobacterium0> <content Leaf infiltration protocol>>).
+
+
+<image
+    <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/li-tks-pruby-neg.webp>
+    <caption Figure 2: A) WT TKS, infiltrated with WT <i Agrobacterium rhizogenes> K599 and <i Agrobacterium tumefaciens> GV3101, showing no RUBY expression. B) Transgenic TKS RUBY leaves, infiltrated with <i Agrobacterium rhizogenes> K599 <el <url https://parts.igem.org/Part:BBa_K5088676> <content Tarakate – Test construct RUBY [BBa_K5088676] and <i Agrobacterium tumefaciens> GV3101>>>
+    <alt Figure 2: A) Wild-type TKS plants, infiltrated with wild-type Agrobacterium rhizogenes and Agrobacterium tumefaciens GV3101, show no RUBY expression and remain completely green. B) Genetically modified TKS RUBY leaves, infiltrated with Agrobacterium rhizogenes carrying the Tarakate-Test construct RUBY and Agrobacterium tumefaciens GV3101, show distinct red spots at the infiltration sites, indicating successful RUBY gene expression.>
+    <width 30>
+>
+
+
+Additionally, we modified the protocol by heavily watering the plants and covering it with a hood for 3 hours prior to infiltration to facilitate the opening of leaf stomata, thus enhancing the ease of infiltration.
+
+
+<subsection 2) Protoplast Transformation>
+
+Protoplast transformation introduces foreign DNA into plant cells without cell walls, enabling rapid gene expression and precise genetic modification.
+It offers high efficiency and allows researchers to study cellular processes in a controlled environment, making it a key tool in functional genomics.
+Furthermore, it is possible to regenerate whole transgenic plants from transformed protoplasts by culturing them in a suitable regeneration medium supplemented with specific hormones that promote cell division, callus formation, and shoot regeneration.
+
+
+As a starting point, we received guidance from <l <path /human-practices/challenges/pruefer> <content Prof Dr Dirk Prüfer>>, who provided a method for efficient protoplast isolation. For protoplast transfection, we employed techniques described in the publications "<i Arabidopsis> mesophyll protoplasts: a versatile cell system for transient gene expression analysis" and "Genetic transformation technologies for the common dandelion, <i Taraxacum officinale>." <refs <doi 10.1038/nprot.2007.199> <doi 10.1186/s13007-021-00760-3>> We further refined these methods through multiple cycles of optimization to adapt them for our system.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/protoplast.webp> <caption Figure 3: Illustration of plant transformation in <i Taraxacum> via protoplast transformation> <alt The experiment utilized four-week-old Taraxacum plants, where the third to fifth leaves were gently scratched on the abaxial side to remove the outer cell layer. The leaves were then submerged in 10 mL of enzyme solution (1% cellulase R-10 and 0.5% macerozyme R-10) and incubated in the dark at 30°C for 4 hours, with gentle swirling indicating protoplast release. The mixture was filtered through a 100 µm cell strainer and centrifuged, resulting in floating protoplasts, enzyme solution, and cell debris. The debris and enzyme solution were removed, and the protoplasts were washed and counted using a hemacytometer.
+For transfection, polyethylene glycol (PEG) was used with 20 µg of plasmid DNA and 20,000 protoplasts. After a 15-minute dark incubation, the mixture was transferred to a protoplast-optimized solution. Gene expression in the transformed protoplasts was observed between 15 and 24 hours post-transfection> <width 30>>
+
+
+
+The experiment utilized four-week-old <i Taraxacum plants>, where the third to fifth leaves were gently scratched on the abaxial side to remove the outer cell layer.
+The leaves were then submerged in 10 mL of enzyme solution (1% cellulase R-10 and 0.5% macerozyme R-10) and incubated in the dark at 30°C for 4 hours, with gentle swirling indicating protoplast release.
+The mixture was filtered through a 100 µm cell strainer and centrifuged, resulting in floating protoplasts, enzyme solution, and cell debris.
+The debris and enzyme solution were removed, and the protoplasts were washed and counted using a hemacytometer.
+
+For transfection, polyethylene glycol (PEG) was used with 20 µg of plasmid DNA and 20,000 protoplasts. After a 15-minute dark incubation, the mixture was transferred to a protoplast-optimized solution. Gene expression in the transformed protoplasts was observed between 15 and 24 hours post-transfection (Figure 4).
+
+Read more detailed protocol here (<l <path /experiments#protoplast-transformation0> <content Protoplast transformation protocol>>).
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/pp-614.webp> <caption Figure 4: A) WT TKS protoplasts, showing no mCherry and eGFP expression. B) Transgenic TKS protoplasts, transfected with <el <url https://parts.igem.org/Part:BBa_K5088614> <content BBa_K5088614>>, showing mCherry and eGFP expression 17h post transfection. Settings) microscope: Nikon Ti, camera: Andor Zyla VSC-01427, objective: Plan APO VC 20x CIC N2, mCherry: Ex 575nm, Em 647 nm, eGFP: Ex 470nm, Em 525 nm).> <alt Figure 4: A) WT TKS protoplasts, showing no mCherry and eGFP expression. B) Transgenic TKS protoplasts, transfected with BBa_K5088614 showing mCherry and eGFP expression 17h post transfection.> <width 30>>
+
+
+
+We determined that the number of protoplasts increased with extended incubation times of <i Taraxacum> leaves in the enzyme solution. However, a 4-hour incubation was optimal, as longer durations led to reduced protoplast viability.
+
+To minimize damage from protoplast proteases, we maintained the protoplasts on ice during all washing steps.
+
+Additionally, we observed higher transformation efficiency when the protoplasts were incubated in the dark during the transfection process, likely due to reduced stress and activation of defense mechanisms in the protoplasts.
+
+
+<subsection 3) Cut-Dip-Budding>
+
+Cut-dip-budding (CDB) is an innovative plant transformation technique that involves immersing a cut segment of a plant in a transformation solution enriched with <i Agrobacterium>. This process effectively facilitates the introduction of desired genetic material into the plant cells, enabling efficient genetic modification. The benefits of the CDB method include its ease of use and reduced labor requirements compared to traditional transformation techniques <doi 10.1016/j.xinn.2022.100345>.
+
+
+The CDB has been optimized for <i Taraxacum> with a stable transformation method called "Extremely simplified cut-dip-budding," recently reported in "Extremely simplified cut-dip-budding method for genetic transformation and gene editing in <i Taraxacum kok-saghyz>" to regenerate stably transformed dandelion shoots within 14 days without requiring plant tissue culture or specialized equipment <doi 10.59717/j.xinn-life.2023.100040>.
+
+
+This is an even faster stable transformation protocol than for model organism like <i Arabidopsis thaliana> and easy to implement for iGEM teams, since it is not sterile and straight-forward.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/cdb-2.webp> <caption Figure 5: Illustration of plant transformation in <i Taraxacum> via "Extremely simplified cut-dip-budding"> <alt The illustration shows the steps of the CDB. Firstly, the roots of six week old unsterile grown unsterile-grown Taraxacum plants were cut into segments and inoculated in Agrobacterium solution. After inoculation, segments were placed on soil vermiculite mix and incubated for two weeks.> <width 30>>
+
+
+The experiment was conducted using 2-3 mm root segments excised from six-week-old, unsterile-grown <i Taraxacum> plants.
+The ends of the root segments were coated with <i Agrobacterium rhizogenes> K599, which had been grown on solid agar plates.
+<i Agrobacterium rhizogenes> K599 has been identified in the literature as a highly effective strain for the "Extremely simplified cut-dip-budding" technique.
+Additionally, we compared this method with an alternative approach by inoculating the root segments for 30 minutes in an infiltration solution containing acetosyringone, as used in our leaf infiltration protocol.
+
+The treated root segments were then cultivated on moist vermiculite, and after 14 days, new shoots began to regenerate.
+
+However, we observed that transfected root segments more frequently regenerated transgenic roots rather than shoots (Figure 6).
+
+Read more detailed protocol here (<l <path /experiments> <content Cut dip budding protocol>>).
+
+
+<image
+    <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/cdb-pruby.webp>
+    <caption Figure 6: A) WT TKS, inoculated with WT <i Agrobacterium rhizogenes> K599, showing no RUBY expression. B) Transgenic TKS RUBY shoot, inoculated with <i Agrobacterium rhizogenes> K599 <el <url https://parts.igem.org/Part:BBa_K5088676> <content Part: BBa_K5088676>>. C) Transgenic TKS RUBY roots, inoculated with Agrobacterium rhizogenes K599 <el <url https://parts.igem.org/Part:BBa_K5088676> <content Part: BBa_K5088676>>>
+    <alt Figure 6: A) WT TKS, inoculated with WT Agrobacterium rhizogenes K599, showing no RUBY expression. B) Transgenic TKS RUBY shoot, inoculated with Agrobacterium rhizogenes K599 BBa_K5088676 C) Transgenic TKS RUBY roots, inoculated with Agrobacterium rhizogenes K599 BBa_K5088676>
+    <width 30>
+>
+
+
+We observed that transformation efficiency was significantly improved when root segments were inoculated in an infiltration solution containing 100 µM acetosyringone, resulting in a higher number of transgenic roots and shoots regenerating within 14 days.
+
+Acetosyringone is commonly used in plant transformation to enhance the efficiency of <i Agrobacterium>-mediated gene transfer.
+It activates the expression of virulence (vir) genes in <i Agrobacterium>, which are essential for the transfer of T-DNA into plant cells.
+By promoting the bacterium's attachment to plant cells and facilitating T-DNA transfer, acetosyringone increases the overall success rate of the transformation process.
+
+
+
+<subsec 4) Sterile Transformation>
+
+Sterile plant transformation involves introducing foreign DNA into plant tissues under sterile conditions, often using <i Agrobacterium>.
+This technique ensures high transformation efficiency, and characterizes gene expression in roots.
+
+
+As a starting point we orientated on the sterile transformation from <el <url https://2023.igem.wiki/aachen/experiments> <content iGEM Aachen 2023>> and found a nearly similar transformation protocol published in "Aseptic germination and <i Agrobacterium rhizogenes>-mediated transformation of <i Taraxacum kok-saghyz> Rodin" for TKS <doi 10.3117/plantroot.11.64>.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/sterile-trafo-scheme-tks-01.webp> <caption Figure 7: Illustration of plant transformation in <i Taraxacum> via sterile transformation> <alt Seeds are sterilized and plated out on MS plates. Seedlings grow in a sterile environment. After 14 days of growth, the roots are dissected away with a scalpel and inoculated for 30 min in bacteria suspension. After 7-10 days after transformation, transgenic root tissue emerges.> <width 30>>
+
+
+The experiment was conducted by initially sterilizing <i Taraxacum> seeds, which were then dried on sterile filter paper and placed on Murashige and Skoog (MS) medium (<el <url https://2023.igem.wiki/aachen/experiments> <content iGEMAachen 2023>>).
+The sterile seeds were transferred to a growth chamber under controlled climatic conditions.
+For transformation, <i Agrobacterium rhizogenes> cultures were grown to an optical density at 600 nm (OD600) of 0.8-1.0, centrifuged, and resuspended in infiltration buffer.
+Roots of two-week-old seedlings were excised, and the seedlings were inoculated by immersion in the <i Agrobacterium> suspension for 30 minutes.
+
+Following inoculation, the seedlings were incubated in the dark for 24 hours, a crucial step as light exposure can activate plant defense mechanisms, potentially reducing the transformation efficiency. After three days, the seedlings were transferred to MS medium supplemented with cefotaxime to eliminate residual <i Agrobacterium> and mitigate stress induced by the bacteria.
+Transgenic roots were observed 14 days post-transfection, confirming successful transformation (Figure 8).
+Read more detailed protocol here (<l <path /experiments> <content Sterile transformation protocol>>).
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/plant-transformation/sterile-pruby.webp> <caption Figure 8: A) WT TKS, inoculated with WT <i Agrobacterium tumefaciens> ARqua1, showing no RUBY expression. B+C) Transgenic TKS RUBY roots, inoculated with <i Agrobacterium tumefaciens> ARqua1 35S:RUBY (Addgene plasmid #160908).> <alt Figure 8 is showing WT TKS inoculated with WT Agrobacterium tumefaciens ARqua1.
+The seedlings show no Ruby expression. Figure B+C show transgenic TKS Ruby roots 14 days after inoculation with Agrobacterium tumefaciens ARqua1 35S:RUBY (Addgene plasmid #160908)> <width 30>>
+
+
+We collected data on the germination of <i Taraxacum kok-saghyz> (TKS) and <i Taraxacum officinale> (TO) seeds used in our sterile transformation protocol and found that neither TKS nor TO seeds require an additional stratification phase for germination beyond what is described in the literature.
+
+
+During the sterilization process, we observed that TO seeds are more sensitive, exhibiting rapid bleaching.
+To mitigate this, we optimized the sterilization protocol for TO by omitting the initial detergent (Tween 20) wash and starting directly with a 3-minute ethanol soak, as per the standard protocol.
+Subsequently, the seeds were treated with a 1.5% sodium hypochlorite (NaCl) solution for 10 minutes, rather than the 2% solution used for TKS.
+The seeds were thoroughly rinsed several times with sterile MQ water and incubated in sterile water for 2 hours to promote swelling.
+
+
+
+<sec Outlook>
+
+Developing and implementing effective transformation protocols has been crucial for advancing synthetic plant biology, especially in non-model crops like <i Taraxacum kok-saghyz> and <i Taraxacum officinale>.
+Throughout the iGEM season, we successfully tested several transformation approaches, overcoming many challenges.
+These successes reflect the potential for further breakthroughs.
+By refining plant handling techniques and customizing transformation protocols, we were able to achieve promising results, demonstrating that even non-model plants can be effectively transformed.
+With additional refinement, these methods can greatly improve transformation efficiency and enable the introduction of a wider range of traits into <i Taraxacum> species, pushing agricultural applications forward.
+
+
+Non-model plants typically exhibit lower compatibility with <i Agrobacterium>, reducing the efficiency of leaf infiltration.
+Optimization of factors like strain selection, virulence gene expression, and infiltration conditions is vital.
+<i Agrobacterium tumefaciens> GV3101, known for its high virulence and stable T-DNA transfer, is a promising alternative to <i Agrobacterium rhizogenes> K599 for dandelion.
+Furthermore, optimizing the infiltration solution – including <i Agrobacterium> concentration, acetosyringone levels, detergents, and nutrients – can enhance transformation efficiency.
+
+
+Protoplast transformation is another area for improvement.
+Compared to model organisms like <i Arabidopsis thaliana>, which achieve transformation efficiencies of 60%-90%, our protoplast system requires optimization of parameters such as PEG concentration and DNA quantity to boost efficiency.
+
+
+In our cut-dip-budding (CDB) experiments, transgenic roots were successfully potted and segmented for transgenic shoot regeneration.
+To enhance shoot formation, cytokinins such as Benzylaminopurine (BAP) have shown promise due to their ability to promote shoot proliferation, particularly in simplified transformation methods.
+
+
+In the sterile transformation of dandelion seeds, low germination rates persisted despite stratification, pointing to the need for optimization.
+Gibberellins could improve seed germination by breaking dormancy and promoting growth.
+However, contamination following seed sterilization remains a challenge, highlighting the need for further optimization of sterilization protocols to reduce contamination and increase transformation success in controlled agricultural systems.
+
+
+By addressing these areas, it is possible to further advance plant transformation techniques in non-model crops, contributing to more efficient and easy adaptable protocols for future iGEM teams.

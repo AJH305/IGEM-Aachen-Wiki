@@ -1,0 +1,98 @@
+<header
+    <title Exhibition>
+    <subtitle at the Botanical Garden>
+    <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-header-2.webp>
+    <parent /public-engagement>
+>
+
+
+<section Interview Jana Schreiber>
+<subsection Reason for Contact>
+Involving the general public in our project has been a key focus from the very beginning. This commitment was further reinforced by insightful interviews with
+<l <path /human-practices/history/heim> <content Dr. Susanne Heim>> and
+<l <path /human-practices/history/koessler> <content Gottfried Kößler>>, both of whom highlighted the significance of openly sharing the
+<l <path /human-practices/history> <content history of the Russian dandelion>>. To effectively engage the public with this important topic, we decided to organize an exhibition that would comprehensively showcase our entire project. To ensure a successful exhibition, we reached out to <b Jana Schreiber>, a board member of the Aachen House of Romanticism, who actively contributes to the development of exhibitions and lectures.
+
+
+<subsection Most Significant Points>
+
+<quote
+<text [...] it's not just about imparting knowledge, it's also about encouraging people to think and reflect for themselves.> <author Jana Schreiber>>
+
+
+<subsubsection First Steps>
+
+Jana Schreiber emphasized that the first step in planning an exhibition is defining the target group and assessing their prior knowledge. This helps to balance the amount of information presented and prevents overwhelming visitors. Age-specific design considerations are also key, as are logistics such as space, object limits, and poster creation timelines.
+
+
+<subsubsection Critical Topic Development>
+
+To present controversial topics, such as research on dandelions during the Nazi era, Jana Schreiber advised clarifying the core message beforehand. Knowing the key takeaway ensures that the content is clear and impactful, allowing for a focused narrative that guides the audience through complex historical contexts. This preparation helps frame sensitive material in a way that encourages critical engagement while minimizing misunderstandings.
+
+
+<subsubsection Crafting Effective and Engaging Science Exhibits>
+
+Schreiber recommended starting with a clear central message and revisiting it throughout poster development to ensure consistency. She emphasized using concise, accessible text, with visual aids and bolding for key points. Interactive elements like quotes, surveys, and voting tools can engage visitors, and clear headlines should immediately convey the poster's content. By using multiple media types – images, quotes, and exhibits – exhibitions can effectively communicate science to diverse audiences, even in non-traditional settings.
+
+
+
+<subsection Output we took from the Interview for Our Exhibition>
+For our planned exhibition, Jana Schreiber's advice provided valuable input for improving poster and exhibit designs. We focused on making texts more concise and visually engaging, while ensuring thematic coordination across all materials. Additionally, we aimed to incorporate interactive elements, such as poster surveys and tactile exhibits. We believe these insights will not only benefit us but also help future iGEM teams enhance communication and ensure that exhibitions leave a lasting impact.
+
+
+
+
+
+
+<section Exhibition>
+
+
+<subsection Before the Exhibition>
+At the two-day Plant Market held in the Botanical Garden of Aachen in September, we had the invaluable opportunity to present our project to a diverse audience. Visitors ranged in age and background, from children to adults, with some students also expected to attend. The common thread connecting attendees was their shared interest in plants, as most came to purchase plants or seeds. However, this broad spectrum of visitors presented a challenge: the varying levels of knowledge and differing media preferences required us to carefully adapt our communication strategy to engage all participants effectively.
+
+
+<slider
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-dandelion-3.webp> <caption <b Figure 1:> Exhibits of <i T. kok-saghyz> (left) and <i T. officinale> (right).>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-rubber-cut.webp> <caption <b Figure 2:> Exhibits of everyday objects, which rely on rubber.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-survey-cut.webp> <caption <b Figure 3:> Survey regarding opinions on dandelion and rubber.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-tire.webp> <caption <b Figure 4:> Exhibit of a bicycle tire, made from dandelion rubber.>>
+>
+
+
+<subsubsection Preparing Exhibits>
+
+To understand public concerns regarding our project, we developed posters for a two-day exhibition at the local plant market. A central theme of this exhibition was to highlight the importance of natural rubber and the challenges associated with current extraction methods from the rubber tree. We presented the Russian dandelion (<i Taraxacum kok-saghyz>) as a promising alternative source of natural rubber. This included showcasing the plant's potential for sustainable rubber production and engaging with attendees to assess their openness toward dandelion cultivation as a viable solution.
+In addition to focusing on the future of dandelion rubber, we addressed the historical context behind its research. Inspired by insights from
+<l <path /human-practices/history/heim> <content Dr. Susanne Heim>> and
+<l <path /human-practices/history/koessler> <content Gottfried Kößler>>, we emphasized the importance of openly communicating the historical developments tied to dandelion research, particularly during the Nazi era. By raising awareness of this
+<l <path /human-practices/history> <content history>>, we aimed to foster a deeper understanding of how past research conditions inform current scientific practices, reminding visitors that ethical reflection is essential to responsible innovation.
+
+
+<subsection Setting up the Exhibition>
+We set up seven different partitions with posters and displayed everyday products containing natural rubber, such as tires, rubber boots, erasers, and catheters, to illustrate its importance in daily life. Two posters served as eye-catchers: one featured images of dandelions with questions to prompt initial associations, while another allowed visitors to take part in a survey on dandelions and rubber.
+Other posters provided information on the current sources of natural rubber, the challenges of rubber tree extraction, and the need for alternative sources, including dandelion rubber. We also highlighted the historical research on dandelions and rubber.
+
+Our final poster focused on our research project, complemented by a promotional video and photo book. Visitors could also see the two dandelion species we work with – <i Taraxacum officinale> and <i Taraxacum kok-saghyz> – along with a rubber-threaded root and a bicycle tire made from dandelion rubber. Lastly, we shared dandelion-based recipes, inspired by our Dandelion Day event.
+
+
+<subsection Exchange with the General Public>
+
+We invited visitors to participate in a survey by placing sticky notes on a scale. While most respondents disagreed with the notion of dandelions as a weed, many admitted they were unaware of the potential of dandelions as a source of rubber. Nevertheless, a majority recognized the significance of rubber in today's society.
+
+Using this as a starting point in conversations, many people were interested in the potential use of dandelion, as well as our project. Moreover, we were able to not only inform our visitors about the challenges with conventional rubber production using the rubber tree, but were also able to educate about the historical context related to the russian dandelion.
+
+
+<slider
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-showing-plants-good.webp> <caption <b Figure 5:> Fiona and Lillian explaining the differences between two dandelion species.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-many-people-good.webp> <caption <b Figure 6:> Large public interest for project Tarakate.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-talking-cut.webp> <caption <b Figure 7:> Lillian and Alexander answering questions on rubber production.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/exhibition/exhibition-fiona-good-cut.webp> <caption <b Figure 8:> Fiona explaining our survey.>>
+>
+
+
+<subsection Conclusion >
+
+We are incredibly thankful to Jana Schreiber for her invaluable insights, as her support was crucial in making this exhibition engaging and accessible for the public. This event marks the conclusion of our public engagement projects, emphasizing the importance of informing and communicating with the general public, as science is often not easily accessible. Formats like our exhibition can significantly enhance the relationship between scientists and the public. Furthermore, we demonstrated how to engage with scientific projects by addressing challenging
+<link <path /human-practices/history> <content historical contexts>>.
+We addressed the safety concerns about the spread of dandelions, which were raised during the
+<link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>, by discussing them with the experts at the Julius-Kühn Institute. Thanks to their insights, we were able to incorporate this feedback into our exhibition and directly respond to those concerns. This experience highlighted how important educating the public is for the acceptance of a project.

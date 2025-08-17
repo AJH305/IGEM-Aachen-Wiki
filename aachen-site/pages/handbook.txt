@@ -1,0 +1,105 @@
+<header
+    <title Our Dandelion Handbook>
+>
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/home/handbook-v2.webp>>
+
+
+<section Preface>
+    Our journey with dandelions began with a simple goal: to explore the potential of <i Taraxacum kok-saghyz> as a sustainable source of natural rubber. However, engineering efforts of this scale cannot be solved by a single iGEM team. This is why we wrote this handbook as a guide for future iGEM teams, sharing our insights, challenges, and solutions to pave the way for continued progress.
+
+
+    This handbook results from our efforts, designed to be a practical guide for researchers, innovators, and fellow iGEM teams. It compiles the protocols we've refined, insights we've gathered from experts and our own research, and lessons we've learned, making it easier for others to work with dandelions.
+
+
+    Inside, you'll find practical advice, historical context, and detailed protocols. Whether you're focused on sustainable rubber production, synthetic biology, or simply curious about the potential of dandelions, we hope this handbook serves you well.
+
+
+    We look forward to seeing what new discoveries others will make with dandelions.
+
+
+    <b Welcome to the Dandelion Handbook>.
+
+
+<section Table of Content>
+
+    <subsection <link <path /handbook/background> <content Part I – Background> >>
+        Explore the multifaceted role of dandelions by delving into their rich historical uses, from ancient remedies to modern culinary applications, which highlight their versatility and enduring significance. Gain a comprehensive understanding of the unique biological characteristics that make dandelions an ideal candidate for sustainable rubber production, including their genetics, physiology, and ecological roles. Additionally, examine the environmental and economic benefits of shifting to dandelion-based rubber, positioning dandelions as a promising and sustainable alternative to traditional rubber sources.
+
+        <subsubsection <link <path /handbook/background#introduction0> <content Introduction> >>
+            <list
+                <e The Versatility of Dandelions>
+                <e A Sustainable Solution for Natural Rubber Production>
+            >
+        <subsubsection <link <path /handbook/background#history0> <content History> >>
+            <list
+                <e Medicinal Usage of Dandelion Through History>
+                <e The Discovery of Dandelion Rubber>
+            >
+        <subsubsection <link <path /handbook/background#biology-of-the-dandelion0> <content Biology of the Dandelion> >>
+            <list
+                <e Morphology>
+                <e Reproduction>
+                <e Number of Species>
+                <e Distribution>
+                <e Rubber and Selectivity>
+            >
+        <subsubsection <link <path /handbook/background#acquiring-dandelion0> <content Acquiring Dandelion> >>
+
+
+    <subsection <link <path /handbook/lab> <content Part II – Dandelion in the Lab>>>
+        This part provides protocols and techniques for working with dandelions in the laboratory. It includes detailed instructions and practical tips for both transient and stable transformation methods, as well as other essential procedures. All protocols have been tested and validated by our team. By sharing our experiences, we aim to streamline your research efforts and make working with dandelions more efficient and effective.
+
+        <subsubsection <link <path /handbook/lab#plant-protocols0> <content Plant Protocols> >>
+            <list
+                <e Growth & Cultivation>
+                <e CTAB Plant DNA Extraction>
+                <e Dandelion Protoplast Transformation>
+                <e Dandelion Leaf Infiltration>
+                <e Dandelion Sterile Plant Transformation>
+                <e Dandelion Cut-Dip-Budding>
+            >
+        <subsubsection <link <path /handbook/lab#measurement0> <content Measurement> >>
+            <list
+                <e Betalain Extraction Detection>
+                <e Ratiometric Assay>
+                <e Fluorescence Imaging>
+            >
+        <subsubsection <link <path /handbook/lab#microbial-methods0> <content Microbial Methods> >>
+            <list
+                <e Agrobacterium Cultivation>
+                <e Preperation of Electrocompetent Agrobacterium>
+                <e Agrobacterium Electroporation>
+            >
+        <subsubsection <link <path /handbook/lab#general-media-and-buffer0> <content General Media and Buffer> >>
+            <list
+                <e Antibiotic Stock Solutions>
+                <e Luria Bertani (LB) Medium>
+                <e Terrific Broth (TB) Medium>
+            >
+
+
+    <subsection <link <path /handbook/implementation> <content Part III – Implementation & Outlook>>>
+        This part explores dandelions in modern agriculture, covering cultivation practices like weed control, plant crossing, and seed cultivation, while addressing the associated challenges and necessary technological advancements. It examines the industrial applications and economic potential of dandelion, highlighting steps toward commercialization. Additionally, safety and containment aspects are examined to ensure responsible handling and environmental protection. Finally, the outlook discusses future directions in plant and metabolic engineering, emphasizing the potential innovations and advancements that dandelion research may inspire.
+
+
+            <subsubsection <link <path /handbook/implementation#dandelion-in-agricultural-practice0> <content Dandelion in Agricultural Practice> >>
+                <list
+                    <e Challenges with Dandelion Cultivation>
+                    <e Advantages of Dandelion Cultivation>
+                >
+            <subsubsection <link <path /handbook/implementation#dandelion-in-industry0> <content Dandelion in Industry> >>
+
+            <subsubsection <link <path /handbook/implementation#safety-containment0> <content Safety & Containment> >>
+
+            <subsubsection <link <path /handbook/implementation#engineering-targets0> <content Engineering Targets> >>
+                <list
+                    <e Increase of Biomass>
+                    <e Importance of Seed Size>
+                    <e Reducing Pesticide Use>
+                    <e Seed Harvesting and Flower Synchronization>
+                    <e Plant Morphology>
+                >
+
+            <subsubsection <link <path /handbook/implementation#conclusion0> <content Conclusion> >>

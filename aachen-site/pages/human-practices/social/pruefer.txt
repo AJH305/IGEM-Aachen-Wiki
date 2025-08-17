@@ -1,0 +1,46 @@
+<header
+    <title Prof. Dirk Prüfer>
+    <subtitle Leading Expert in Dandelion Engineering Research in Münster, Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/social/resize-social-header-1.webp>
+    <parent /human-practices/social>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/challenges/pruefer-himself.webp> <caption Prof. Dr. Dirk Prüfer> <width 20>>
+
+
+<section Reason for Contact>
+During our visit with Professor
+<l <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>>, a leading expert in Russian dandelion research and modification, we gained crucial insights into the social context of current rubber production. He explained how the traditional rubber tree, long tied to economic exploitation and environmental challenges, is increasingly being supplemented by alternatives like the Russian dandelion (<i Taraxacum kok-saghyz>).
+
+This plant became significant many times in history when rubber supplies were disrupted, highlighting its potential as a sustainable alternative. Professor Prüfer emphasized the importance of considering the social and environmental implications of rubber production, making our work not just a scientific pursuit but a step toward a more sustainable and equitable future.
+
+
+<section Most Significant Points>
+
+<subsection Historical Context and Research Motivation>
+Prof. Prüfer highlighted the historical context that drove his research into alternative sources of rubber. During the Second World War, the global supply of rubber was critically disrupted, prompting the need for viable substitutes. One promising avenue was the use of <i Taraxacum kok-saghyz>, which offered a potential alternative to traditional rubber tree sources (see our part <l <path /human-practices/history> <content Dandelion in Recent History>>).
+
+
+<subsection Socio-Economic Implications: "Our intention is to meet the additional demand, not the entire demand">
+Prüfer emphasized the socio-economic dimensions of his research. Rubber production is a significant livelihood for many communities, particularly those cultivating rubber trees. His research is not only about finding a technical solution but also about understanding how this solution would impact these communities. "Our intention is to meet the additional demand, not the entire demand," Prof. Prüfer noted, reflecting his commitment to developing solutions that do not undermine existing economic systems.
+
+
+<subsec Expert Consultation and Comprehensive>
+Understanding the broader implications of his research led Prüfer to consult with experts like
+<l <path /human-practices/history/heim> <content Dr. Susanne Heim>> and further inspired us to contact
+<l <path /human-practices/history/magzieva> <content Kamila Magzieva and Sulushash Magzieva>>. This approach ensured that his solutions were informed by a thorough understanding of both the technical and socio-economic aspects of rubber production. It highlights the importance of integrating diverse expertise to address complex problems effectively.
+
+
+<subsec Ethical and Regulatory Compliance>
+Further Prüfer underscored the importance of adhering to international regulations, such as the Nagoya Protocol. Ensuring that the seeds used in his research were Nagoya-compliant demonstrated a commitment to ethical practices and respect for local regulations governing the use of genetic resources. We obtained our TKS seeds from Prof. Prüfer, who ensured they fully comply with the Nagoya Protocol.
+
+
+<section Inclusion in Our Project>
+We are very thankful that Dirk Prüfer took the time to share his insights with us during our visit. Inspired by Prüfer's approach, we emphasized the importance of understanding the broader implications of our research.
+We reached out to <l <path /human-practices/social/hoermann> <content Stefan Hörmann>> from NGO Fair Rubber to understand the conditions of rubber production and the organization's fair trade initiatives. This helped us grasp the ethical dimensions of rubber sourcing.
+We also consulted
+<l <path /human-practices/history/heim> <content Dr. Susanne Heim>>, a leading expert recommended by Prüfer, for insights into the history and potential of Russian dandelion as an alternative to traditional rubber.
+Additionally, we spoke with
+<l <path /human-practices/history/magzieva> <content Kamila Magzieva>> about the social impact on Kazakhstan communities due to the removal of Russian dandelion. Her input highlighted the need to consider local socio-economic effects in our research.
+Our interviews reinforced that understanding the origin and broader impact of our data is crucial. By integrating historical, socio-economic, and expert perspectives, we aim to develop solutions that are both innovative and socially responsible, benefiting both scientific progress and affected communities.

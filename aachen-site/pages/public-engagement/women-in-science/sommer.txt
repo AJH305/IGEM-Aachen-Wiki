@@ -1,0 +1,45 @@
+<header
+    <title Kaja Sommer>
+    <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/women-in-science-header1.webp>
+    <parent /public-engagement/women-in-science>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/kaja-sommer.webp> <caption Kaja Sommer> <width 20>>
+
+
+<section Reason for Contact>
+After our interview with the <link <path /public-engagement/women-in-science/kahmann-buerstenbinder> <content PIs Prof. Kahmann and Prof. Bürstenbinder>> we reached out to Kaja Sommer, a Biology PhD student, to gain insights from a woman in STEM who has decided not to pursue a career in academia. This interview complements previous discussions with established professors, providing a perspective from a younger scientist facing gender inequality, work-life balance challenges, and the pressures of academic career planning.
+
+
+<section Most Significant Points>
+
+<subsection Underrepresentation of Women in Academia>
+"I definitely had more male professors [...] than female professors."
+Kaja highlights the gender imbalance in STEM and academia, noting she has had far more male professors than female ones, which contributed to her feelings of isolation as a woman in academia.
+
+
+<subsection Work-Life Balance Struggles>
+"The short-term contract makes it hard to plan a family. [...] You have a one-year contract, and what's next? Maybe you get an extension, maybe not."
+
+She details the demanding schedule she faces as a mother balancing her PhD work, childcare responsibilities and explains how this reality, combined with temporary academic contracts, makes it difficult to plan for a stable future in academia.
+
+
+<subsection Gendered Expectations and Career Barriers>
+"Women still do most of the care work at home. [...] I think it's easier for men."
+
+Kaja shares that societal and professional expectations often place additional burdens on women, especially regarding family planning. She believes it is still easier for men to balance career and family life due to the unequal distribution of care work.
+
+
+<subsection Choosing Industry Over Academia>
+"I think there's a higher chance in the industry sector [...] they included family and diversity."
+Kaja has decided against a long-term academic career, primarily because of the work-life balance and the intense pressure to publish. She believes the industry sector offers more flexibility and support for family life and diversity.
+
+
+<subsection Advice to Young Women in STEM>
+"Be resilient, and you definitely have to deal with failure."
+
+She advises young women pursuing careers in research to be resilient and prepared for challenges, such as disagreements with supervisors and long hours in the lab. Despite these hurdles, she stresses the importance of persistence and the rewarding nature of scientific success.
+
+<section Inclusion in Our Project>
+We are very thankful to Kaja that she took the time for the interview. Her insights are crucial for understanding the barriers women in STEM face, particularly early in their careers. Her experiences as a PhD student navigating academia while managing family responsibilities provide a candid view of how systemic gender inequality persists even in modern academia. Her decision to move towards industry highlights the need for structural changes in academic institutions to support women better, particularly in terms of family-friendly policies, diversity, and more stable career opportunities. This interview adds depth to our project by showcasing the lived experiences of a young scientist, contrasting with the perspectives of established female professors, and highlighting the need for change across all career stages.

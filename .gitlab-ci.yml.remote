@@ -1,0 +1,21 @@
+image: lewimbes/dioxus:0.6.0
+
+pages:
+  stage: deploy
+  script:
+    - cd aachen-site/
+    - tailwindcss -i ./input.css -o ./assets/tailwind.css --minify
+    - dx build --platform web --release
+    - cd ..
+    - sed -i '/<\/title>/a <link href="https://static.igem.wiki/teams/5088/wiki/images/logo.svg" rel="icon" type="image/svg+xml">' target/dx/aachen-site/release/web/public/index.html
+    - echo '/* /index.html 200' > target/dx/aachen-site/release/web/public/_redirects
+    - cp -a target/dx/aachen-site/release/web/public/. public/
+  cache:
+    key: target
+    paths:
+      - target/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

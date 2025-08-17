@@ -1,0 +1,54 @@
+<header
+    <title Dr. Katharina Herzog>
+    <subtitle Project Manager, Continental>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/economic-stakeholders/resize-economic-header-1.webp>
+    <parent /human-practices/economic-stakeholders>
+>
+
+
+
+<section Reason for Contact>
+After our visit to <link <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>> and <link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>>, during which we learned a lot about the laboratory work, breeding and cultivation conditions of dandelions, we realized that it is also important to include the processing of dandelion rubber in an industrial context. Also Europe currently relies entirely on imported rubber, creating significant challenges for companies and driving the demand for alternative sources. To understand how industrial stakeholders are affected by these geopolitical and legal factors, we engaged with representatives from Continental, a leading tire manufacturer. Continental, as a company with its own specially developed research laboratory and a product made from dandelion rubber, offers an ideal starting point for this. We contacted Dr. Katharina Herzog from Continental to find out more about the growing environmental pressure and the political requirements to reduce the CO2 footprint of products.
+
+
+<section Most Significant Points>
+
+<subsection Continental and Sustainability>
+"Continental attaches great importance to sustainability and has set itself ambitious goals that are divided into four main areas." These include <b climate neutrality>. "Continental aims to be climate-neutral along the entire value chain by 2050 at the latest."
+
+Another area is <b emission-free mobility and industry>. The company is working to achieve 100% emission-free mobility and industry. This ambition is closely linked to the pursuit of climate neutrality <webref <author Continental> <title Nachhaltigkeitsambition> <url https://www.continental.com/de/nachhaltigkeit/rahmenwerk/nachhaltigkeitsambition/>>. <b Circular economy> is another aspect. Continental relies on closed product cycles to minimize waste and use resources efficiently, Dr. Herzog told us. A final aspect is the <b creation of a responsible value chain>. The aim is to protect human rights and the environment along the value chain and invest in existing and new partnerships in order to identify and avert negative social or environmental impacts before they arise <webref <author Continental> <title Veantwortungsvoll Wertschoepfungskette> <url https://www.continental.com/de/nachhaltigkeit/rahmenwerk/verantwortungsvolle-wertschoepfungskette/>>.
+
+
+"These goals are part of a comprehensive sustainability roadmap aimed at seizing the opportunities of the sustainability transformation and shaping a sustainable future."
+
+Continental's ambitions to reach these sustainability goals include research into alternatives for rubber cultivation. In cooperation with researchers and breeders, Continental is trying to establish dandelion (<i Taraxacum Kok-saghyz>) as a sustainable and local alternative to rubber production. This project is called Taraxagum.
+
+
+<subsection Motivation for Dandelion Research>
+"The aim of our long-term Taraxagum project, which we are researching together with our partners, is to create a sustainable alternative to natural rubber from the tropics. With the Taraxagum project, Continental wants to help prevent the ongoing deforestation of rainforests and reduce the CO2 emissions caused by the long transportation routes of today's natural rubber."
+
+
+<subsection Political Reverberations>
+ Katharina Herzog explained to us that in Germany, research into dandelion rubber is supported by various government programs. For example, the "TARULIN" project was funded by the Federal Ministry of Education and Research (BMBF) as part of the "Plant Biotechnology of the Future" funding program. "Such programs show the political interest in the development of sustainable and innovative solutions." The dandelion project was also funded by the European Union via the ERDF Operational Program, the Federal Ministry of Food and Agriculture, and the federal state of Mecklenburg-Vorpommern.
+
+
+<subsection Sustainability in Rubber Extraction from the Dandelion>
+"One of Continental's key concerns is to no longer import natural rubber exclusively from the tropics in future, but to produce it as close as possible to the tire plants." This aims to prevent ongoing deforestation and reduce the CO2 emissions caused by the long transportation routes.
+
+
+<subsection Advantages of Rubber made from Dandelions>
+Dr. Herzog drew our attention to the advantages of dandelions for the production of rubber from dandelions. The costs for logistics and transportation can be significantly reduced and the scarce resources can be used more sustainably. <i Taraxacum kok-saghyz> is also a relatively undemanding plant with a high natural rubber content. It can thrive in temperate climates worldwide and has other advantages over the rubber tree.
+
+"In addition to the greater flexibility in terms of cultivation areas (all temperate climate zones worldwide are possible), a dandelion field can be planted and ready for harvest in just one to two years. This is an advantage over the natural rubber tree, which takes seven to ten years to be ready for harvest."
+
+Due to these advantages, <i Taraxacum kok-saghyz> has great potential to be used in industrial production in the future.
+
+
+<subsection Growth Prospects for Dandelion Rubber on the Market / Reasons for this among Consumers>
+"A lot still needs to be done before Russian dandelions can be industrialized," Dr. Herzog said. Intensive research is currently being carried out into cultivation, harvesting methods, root processing and rubber extraction. "The aim is to be able to produce one tonne of rubber per hectare of dandelion cultivation area. This would roughly correspond to the yield of traditional rubber trees."
+
+"After the start of industrialization, our long-term goal is to cover 10 percent of our natural rubber needs with natural rubber from dandelions." The potential of dandelions for sustainable product and production process design could be convincing for consumers.
+
+
+<section Inclusion in Our Project>
+Our outreach to Dr. Herzog highlighted the critical need for innovation in rubber sourcing and the potential role of dandelion as a sustainable alternative to traditional rubber sources. From Dr. Katharina Herzog's answers, we learned that there is still a lot of research needed to establish dandelions as a crop on the market. The issue of sustainability and alternative sources of raw materials is an important social factor that should always be taken into account in research. To this end, it was important for us to get in touch with a company that has set itself high sustainability goals and is working on industrial products made from. We are very grateful that Dr. Katharina Herzog took the time to answer our questions.

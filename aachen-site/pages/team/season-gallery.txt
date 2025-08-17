@@ -1,0 +1,43 @@
+<header
+    <title Season Gallery>
+    <image https://static.igem.wiki/teams/5088/wiki/images/season-gallery/season-gallery-hero.webp>
+    <parent /team>
+>
+
+<gallery
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a001.webp> <caption Münster Meeting with Prof. Dr. Dirk Prüfer>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a003.webp> <caption Drying Dandelion Roots>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a004.webp> <caption Opentrons Photoshoot>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a006.webp> <caption Preparing Pots>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a007.webp> <caption Fun Team Picture>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a008.webp> <caption Exhibition>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a009.webp> <caption Münster Meetup Team Picture>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a010.webp> <caption On Train to the Münster Meetup>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a011.webp> <caption Exhibition>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a012.webp> <caption Exhibition>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a013.webp> <caption Exhibition>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a014.webp> <caption Exhibition>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a015.webp> <caption Visit to Dr. Fred Eickmeyer>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a016.webp> <caption In the Lab>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a017.webp> <caption Girls' Day>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a018.webp> <caption Girls' Day>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a019.webp> <caption Münster Meeting with Prof. Dr. Dirk Prüfer>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a020.webp> <caption Münster Meeting with Prof. Dr. Dirk Prüfer>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a021.webp> <caption Dandelion Pappus>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a022.webp> <caption Last-Minute Poster Preparation>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a023.webp> <caption Dandelion Pappus>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a024.webp> <caption Train to the BFH Meetup>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a025.webp> <caption BFH Poster Exhibition>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a026.webp> <caption BFH Team Picture>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a027.webp> <caption GFP Root Heart>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a028.webp> <caption Transporting an Incubator Across Campus>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a029.webp> <caption FLINTA* Science Slam>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a030.webp> <caption FLINTA* Science Slam>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a031.webp> <caption FLINTA* Science Slam>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a032.webp> <caption FLINTA* Science Slam>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a033.webp> <caption FLINTA* Science Slam>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a034.webp> <caption FLINTA* Science Slam>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a035.webp> <caption FLINTA* Science Slam>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a036.webp> <caption ASIMOV Workshop at the BFH>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/season-gallery/a038.webp> <caption Münster Meetup>>
+>

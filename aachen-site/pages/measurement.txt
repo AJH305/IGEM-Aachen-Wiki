@@ -1,0 +1,121 @@
+<header
+<title Measurement>
+<subtitle Ensuring Precision in Science>
+<image https://static.igem.wiki/teams/5088/wiki/images/measurement/measurement-01.webp>
+>
+<section Introduction>
+The engineering of synthetic circuits in synthetic biology relies on the predictable behavior of genetic components. As part of our project, we introduced dandelion as a new chassis for synthetic biology within the iGEM community. To achieve this, we developed a <l <path /part-collection#our-dandelion-toolbox0> <content comprehensive toolbox>> for which we performed quantitative characterization of various genetic parts through extensive measurements. This toolbox comprises 5'UTRs, 3'UTRs and heat-inducible promoter systems, providing essential tools for dandelion-based synthetic biology.
+
+
+An integral part of our work, and a key aspect of the iGEM competition, is the Design-Build-Test-Learn (DBTL) cycle. This iterative cycle allows for the systematic improvement of genetic constructs, ensuring that our design optimization process is based on experimental data.
+
+
+In our project, reporter proteins play a crucial role by serving two main functions. Beyond enabling the quantitative characterization of genetic elements, they are essential for confirming successful genetic transformations. This is particularly important for transformation techniques that do not apply selection pressure to isolate transformed cells or tissues. By using reporters, researchers can either assess expression qualitatively using a binocular or quantify it using, for example, a plate reader.
+
+
+Given the dual function of reporters and the unique requirements and challenges in plant systems, we have chosen to utilize two distinct reporters in our project. These reporters allowed us to both quantitatively assess genetic elements and qualitatively confirm successful transformations, ensuring accuracy and reliability in our experiments.
+<section Reporter>
+<subsection RUBY>
+The RUBY reporter is particularly valuable for iGEM teams as it enables visual confirmation of successful transformations. The artificial open reading frame RUBY encodes three enzymes that convert tyrosine into betalain, producing a bright red pigment that can be observed with the naked eye, thereby streamlining the workflow and eliminating the need for expensive fluorescence microscopes <doi 10.1038/s41438-020-00390-1>. The RUBY pathway can be expressed in different tissues over various plant species, this reporter is therefore preferable to other pigments such as anthocyanins or carotenoids. Unlike the widely used GUS reporter, RUBY is noninvasive and does not require tissue scarification and staining for verification.
+
+
+Although betalain is an excellent visual marker, some plants, like dandelions, can produce other red pigments such as anthocyanins. Anthocyanins are water-soluble pigments that belong to the flavonoid family and are often produced in response to stress, including the stress from transformation procedures. Visually, they are difficult to differentiate from the red pigmentation caused by betalains, potentially leading to false positives during transformation confirmation <doi 10.1016/j.stress.2023.100230>.
+
+
+In contrast, false negatives can also arise using betalain-based reporters, as they require a specific level of accumulation to be visually detectable, resulting in lower sensitivity compared to other reporter types. This poses a challenge when using a weak promoter to drive RUBY expression, as it may lead to an absence of visible coloration in plant tissues, ultimately resulting in undetected transformations. Moreover, the stability of betalain accumulation is influenced by various environmental factors, including pH, light, and temperature, which further increases the risk of false negatives in our experiments <doi 10.3390/f14030637>.
+
+
+This approach facilitates quick screening of positive transformation events, which is essential for optimizing our transformation protocols. To further ensure the accuracy of our results and prevent false positives, we confirmed our findings by extracting betalain from the plants. The procedure consisted of betalain extraction from dandelion samples using liquid nitrogen and ethanol, followed by the measurement of an absorption spectrum to determine betalain content (Figure 1). The maximum absorption for betalain is expected at <protected 535 nm>. For these measurements the <protected Tecan i-control , 2.0.10.0> was used. To maximize RUBY expression, when successfully transformed, we opted to use only the strong CaMV35S promoter for the expression of RUBY.
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/measurement/nb-ruby-spectrum.webp> <caption <b Figure 1:> Exemplary data for an absorption spectrum for betalain using <el <url https://parts.igem.org/Part:BBa_K5088676> <content BBa_K5088676>>.>>
+
+
+<subsection GFP and mCherry>
+While RUBY offers a visual marker, it does not allow for quantification of promoter strength. To address this, we included GFP as a second reporter. Successful GFP expression served as the basis for our fluorescence-based characterization of genetic parts, enabling precise measurement of promoter activity.
+
+
+Characterizing the predictable input-output characteristics of genetic parts in plants poses significant challenges. Factors such as continuous development, the presence of regulatory molecules, and cell differentiation can all influence the behavior of genetic elements. Therefore, rigorous quantitative data is essential for understanding and optimizing these parts.
+
+
+To ensure reproducibility and comparability in the quantitative characterization of genetic parts, we implemented a ratiometric approach <doi 10.1038/nmeth.3659>. The fluorescent protein mCherry, under the control of the UBQ10 promoter, serves as an in vivo reference standard for promoter activity. Promoter strength is measured relative to UBQ10, with activity normalized by dividing the measured promoter activity by UBQ10 activity under the same conditions. This allows us to express experimental data as a ratio, enabling comparison of promoter strengths across systems, research settings and laboratories. This improves result reliability and reproducibility, facilitating progress in plant synthetic biology <doi 10.1016/j.cpb.2020.100179>.
+
+
+<l <path /engineering> <content Read more about our Engineering success>>
+
+
+<subsection Fluorescence standards>
+With the rise of synthetic biology, engineering principles such as <b standardization> have begun to reshape biological research. While significant progress has been made in standardizing genetic parts, certain areas still lack consistent frameworks for ensuring comparability and reproducibility. One key area where standardization is critically needed is in the <b generation of data>. Just as producing standardized genetic parts is essential for building reliable biological systems, generating data in <b standardized and comparable units> is crucial for ensuring accurate analysis and interpretation.
+
+
+This issue is particularly evident in <b fluorescent measurements>, a widely used method in synthetic biology for the quantitative analysis of genetic parts. Despite its popularity, it has long been recognized that the <b arbitrary units> produced by different plate readers – and even those from the same model – are not directly comparable <doi 10.1371/journal.pone.0199432>. This lack of uniformity hampers the reproducibility of experiments and the ability to draw consistent conclusions across different laboratories, emphasizing the need for more rigorous standardization in data collection.
+
+
+To tackle the issue of inconsistent fluorescent measurements, the <b iGEM InterLab Study 2016> explored the potential for a <b fluorescence standard> <doi 10.1371/journal.pone.0199432>. The goal was to establish a reference framework by calibrating fluorescence readings to a <b standard curve>, enabling the <b comparability> of measurements across different laboratories and equipment. This standardization effort marked a significant step forward in improving the reliability of fluorescent data in synthetic biology.
+
+
+The use of <b fluorescent standards> has greatly improved the precision of measurements in synthetic biology. A key component of ensuring reliable fluorescence data is the <b normalization of optical density (OD)> to a standard, as OD measurements are highly dependent on the specific instrument and configuration used.
+
+
+Moreover, the relationship between <b light scattering and cell density> is only linear at low cell concentrations, which can complicate accurate measurements at higher densities. To address these issues, <b colloidal silica>, which has similar scattering properties to <i E. coli>, offers an effective solution. It is inexpensive, stable, and easy to handle, making it an ideal reference material for converting absorbance readings into comparable OD values. However, these beads are not usable for plant protoplasts, due to the large difference in size.
+
+
+<subsection Challenges in Standardizing Fluorescence Measurements in Plants>
+During our project, we faced significant challenges in adopting standardized measurement protocols in plant systems. Unlike <i E. coli>, where colloidal silica beads are readily available for optical density (OD) calibration, no silica beads match the light-scattering properties of plant protoplasts. This limitation made it difficult to obtain accurate OD values, complicating the standardization of measurements. Additionally, the protoplast isolation and transformation process introduced variability in transformation efficiency, with differences in protoplast viability and intactness between batches.
+
+
+These challenges made OD normalization impractical. When analyzing leaf infiltration data using leaf disks, this issue became even more pronounced, as the tissue varies in thickness and cell composition across samples, further complicating accurate comparisons.
+
+
+To address these issues, we adopted a previously reported ratiometric strategy <doi 10.1038/nmeth.3659>, which allowed us to normalize gene expression measurements more effectively, overcoming the limitations of OD-based normalization in both protoplast and leaf infiltration experiments.
+
+
+<section A ratiometric approach to fluorescence measurements>
+The previously stated challenges in standardizing fluorescence measurements in plants, lead us to develop our own approach in making fluorescence data more comparable. Therefore, we employ a ratiometric approach. We devised a construct, enveloping two distinct fluorescence cassettes, a measurement cassette and a normalization cassette (Figure 2).
+
+
+<img
+    <url https://static.igem.wiki/teams/5088/wiki/images/part-collection/consensus-sbol-trial1.webp>
+    <caption <b Figure 2:> Depiction of a ratiometric construct, exemplified by <el <url https://parts.igem.org/Part:BBa_K5088677> <content BBa_K5088677>>. Construct is split in a measurement cassette and a normalization cassette.>
+    <alt The ratiometric construct in SBOL format. In order from left to right, first the measurement cassette, which is built from the CaMV35s Promoter, TMV 5'UTR, eGFP CDS, CaMV35s 3'UTR. Secondly, the Normalization cassette, built from UBQ10 Promoter and 5'UTR, mCherry CDS and NOS 3'UTR.>
+>
+
+
+The normalization cassette employs mCherry as a fluorescence reporter, which is driven by the constitutive plant promoter and 5'UTR Ubiquitin10 (UBQ10) as well as the NOS 3'UTR. The combination of UBQ10:mCherry was deliberately chosen, since this combination was previously shown to be functional <doi 10.1101/2022.02.02.478917>. The normalization cassette is deliberately placed downstream of the measurement cassette, since the read through of the normalization cassette to the measurement cassette should be minimized. Since we hypothesized that the expression of the measurement cassette would be lower in most cases compared to the normalization cassette, the read-through of the measurement cassette to the normalization cassette would be lower and therefore less impactful.
+
+
+The measurement cassette on the other hand uses an eGFP variant as the fluorescence reporter. Notably, this CDS incorporates the Potato ST-SL1 Intron. We settled on this, since it has been reported that <i Agrobacterium tumefaciens> is able to use the well established CaMV35s promoter, which we wanted to employ in driving eGFP expression. However, if <i A. tumefaciens> is able to utilize the promoter, it would express GFP, which would later be indistinguishable from similarly fluorescing plant tissue. By incorporating the intron, we circumvent this issue, since prokaryotes are unable to handle introns, missing the relevant splicing machinery present in eukaryotes <doi 10.1126/science.abo4326>.
+
+
+The in this way built <b ratiometric construct> can was used to characterize different genetic parts. While the consensus construct <el <url https://parts.igem.org/Part:BBa_K5088677> <content BBa_K5088677>> is built from the CaMV35- promoter and 3'UTR as well as the TMV 5'UTR (Figure 2). By replacing single genetic parts with different ones, we were able to characterize a <l <path /part-collection#our-dandelion-toolbox0> <content multitude of different parts>>.
+
+
+<plot <path protoplasts_130924(ratiometric_testround)gfp0.html> <ratio 4 / 3> <caption <b Figure 3:> Boxplot of exemplary GFP intensities> <alt Boxplot depicting fluorescence intensity on the y-axes and from left to right Control, BBa_K5088610 and BBa_K5088601. Boxes are shown in green. BBa_K5088610 has the highest intensity followed by BBa_K5088601 with Controle far behind.>>
+
+To evaluate expression strength, fluorescence intensities for eGFP and mCherry were measured using a plate reader (Figure 3). First, the median intrinsic fluorescence of the wild-type sample was subtracted from the measured values. If the resulting intensities were below 1, they were set to 1 to prevent negative or infinitely large ratios. Next, the natural logarithm of the adjusted values was calculated. Finally, the expression strength of eGFP was determined by dividing its logarithmic result by that of mCherry. This process ensured accurate ratio comparisons while accounting for background fluorescence (Figure 4).
+
+<plot <path protoplasts_130924_log_Ratio0.html> <ratio 4 / 3> <caption <b Figure 4:> Boxplot of exemplary expression strength ratios> <alt Boxplot depicting the ratio on the y-axes and from left to right BBa_K5088610 and BBa_K5088601. Boxes are shown in purple. BBa_K5088610 has a higher ratio than BBa_K5088601.>>
+
+Calculating expression strength in this way easily enables us to determine the expression strength dependent on the normalization cassette and independent from the transformation efficiency as well as remove the problem of arbitrary units by the plate reader from our results.
+
+
+<subsection qualitative fluorescence measurements>
+For some fluorescence measurements quantitative measurements were not feasible to establish in the limited time of an iGEM season. Therefore, when utilizing our <l <path /experiments> <content rapid stable transformation protocol>> in roots, we investigated the transformed roots under a high quality fluorescence microscope <protected LEICA TL3000 Ergo> using the filters from <protected LEICA MZ10F>. Additionally, we took photos of these roots utilizing camera <protected Leica DMC4500>
+
+
+<subsection quantitative measurements in plate readers>
+
+When conducting quantitative fluorescence measurements in protoplasts the <protected Tecan i-control , 2.0.10.0> was utilized. eGFP was excited at <protected 480 nm> with <protected 9 nm> bandwidth, while emission was measured at <protected 515 nm> with a bandwidth of <protected 20 nm>. On the other hand mCherry was excited at <protected 570 nm> and measured at <protected 610 nm>, whilst employing the same bandwidth as for eGFP.
+
+
+When measuring leaf disks the <protected CLARIOstar Plus 430-004850> was used. Thereby a whole-well matrix scan was conducted, which was then averaged and used as value for the fluorescence intensity. Since transformation events in dandelion were rarely homogenous distributed on leaf disks, we only averaged the five highest intensities of a matrix scan and used the resulting value for the fluorescence intensity. While mCherry was measured at the same wavelength as in protoplasts, the bandwidth for excitation and emission was adjusted to <protected 12 nm>. In the same way excitation for eGFP was adjusted to <protected 470 nm>, while emission was adjusted to <protected 507 nm>, bandwidth was the same compared to eGFP.
+
+
+<section Outlook>
+Different reporters offer unique advantages and limitations that must be carefully considered based on experimental needs. For our project, <b fluorescence reporters> proved to be the most effective, enabling us to implement a fast prototyping system. We began with <b transient expression in protoplasts and leaf infiltration>, which provided a simplified plant system for rapid testing of genetic parts. Once successful transformation was shown <b stable genome integration> was attempted using the cut-dip-budding method. A key advantage of fluorescence reporters is the ability to seamlessly transfer constructs between systems without needing new extraction or measurement protocols, unlike <b GUS> or <b luminescence reporters>, which require tissue extraction. Fluorescence also allowed us to perform <b localization studies>, making it valuable for testing tissue-specific elements.
+
+
+Alternative reporters, like <b luminescence reporters> such as <b NanoLuc>, hold potential for future applications. Luminescence offers higher sensitivity and a lack of background signal compared to fluorescence, making it ideal for detecting low expression levels. However, the necessity of introducing <b luciferin> in different plant tissues, as the educt for the reaction resulting in bioluminescence, is challenging. Despite these limitations, luminescence-based approaches could be useful for <b ratiometric measurements> in specialized settings.
+
+
+In summary, our <b fluorescence-based system> proved to be a powerful, adaptable tool for <b rapid prototyping>, offering valuable insights that can streamline synthetic biology workflows for both our project and the broader iGEM community.

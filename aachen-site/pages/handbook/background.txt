@@ -1,0 +1,156 @@
+<header
+    <title Dandelion Handbook>
+    <subtitle Part I – Background>
+    <parent /handbook>
+>
+
+<section Introduction>
+    With our 2024 iGEM project, Tarakate, we aim to boost Taraxacum kok-saghyz as a sustainable rubber source and facilitate its genetic accessibility to the iGEM community. We believe dandelions hold tremendous potential as a novel plant chassis for plant synthetic biology, particularly within the iGEM community. To realize this potential, it is essential to develop methods for prototyping and transformation that are as straightforward and reliable as those used for common plant chassis like A. thaliana and N. benthamiana.
+
+
+    When talking to the <el <url https://technology.igem.org/plants> <content iGEM Plant Committee>> they revealed to us the importance of having advice on the practical lab uses of dandelions for future iGEM teams, so they can use our handbook as their project's foundation to build upon.
+
+
+    Our project aims to bridge this gap by providing a comprehensive resource that includes all the protocols, methods, and knowledge we have gathered about dandelions. When we first started working with dandelions, we made many mistakes, and with this handbook, we want to help others avoid the same pitfalls.
+
+
+    To facilitate future team's work in the beginning, we created the <i "Dandelion Handbook">, which compiles detailed information on dandelion biology, genetic transformation techniques, and experimental protocols. Using the key information we've gathered, we aim to create a practical guide that will help future iGEM teams work with dandelions more easily and effectively.
+
+    We are excited to see what future iGEM teams will discover and achieve using dandelions in their research, applying them in ways we have yet to imagine but laying the foundation for those discoveries.
+
+
+    <b Welcome to the Dandelion Handbook>, your comprehensive guide to exploring the immense potential of dandelions, particularly Taraxacum kok-saghyz. This handbook aims to be an essential resource for researchers, innovators, and iGEM teams interested in harnessing the unique properties of dandelions for synthetic biology and beyond. Our goal is to provide you with the knowledge, techniques, and inspiration needed to transform the overlooked dandelion into a valuable resource for a more sustainable future. From its rich history to cutting-edge scientific applications, this handbook will take you through central aspect of working with dandelions, ensuring you are well-equipped to tackle the challenges and opportunities they present.
+
+    <subsection The Versatility of Dandelions>
+        Dandelions have existed for millions of years, thriving in a variety of environments <doi 10.1016/j.jff.2019.05.012>. Throughout history, people have found numerous uses for dandelions: as a food source <doi 10.1016/j.jff.2019.05.012>, in medicinal applications, in research, and even in many mythical stories and historical contexts. Our project name <i 'Tarakate'>, for example, is a compound word from the Latin genus name of dandelions, Taraxacum, and Hecate, the ancient goddess of magic and crossroads. In one mythical story about her, Hecate whispered her secrets to a single dandelion, entrusting it with the power to grant wishes to those who dared to blow its seeds into the wind. As the dandelion's seeds scattered, they carried the whispers of Hecate to every corner of the earth, spreading hope and enchantment wherever they landed <doi 10.1524/phil.1928.84.14.1>.
+
+        <img <url https://static.igem.wiki/teams/5088/wiki/images/handbook/hecate.png> <caption <b Figure 1>: Illustration of ancient greek goddess Hecate.>>
+
+
+<subsection A Sustainable Solution >
+    <subsubsection For Natural Rubber Production>
+        <i Taraxacum kok-saghyz> presents a promising and sustainable alternative for natural rubber production, addressing many challenges associated with traditional rubber sources. The global reliance on natural rubber is immense, particularly in industries like tire manufacturing, which consumes a significant portion of the supply. Traditional rubber production depends almost exclusively on Hevea brasiliensis, cultivated predominantly in Southeast Asia. This dependence raises several concerns, including environmental degradation due to deforestation, biodiversity loss, and the vulnerability of supply chains to diseases and pests that threaten these genetically uniform plantations.
+
+
+        In contrast, <i Taraxacum kok-saghyz> offers several advantages that make it an attractive option for diversifying and securing natural rubber supplies. Its rapid growth cycle allows for the production of rubber within a single growing season, significantly reducing the time from planting to harvest compared to the seven to ten years required for rubber trees. This annual growth enhances supply chain flexibility and responsiveness to market demands.
+
+
+        Adaptable to temperate climates, <i Taraxacum kok-saghyz> can be cultivated in regions unsuitable for <i Hevea brasiliensis>, thereby expanding the geographical distribution of rubber production and reducing the risks associated with geographic concentration. Its resilience enables it to thrive in compacted or dry soils where other crops might fail, including areas unsuitable for food and feed crops. This characteristic minimizes competition for arable land and reduces the need for deforestation, mitigating environmental impacts.
+
+
+    <subsubsection Other Applications>
+        <i Taraxacum> species, commonly known as dandelions, offer a multitude of applications beyond their role in natural rubber production. Notably, the roots of these plants are rich in inulin, a polysaccharide with medicinal and nutritional properties. In the culinary sphere, various parts of some dandelion species are edible: the leaves can be used fresh in salads, the flowers can be infused to create teas or wines with unique flavors, and the roots, when roasted, serve as a caffeine-free coffee substitute with a rich, earthy taste.
+
+
+        Environmentally, cultivating <i Taraxacum kok-saghyz> on marginal or polluted lands contributes to land reclamation and reduces pressure on fertile agricultural areas. Its growth on former industrial sites not only makes productive use of contaminated soils but also aids in phytoremediation efforts. This aligns with sustainability goals by promoting the restoration of degraded environments while producing valuable resources.
+
+
+<section History>
+    The dandelion is one of the most recognizable and widespread plants in the world, and its history is deeply rooted in different cultures. The widespread use in both botanical and medical contexts demonstrates its importance.
+
+
+    The dandelion originated in Eurasia, although their precise origins are difficult to pinpoint due to their wide distribution and long history of adaptation. Fossil records suggest that dandelions have existed for at least 30 million years, making them one of the oldest flowering plants.
+
+    <subsection Medicinal Usage of Dandelion Through History>
+        <subsubsection Ancient Greek, Egypt and Rome>
+            In Ancient Greek medicine dandelion was used treating various ailments, such as liver problems, digestive issues, and skin diseases, which is revealed in the documentation of the Greek physicians Dioscorides, who lived in the 1st century AD. documented dandelion's use in treating digestive issues and liver problems. Among the Romans and the Egyptians, it was also known as a healing plant for its ability to cleanse the blood and improve liver function.
+
+        <subsubsection Traditional Chinese Medicine>
+            Within the field of traditional Chinese medicine, the dandelion is categorized as part of "Herbs that clear Heat and relieve toxicity". Thus in ancient China, the dandelion roots, leaves and flowers were used to detoxify the body, reduce inflammation, and aid in digestion. Furthermore, dandelion is used as a treatment of stomach problems and appendicitis.
+
+        <subsubsection Arab world>
+            In the ancient Arab world, dandelions played a significant role in medical treatments, valued both for their practical medicinal applications and for their accordance with the prevailing medical theories of the time. In the 11th century it was even further promoted through Avicenna (Ibn Sina, 980-1037 AD). Dandelion became classified as a "cooling" plant, ideal for addressing "hot" diseases, following the humoral theory that was prevalent at the time.
+
+        <subsubsection European Medieval Times>
+            During the European medieval period, the dandelion can be found in the medical books mostly processed by convents. This might be less surprising considering the theological significance of this plant. The healing powers as the dandelion were identified in the flower, leaves and also roots for cleanse the blood, promote bile production, and aid digestion. The plant's reputation as a medicinal herb spread across Europe, leading to its cultivation in monastery gardens and later in domestic gardens.
+
+        <subsubsection Spread to the Americas>
+            As a consequence of this usage among European cultures, the dandelion was imported into the American continent by the early European settlers, who cultivated it because of their usage as food or medicinal plant. Dandelions quickly established themselves in the Americas, flourishing in the diverse climates of North America. By the 17th century, dandelions were a common sight across the continent, and indigenous peoples began to incorporate them into their own medicinal practices.
+
+        <subsubsection Symbolism in Folktales>
+            Besides its medical use, it also became a symbol in folktales of multiple cultures. In the myth about Hecate the pappus is often associated with changes, dreams, wishes or omens. In many cultures, children were taught to blow the puffball to make a wish. The seeds ability to travel great distances became a metaphor for life's unpredictability and the spread of ideas and hope. Moreover, the dandelion's ability to thrive in harsh conditions has made it a symbol of resilience and might be seen as a representation of overcoming challenges.
+
+        <subsubsection Modern Times>
+            In the modern era, dandelions are mostly seen as an undesirable weed. Thus, in gardening and farming the dandelion became the target of herbicides. However, dandelions are edible and their leaves are often used in salads, teas, and even wine production. The roots can be roasted and turned into a coffee substitute, and the flowers can be used in herbal remedies.
+
+            Due to their ability to thrive in poor soil and their role in supporting pollinators like bees, dandelions became a symbol of ecological balance.
+
+    <subsection The Discovery of Dandelion Rubber>
+        Since the beginning of the 20th century, rubber has become increasingly important in industry and everyday life. At that time, the only way to produce rubber was by cultivating rubber trees, as synthetic production was not yet possible. As a result, many countries invested in research into natural and synthetic alternatives to the rubber tree.
+
+
+        Among other approaches in other countries, Joseph Stalin wanted to make the resource-rich Soviet Union self-sufficient, which included finding an alternative to imported rubber. Thus, Stalin commissioned scientists to find another plant for rubber production in the Soviet Union instead of relying on the tropical rubber tree. In 1931, scientists found <i Taraxacum kok-saghyz> in the Tian Shan Mountains, now located in Kazakhstan.
+
+
+        It was not only in the Soviet Union where there was interest in an alternative to imports from South East Asia. In Germany, research into the synthetic production of rubber began in the 1920s, largely with the intention of finding cheaper alternatives to conventional rubber. After the National Socialists came to power in 1933, science was politicized and particularly promoted due to ideological self-sufficiency efforts. Interest in rubber also arose, as it was particularly relevant for military purposes.
+
+
+        On the one hand, research was carried out on the synthetic substitute Buna, which was developed by i.G. Farben. And on the other hand, interest was focussed on dandelion rubber. The NSDAP party leadership had made this a research objective, so Heinrich Himmler traveled to Moscow several times to find out about dandelion research and recruit specialists for Germany. After the invasion of Poland and the beginning of the Second World War, the availability of rubber as a raw material became increasingly important for military supplies. For these reasons, research was carried out in labor and concentration camps, as prisoners were forced to work there for a sham wage and occupational safety was not relevant. This was of course also of great interest to companies such as i.G. Farben, which linked its Buna research and production to the Auschwitz concentration camp. Rubber research at Löwenzahn was also transferred there.
+
+
+        In addition to the Auschwitz-Birkenau extermination camp (also known as Auschwitz II concentration camp; from October 1941), which is known today for its atrocities, the previously existing main camp Auschwitz I (from 1940) and further subcamps Auschwitz-Monowitz (Auschwitz III), for Buna production, or 'Wirtschaftshof Rajsko' for the 'plant breeding commando' were also located in the 'area of interest of K.L. Auschwitz'.
+
+
+        The 'Rajsko Farm' was put into operation in June 1943 in order to advance research into plants for the agricultural sector. Not only vegetables were the subject of research here, but also the 'Russian' dandelion. In addition to scientists who came from outside the camp, up to 150 female prisoners with a background in biology worked in the 'plant breeding detachment'. In addition to working on the fields and greenhouses, the laborers were also required to document research or translate Russian research literature into German. The forced laborers were housed directly in Rajsko and were therefore not part of the main camp.
+
+
+        The National Socialists' research was not crowned with success: although documents sent to the NSDAP leadership reported roots with up to 15% rubber content, today's experts believe it is unlikely that this was actually the result of the research. However, a large part of the research results were destroyed when Auschwitz was evacuated to prevent it from falling into the hands of the Allies. According to contemporary witnesses, the research was also often sabotaged by the forced laborers themselves, for example by not always using roots with lower rubber content or only documenting the results incompletely.
+
+
+        Today, the dandelion is mainly used in industry for research on natural rubber. The researchers aim is to diversify the natural rubber production.
+
+
+        <link <path /human-practices/history> <content If you're interested in learning how we've addressed the historical context of our project, including our interviews with experts and investigations into the ethical implications, click here.>>
+
+
+<section Biology of the Dandelion>
+    <subsection Morphology>
+        <i Taraxacum> is a genus in the daisy family (Asteraceae) and is easily recognizable by its distinctive morphology. The plant grows as a perennial herbaceous plant consisting of a rosette of basal leaves. The leaves are elongated to lanceolate in shape, deeply toothed, and often have a glossy, dark green color. A special feature of the leaves is that they lie flat on the ground in young plants but grow upwards in older plants. The leaf surfaces, especially the undersides and midribs, can be slightly hairy and contain a milky substance. The most striking feature of the plant is the flower head, which bears a row of yellow ray florets on a hollow pseudostem when it first opens.
+
+
+        The stem of the dandelion is hollow, unbranched, and bears a yellow flower head at the end. This flower head consists of numerous ray florets that are arranged in a dense inflorescence, a so-called 'basket'. The inflorescence only opens in good weather; in rain or darkness the flowers close. After pollination, a single-seeded fruit, known as an achene, develops from each ray floret. These fruits are attached to a feather-like flying organ, the so-called 'pappus', which enables the wind to spread the seeds over long distances.
+
+        The roots of the dandelion are deep and consist of a strong taproot that can reach up to 30 cm into the ground. This root stores nutrients and water, which helps the dandelion to survive in adverse conditions and recover quickly when external conditions become more favourable.
+
+    <subsection Reproduction>
+        The dandelion is predominantly an apomictic plant, which means that seed production normally occurs without pollination. The number of seeds produced ranges from 54 to 172 per flower head, and a single plant can produce over 2000 seeds. It is estimated that a dense stand of dandelions could produce more than 240 million seeds per acre annually.
+
+        The flowering period peaks in early summer, followed by a second flowering phase from mid-September.
+
+    <subsection Number of Species>
+        The genus Taraxacum comprises more than 2,000 species worldwide. Around 400 to 500 species have been described in Europe, many of which are difficult to distinguish from one another as they are often apomictic, i.e. they reproduce asexually by seed formation without fertilisation. This type of reproduction leads to a great diversity of forms and variations within the genus, which are referred to as 'microspecies'. This high diversity often makes it difficult to determine the exact number of dandelion species, and there is debate among botanists as to how many species actually exist.
+
+
+        Some of the best-known species are the common dandelion (<i Taraxacum officinale>), which is widespread in many parts of the world and is used as a medicinal plant and food source. Other species such as Taraxacum erythrospermum and Taraxacum palustre are found in specialised habitats such as salt marshes or wet bogs.
+
+    <subsection Distribution>
+        The dandelion is distributed almost worldwide and is found in temperate as well as subtropical and subarctic zones. Originally native to Europe and parts of Asia, the dandelion has spread across the globe due to human activity and the plant's adaptability. Today it can be found on all continents, including South America, North America, Australia and New Zealand.
+
+
+        The common dandelion (<i Taraxacum officinale>) is the most widespread species and is found in a variety of habitats, including meadows, roadsides, gardens, fields and even urban areas. Due to its robust nature and ability to grow in different soil and climatic conditions, the dandelion has successfully colonized many regions where it is often considered a weed.
+
+
+        The dandelion spreads mainly by wind dispersal of the seeds. Thanks to the feather-like flight organs (pappus), the seeds can be carried over long distances. In addition, asexual reproduction helps the dandelion to quickly establish itself in new areas, even if there are only a few plant populations to begin with.
+
+    <subsection Rubber and Selectivity>
+        An interesting aspect of the dandelion is the ability of some species to produce rubber. Of particular note is <i Taraxacum kok-saghyz>, also known as the 'Russian dandelion', which stores natural rubber (latex) in its roots. This rubber was used by the Soviets during the Second World War as an alternative to imported rubber when supply routes were interrupted. Russian dandelion rubber is comparable in quality to that of <i Hevea brasiliensis> (the para rubber tree) and has the advantage that it can be grown in temperate climates.
+
+
+        The production of rubber in dandelion roots is made possible by special cells, so-called 'laticifers', which secrete latex. These laticifers run through the roots and can secrete latex when injured, which then hardens and seals the injury site. This ability makes the dandelion not only a potential source of natural rubber, but also a research object in the field of plant biotechnology to develop sustainable alternatives to tropical rubber.
+
+
+        Researchers are currently investigating the genetic and biochemical mechanisms responsible for latex production in dandelions in order to improve yields and make the cultivation of dandelions as a source of rubber economically viable.
+
+
+
+<section Acquiring Dandelion>
+    Dandelion species are found across the globe, thriving in environments ranging from the tropics to polar regions, with their greatest diversity in cooler temperate zones. Among these species, <i Taraxacum kok-saghyz> stands out as particularly interesting due to its potential as a sustainable source of natural rubber <doi 10.1016/j.eja.2017.12.003>.
+
+
+    TKS originates from the Tian Shan mountain regions of Kazakhstan. Notably, Kazakhstan ratified the <el <url https://www.cbd.int/abs/nagoya-protocol/signatories> <content Nagoya Protocol on June 17, 2015>> <doi 10.1111/j.1467-9388.2011.00703.x>. Under this protocol, all TKS plants exported after this date are subject to strict regulations, making it challenging and time-consuming for iGEM teams to work with them. Therefore, it is essential to obtain offspring from TKS plants that were exported before this date to avoid these legal complexities.
+
+
+    One of the most obvious sources for acquiring TKS plant material is botanical gardens. However, there is a significant issue to be aware of: many plants labeled as <i T. kok-saghyz> in these collections are actually hybrid variants, such as <i T. brevicorniculatum>, which contain little to no latex. This makes it crucial to ensure that the plants you obtain are genuine TKS and not another Taraxacum species.
+
+
+    Researchers around the world (China, Germany, Netherlands, USA, Canada, Chile, Czech Republic), are actively studying TKS due to its potential as an alternative source of natural rubber. Reliable databases, such as the <el <url https://www.gbif.org/species/5394473> <content Global Biodiversity Information Facility (GBIF)>>, can help verify the authenticity of TKS specimens by providing detailed occurrence data. Given the growing interest in TKS, verifying the authenticity of your plant material is crucial for any research or synthetic biology project.

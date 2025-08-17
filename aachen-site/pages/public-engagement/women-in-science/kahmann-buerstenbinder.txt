@@ -1,0 +1,37 @@
+<header
+    <title Prof. Regine Kahmann and Prof. Katharina Bürstenbinder>
+    <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/women-in-science-header1.webp>
+    <parent /public-engagement/women-in-science>
+>
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/buerstenbinder-kahmann-both.webp> <caption Prof. Katharina Bürstenbinder and Prof. Regine Kahmann> <width 20>>
+
+
+<section Reason for Contact>
+The majority of our team this year consists of women. In general, it was noticeable at last year's iGEM competition in Paris that the majority of the teams consisted almost exclusively of men and that women were underrepresented. This year we took the opportunity to draw attention to women in sciences and motivate young women to pursue a career in science. In our conversation with the women's representative of the university, we became aware of some negative aspects of being a female scientist. This refers, for example, to inequality in the male-dominated system. These include salary differences, lack of support, stereotypical ideas about the role of women in science, unequal career opportunities and discrimination in the workplace. As a result, women often tend to be less represented in higher positions than men. In order to gain an insight into the situation as a woman in a higher position in the natural sciences, we contacted two female professors, Prof. Dr. Regine Kahmann and Prof. Dr. Katharina Bürstenbinder. In a fascinating interview, both talked about their experiences and perspectives on how they navigate the academic world as female scientists.
+
+
+<section Most Significant Points>
+
+<subsection Role Models and Mentors>
+Both women didn't have a real role model. "I didn't have role models. (..) It was the dedication to science, only." told us Prof. Kahmann. At the beginning of their careers, neither of them had any official mentors. Rather, they connected with people who were interested in the same science as they were. However, they both agree that young people should actively ask for mentoring. From their perspective students can easily get support and find a mentor, if they approach a professor of their choice with a genuine interest in the scientific work of that professor. "It depends on proactively asking for mentoring," said Prof. Bürstenbinder. Also at some institutions there are mentoring programs dedicated to women in science for preparing them for the next steps.
+
+
+<subsection Career and Private Life>
+Neither of them had to make the experience of having to choose between career and private life. Both women believe that health is important and that you need a balance to your work. Prof. Kahmann said that she has many friends who are also academics and she is in regular contact with them. Prof. Bürstenbinder has hobbies such as playing tennis, which are compatible with work. "Partnerships, sports, hobbies and so on you can of course easily incorporate in your daily routine." However, both also agree and emphasize that for them there is no such thing as thinking in a 9 to 5 rhythm. Bürstenbinder: "I think this 9 to 5 separation does not really work if you are really into science. If I have spare time my thoughts are floating around scientific topics that I am currently working on." Bürstenbinder compares working in science more with self-employment. "If you limit yourself to this 9 to 5 hour frame you can not succeed." Priorities must also be set in order to be successful in science. "I think this is the only way. If you want to be successful in science and if you have scientific vision and scientific dreams, the other parts have to be aligned with that."
+
+
+<subsection Career and Family>
+Prof. Bürstenbinder reports that she was quite shocked that unfortunately many other women criticize young mothers who spend a lot of time in the lab. This should change and women should support each other, she told us. "Solidarity among women. That really needs to be strengthened and improved." Both women don't have children. "Not having children – at least for me – gave more flexibility" said Bürstenbinder. In Prof. Kahmanns opinion, childcare is still the main reason why women are not equal to men in science, because as a mother you can't take full care of your child and your experiment. "The main drawback is childcare, because science is not a 9 to 5 job. You have to find ways to arrange that. "If you want to have children and a family alongside your career, it is important that your partner supports your career plans and takes his share in caring for the children."If you have a partner, you need a partner who fully understands and accepts this. Otherwise it doesn't work."
+
+
+<subsection Role of Gender in Science>
+The two women also believe that it is not so much about what gender you are, but about how much time and free time you are prepared to invest in science. "I mean if you are a scientist you really have to dedicate yourself to science and you will organize your private life around this," Prof. Kahmann told us.
+
+
+<subsection Advice for Young Women>
+To young female scientists who aspire enter a scientific career, they gave the advice of being proactive and asking for help and mentorship to gain experiences and knowledge. For them, love and dedication to solving a scientific problem has been the key to success in their career path. Also women should be more self-confident and present their work with courage.
+
+
+<section Inclusion in Our Project>
+TexBoth women offered valuable insights into their career paths, emphasizing the love for science, the importance of proactive mentoring, and the need for a balanced yet dedicated approach to work and personal life. We are very grateful that we had the chance to talk to Prof. Dr. Regine Kahmann and Prof. Dr. Katharina Bürstenbinder.

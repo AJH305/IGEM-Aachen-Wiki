@@ -1,0 +1,57 @@
+<header
+    <title Climate Change and Biodiversity>
+    <image https://static.igem.wiki/teams/5088/wiki/images/climate-change-biodiversity/climate-change-hero.webp>
+>
+
+<section Natural Rubber Production and the Impact of Rainforest Deforestation>
+
+Natural rubber production has led to substantial deforestation across Southeast Asia, posing significant threats to climate change mitigation and biodiversity conservation efforts. Since 1993, more than 4 million hectares of forest have been cleared for rubber cultivation, with at least 2 million hectares lost since 2000 <doi 10.1038/s41586-023-06642-z>. Alarmingly, over 1 million hectares of rubber plantations have been established in key biodiversity areas since 2021 – regions globally recognized for their importance in conserving biodiversity. This extensive deforestation underscores the critical impact of rubber cultivation on ecosystem services and biodiversity in Southeast Asia <doi 10.1038/s41586-023-06642-z>.
+
+Understanding the specific effects of commodities like natural rubber on natural forests is essential for developing targeted policies and interventions. Historically, there has been a lack of global maps produced by remote sensing for most crops, including rubber, leading to uncertainties in estimating deforestation impacts. However, recent advancements in earth observation satellite data and cloud computing have enabled the creation of high-resolution maps (with a 10-meter pixel size for rubber plantations and 30-meter pixel size for associated deforestation) for Southeast Asia. These maps reveal that mature rubber plantations occupied 14.2 million hectares in the region by 2021 <doi 10.1038/s41586-023-06642-z>.
+
+
+As part of our project, we utilized <l <path /gis> <content Geographic Information System (GIS) technology>> to map the past, present, and future of natural rubber production. This geographical analysis provided crucial data on how natural rubber is affected by climate change and helped identify potential growth regions for <i Taraxacum kok-saghyz>, a promising alternative source of natural rubber.
+
+
+More than 70% of current rubber production areas are located in Indonesia, Thailand, and Vietnam, with additional plantations in China, Malaysia, Myanmar, Cambodia, and Laos <doi 10.1038/s41586-023-06642-z>. The mapping results indicate that rubber-related deforestation is not merely a historical issue; substantial deforestation has continued after 2000. Country-specific analyses show that Indonesia has experienced the highest levels of deforestation both historically and since 2001, followed by Thailand and Malaysia <doi 10.1038/s41586-023-06642-z>. Although these three countries accounted for over two-thirds of all rubber-related deforestation in Southeast Asia between 2001 and 2016, Cambodia has also faced significant deforestation since 2001. In Cambodia, 40% of rubber plantations are associated with deforestation, and 19% of rubber cultivation areas are located in key biodiversity zones <doi 10.1038/s41586-023-06642-z>.
+
+These findings suggest that forest loss due to rubber cultivation has been significantly underestimated by policymakers and the public. Deforestation for rubber is at least two to three times higher than the figures commonly used to inform policy decisions <doi 10.1038/s41586-023-06642-z>.
+
+<section Rubber Production and Climate Change>
+
+Climate change is already impacting rubber production, as drier seasons and more variable precipitation threaten plantation survival <doi 10.17528/cifor/008375>. Additionally, many pests and diseases that affect rubber trees are influenced by climatic conditions, exacerbating the challenges faced by producers. Traditional rubber-growing areas may become less favorable due to increased droughts or excessive rainfall <doi 10.17528/cifor/008375>.
+
+
+Conversely, climate change could make currently cooler, humid marginal areas more suitable for rubber cultivation. Regions such as northern Thailand, Laos, the provinces of Yunnan and Hainan in China, southern Brazil, northern Gambia, and southeastern Cameroon may become new hubs for rubber production <doi 10.17528/cifor/008375>. Expansion to higher altitudes and latitudes is also possible <isbn 9781315796321>. However, there is limited knowledge about the direct effects of higher temperatures on rubber tree physiology and yield under different climate scenarios. Higher temperatures are likely to reduce latex flow, diminishing yields <doi 10.17528/cifor/008375>.
+
+
+Extreme weather events further impact rubber production. Droughts can delay growth, while increased rainfall may lead to soil erosion and waterlogging <doi 10.17528/cifor/008375>. The growing frequency and intensity of storms cause wind damage, resulting in snapped trunks and broken branches that can irreversibly harm plantations. Additionally, more humid conditions may elevate the risk of pests and diseases, with changes in their severity and patterns already observed <doi 10.17528/cifor/008375>.
+
+<section Contributions of Natural Rubber Production to Climate Protection>
+
+Despite these challenges, natural rubber production can contribute to climate change mitigation <doi 10.17528/cifor/008375>. As a renewable resource derived from plant latex, natural rubber can replace synthetic materials and fossil fuels, reducing greenhouse gas emissions. Sustainable rubber cultivation supports the adaptation of other systems to climate change by enhancing carbon sinks <doi 10.17528/cifor/008375>.
+
+
+Reforestation with rubber trees can increase carbon stocks in degraded areas and replace systems with lower carbon storage capacity. Rubber plantations, when managed responsibly, help limit the negative effects of land-use changes. Developing improved management practices to increase soil carbon levels can reduce greenhouse gas emissions from fertilizers and boost yields <doi 10.17528/cifor/008375>.
+
+
+The potential of rubber to aid in climate mitigation depends on how and where it is cultivated. Negative impacts occur when primary or secondary forests are replaced with rubber plantations <doi 10.17528/cifor/008375>. In contrast, planting on heavily degraded lands can have positive environmental effects. Improving yields through better agricultural practices may reduce the pressure to clear additional forests. Comprehensive land-use planning that identifies areas with high ecological and economic returns, while considering climate adaptation, could significantly enhance the positive impact of rubber cultivation <doi 10.17528/cifor/008375>.
+
+
+Utilizing rubberwood as a renewable energy source or incorporating it into long-lasting products that store carbon further contributes to reducing total emissions <doi 10.17528/cifor/008375>.
+
+<section Natural Rubber Production and Biodiversity>
+
+The rubber industry in Southeast Asia is based on a narrow genetic foundation. All rubber trees in the region originate from seeds collected by Henry Wickham and sent to botanical gardens in Colombo (Sri Lanka), Bogor (Indonesia), and Singapore <doi 10.17528/cifor/008375>. This limited genetic diversity makes plantations more vulnerable to pests and diseases. Moreover, the vast majority of rubber trees are grown as monocultures by both small-scale farmers and large-scale plantations <doi 10.17528/cifor/008375>.
+
+
+Strong international demand for natural rubber is driving the expansion of monoculture plantations, with over 2 million hectares established in the last decade alone. Mainland Southeast Asia and Southwest China are at the forefront of this rapid expansion <doi 10.1111/conl.12170>.
+To meet projected demand, even more rubber plantations will be required in the future, threatening large areas of Asian forests, including protected regions <doi 10.1111/conl.12170>.
+
+
+Converting forests or agricultural lands into monoculture rubber plantations negatively impacts biodiversity, affecting birds, bats, invertebrates, and other wildlife. However, in some rural areas of Southeast Asia, rubber agroforests – which integrate rubber trees with other plant species – support higher levels of forest biodiversity in landscapes where little natural forest remains <doi 10.1111/conl.12170>.
+
+
+<section Conclusion>
+
+Natural rubber production plays a complex role in the context of climate change and biodiversity. While it contributes to deforestation and biodiversity loss, it also offers opportunities for climate mitigation and sustainable development if managed responsibly. Addressing the environmental challenges requires a multifaceted approach that includes accurate mapping of deforestation impacts, sustainable land-use planning, improved agricultural practices, and exploration of alternative rubber sources like <i Taraxacum kok-saghyz>. By implementing these strategies, it is possible to balance the global demand for natural rubber with the imperative to protect our planet's forests and biodiversity.

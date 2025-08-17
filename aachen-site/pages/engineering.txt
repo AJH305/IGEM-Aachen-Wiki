@@ -1,0 +1,178 @@
+<header
+    <title Engineering Success>
+    <image https://static.igem.wiki/teams/5088/wiki/images/engineering/engineering-hero.webp>
+>
+
+
+<section Key Achievements>
+
+<list
+<e Completed <b 4.5 iterations> of the <b DBTL (Design-Build-Test-Learn) cycle>.>
+<e Achieved <b successful results> for our <b regulatory elements> by rigorously following the <b DBTL process>.>
+<e The ratiometric approach enabled the <b characterization of 23 endogenous dandelion parts>.>
+<e Our ratiometric constructs and regulatory dandelion parts provide a <b valuable resource for future iGEM teams>, not just for expression in dandelion but also other plant chassis.>
+>
+
+<section The Challenge>
+
+To achieve our key goal of a genetic toolbox for dandelion synthetic biology, we set out to create a system for characterization of regulatory elements. One of the fundamental challenges we encountered was determining how to effectively test them in <i Taraxacum kok-saghyz> (Russian dandelion), a non-model species. Part characterization in plants is inherently difficult due to long engineering cycles, limited testing throughput, and the complexity of gene expression across different tissues and developmental stages. While fast part characterization systems exist, they are largely limited to a few model plant species. Non-model species like dandelion often lack established protocols for transient testing, further complicating the process. As a result, these species are left with relatively few regulatory parts available for plant engineering.
+
+
+To create our toolbox, we required a characterization plasmid where the selected regulatory elements could drive the expression of a reporter gene for measurement. Additionally, it should contain the necessary elements for transformation of the construct in plants.
+
+
+<l <path /transcriptomics> <content How did we select the parts?>>
+
+<section Initial Considerations>
+
+During the creation of a part characterization construct, the choice of reporter gene is exceptionally important, as it will define the method for measurement and its precision. For initial protocol optimization, we utilized the RUBY system, which offers the main advantage of easy visualization of gene expression across tissues, without the need for fluorescence microscopy. Instead, it works by producing a red-colored secondary metabolite visible to the naked eye. However, while it is a great maker for qualitative results, its reliance on an enzyme cascade to produce the pigment makes it unsuitable to quantitatively measure gene expression. To address this limitation, we opted to use a fluorescent reporter system, which allows for more precise quantification of the regulatory parts, providing a clearer measure of their performance.
+
+
+The process of building plasmids for each one of the parts involves a large amount of cloning work. Therefore, we opted to use the MoClo system. The modularity of this cloning standard and its use of standardized genetic elements allows the assembly of a large set of constructs in a short amount of time. Additionally, the overhangs used in our constructs followed the Phytobrick standard, which is commonly used in the plant synbio and the iGEM communities. These early design choices ensure that all regulatory parts in our toolbox can be easily used by future researches and iGEM teams. It should be highlighted that without the adoption of MoClo, we wouldn't have been able to build all the test constructs within the timeline of iGEM, demonstrating the advantages of standardization.
+
+<subsection Cycle 1 – The First Proof of Concept>
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/pgfp-sbol.png> <caption <b Figure 1>: SBOL scheme of <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>>. >>
+
+
+In our first design, the <b expression> system used the GFP from the plant collection in the iGEM distribution kit. The expression was driven by the 35S CaMV promoter, TMV 5'UTR, and 35S 3'UTR. This system is widely used for constitutive overexpression of transgenes in various plant species, including model organisms and economically important crops <doi 10.1016/j.cpb.2020.100179>.
+
+
+Initially, we were unable to detect any fluorescence in dandelion leaf infiltrations or protoplast transformations. To troubleshoot, we tested the construct in tobacco leaf infiltrations. This process required several rounds of protocol optimization before we finally achieved positive GFP expression in tobacco leaves. After further adjustments, we also obtained very low GFP signals in <l <path /plant> <content dandelion protoplasts>> and also signals in <i T. kok-saghyz> using the <l <path /plant> <content CDB method>>.
+
+
+Despite these optimizations, the signal strength remained weak, registering only about three times above background levels. This indicated that the system was still not sensitive enough for effective promoter characterization.
+
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/nb-pgfp.png> <caption <b Figure 2>: Successful expression of avGFP in <i N. benthamiana> leaf disk assay using <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>>.>>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/protoplasts-gfp-pgfp.webp> <caption <b Figure 3>: Successful expression of avGFP in protoplasts of <i Taraxacum officinale> using <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>>.>>
+
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/cdb-gfp-root.png> <caption <b Figure 4>: Successful expression of avGFP in roots of <i T. kok-saghyz> using the <l <path /plant-transformation> <content CDB protocol>> and <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>>. A) Brightfield view of a transformed root of <i T. kok-saghyz> B) The same root imaged under UV light. Autofluorescence Ex: 470 nm Em: 650 nm, mCherry Ex: 560 nm Em: 630 nm, eGFP Ex: 470 nm Em: 525 nm.>>
+
+
+
+<subsection Learn>
+
+These results led us to suspect that the GFP being used was not bright enough for the assay. Indeed, we found that the variant shipped with the distribution kit (avGFP) is the original version isolated from <i Aequorea victoria> in <b 1962> <doi 10.1002/jcp.1030590302>. Using this old and dimmer fluorescent protein likely contributed to the low signal observed.
+
+
+To address this issue, we switched the reporter to <el <url https://www.fpbase.org/protein/egfp/> <content eGFP>>, a modern and enhanced variety, known for its higher brightness. Moreover, we found through extensive literature research that transcription in Agrobacterium can be initiated by certain plant promoters, leading to fluorescence that would result in false positives in the plant tissue (false positives) <webref <author D. Jacob, A. Lewin, B. Meister, B. Appel> <title Plant-specific promoter sequences carry elements that are recognised by the eubacterial transcription machinery> <url https://doi.org/10.1023/a:1015620016472>>. Therefore, we decided to introduce the potato ST-LS1 intron into the eGFP coding sequence to prevent Agrobacterium from expressing it, as this has been described as a suitable strategy to fix that problem <doi 10.1126/science.abo4326>.
+
+
+A further challenge we encountered was the variability in transformation efficiency during Agrobacterium-mediated leaf infiltration and protoplast transformation. This made it difficult to perform quantitative measurements of the individual regulatory parts across biological replicates. To overcome this issue, we adopted the previously reported ratiometric approach by incorporating a second reporter gene in each construct <doi 10.1038/nmeth.3659>. This reference reporter is located on the same plasmid as the GFP, and its expression can be used as a reliable normalization standard that reduces noise and provides more accurate quantitative analysis.
+
+
+<subsection Cycle 2 – Switching to a Ratiometric Measurement Approach>
+
+<b After the lessons learned in the first round of testing, we implemented several key changes in our new design:>
+
+<enum
+<e Moved away from avGFP to the brighter eGFP for improved signal strength.>
+<e Introduced an intron into the coding sequence of eGFP to prevent expression in <i Agrobacterium>.>
+<e Introduced a secondary reporter (mCherry driven by the <i Arabidopsis> ubiquitin promoter) for ratiometric normalization.>
+>
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/consensus-sbol.png> <caption <b Figure 5>: SBOL scheme of <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>.>>
+
+
+To confirm the viability of the changes made, we transformed the new constructs in tobacco as a proof of concept.
+
+
+We could show that the brightness of eGFP was substantially higher when compared to the avGFP used before. Additionally, we quantified mCherry fluorescence and calculated the GFP/mCherry ratio, demonstrating the viability of the ratiometric measurement.
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/nb-avgfp-egfp-mcherry.png> <caption <b Figure 6>: Comparison between <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>> and <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>. The control represents non infiltrated leaf disk of <i N. benthamiana>, K599 show leaf disks infiltrated with <i A. rhizogenes> K599 and <i A. tumefaciens> GV3101 P19 as additional negative controls. A) avGFP expression [Ex: 408nm ± 6nm; Em: 515nm ± 6nm] B) mCherry expression [Ex: 570nm ± 6nm; Em: 610nm ± 6nm] C) eGFP expression [Ex: 472nm ± 6nm; Em: 515nm ± 6nm].>>
+
+
+
+
+Once the normalization system had been proven in tobacco, we proceeded to evaluate the updated version of our plasmid in Dandelion leaf infiltrations and <i Taraxacum kok-saghyz> protoplasts. To provide a proof of concept for our ratiometric approach in dandelion, we performed leaf infiltrations using the <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>.
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/tks-leaf-infiltration-gfp-mcherry.png> <caption <b Figure 7>: Plate reader measurement of WT <i T. kok-saghyz> and transgenic TKS leaves, infiltrated with <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>. A) The fluorescence intensity of eGFP (Ex: 472nm ± 6nm, Em: 515nm ± 6nm) is plotted, showing the expression levels of the GFP compared to the control. B) The fluorescence intensity of mCherry (Ex: 570nm ± 6nm, Em: 610nm ± 6nm) is plotted, showing the expression levels of the mCherry compared to the control.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/to-leaf-infiltration-gfp-mcherry.png> <caption <b Figure 8>: Plate reader measurement of WT <i T. officinale> and transgenic TO leaves, infiltrated with <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>. A) The fluorescence intensity of eGFP (Ex: 472nm ± 6nm, Em: 515nm ± 6nm) is plotted, showing the expression levels of the GFP compared to the control. B) The fluorescence intensity of mCherry (Ex: 570nm ± 6nm, Em: 610nm ± 6nm) is plotted, showing the expression levels of the mCherry compared to the control.
+>>
+
+
+
+
+
+Successful GFP and mCherry fluorescence was observed, confirming that this approach is viable in dandelion. We then proceeded to characterize 35 additional constructs, each with variations in their promoter + 5' untranslated region (UTR) or 3'UTR elements. The experiments successfully detected both eGFP and mCherry signals, demonstrating that this method is also effective in non-model plants like dandelion. Notably, the mCherry normalization cassette, driven by the <i Arabidopsis> ubiquitin promoter, functioned reliably in dandelion, validating its use for future studies and ensuring consistency in our expression analyses.
+
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/tks-protoplast-p-5-combined.png> <caption <b Figure 9>: Measurement of Promoter + 5'UTR parts in protoplast assay of <i T. kok-saghyz>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/tks-protoplast-3-combined.png> <caption <b Figure 10>: Measurement of 3'UTR parts in protoplast assay of <i T. kok-saghyz>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/to-protoplast-p5-combined.png> <caption <b Figure 11>: Measurement of Promoter + 5'UTR parts in protoplast assay of <i T. officinale>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/to-protoplast-3-combined.png> <caption <b Figure 12>: Measurement of 3'UTR parts in protoplast assay of <i T. officinale>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+
+
+While the mCherry signal was detected in nearly all constructs, eGFP expression was only observed in the constructs containing different endogenous <i T. kok-saghyz> 3'UTRs. Surprisingly, no signal was detected when using the 35S 3'UTR, which is widely adopted in Plant Synthetic Biology. As a result, we identified 13 alternative 3'UTRs that led to significantly higher reporter gene expression compared to the 35S 3'UTR.
+
+
+Additionally, we found that promoters + 5'UTRs other than the 35S promoter did not produce sufficient gene expression in our protoplast testing system.
+
+
+From our experiments, we identified that gene expression was significantly enhanced by several 3'UTRs, which we selected to incorporate into the next version of the ratiometric construct. However, before settling on a new design, we needed to investigate whether the performance of the promoter + 5'UTRs could be optimized in a different testing system. This approach would allow us to determine if a design with stronger or more consistent expression could be found, providing valuable insights before moving forward with an improved construct design.
+
+
+<subsection Cycle 3 – Troubleshooting via Integrating Another Plant Model Chassis>
+
+To troubleshoot the results obtained from the different promoter + 5'UTR constructs, we reverted to tobacco leaf infiltrations as a testing system, where expression levels are generally higher. This experiment provided a more robust environment for assessing the performance of these parts.
+
+
+For the transient leaf infiltration in tobacco all promoter + 5'UTR or 3'UTR elements were used again to identify any potential candidates for testing in dandelion.
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/n-benthamiana-promoter-5-utr-leaf-infiltration.png> <caption <b Figure 13>: Measurement of Promoter + 5'UTR parts in leaf disk assay of <i N. benthamiana>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/engineering/n-benthamiana-3-utr-leaf-infiltration.png> <caption <b Figure 14>: Measurement of 3'UTR parts in leaf disk assay of <i N. benthamiana>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+
+
+Similar to our previous protoplast results, we successfully detected reporter gene signals for both mCherry and eGFP in most of the 3'UTR constructs during tobacco leaf infiltrations. Notably, we also observed eGFP expression in some of the Promoter + 5'UTR constructs, indicating that the design of these regulatory elements is generally viable. These findings suggest that while the constructs themselves are functional, improvements in our testing system are needed to consistently capture their full potential across different environments.
+
+
+Moreover, we demonstrated that our endogenous dandelion regulatory elements are not only functional in <i Taraxacum kok-saghyz>, but are also broadly applicable to other plant chassis. This expands their utility, making them a versatile resource for future iGEM teams working on any other plant species. By providing regulatory elements with cross-species functionality, we are enabling more flexible and efficient plant engineering efforts across different contexts.
+
+
+
+<subsection Cycle 4 – Stable Dandelion Transformation with Endogenous Promoter 5'UTR Parts>
+
+Following the promising results from our tobacco test system, we aimed to determine whether the lack of expression from our promoter + 5'UTR parts in dandelion was due to the promoters themselves or if further optimization of our transient testing system.
+
+To investigate this, we selected two different promoter + 5'UTR constructs as a proof of concept to assess their ability to drive gene expression in stable transformations and across various tissues beyond leaves. We applied our rapid cut-dip protocol and successfully generated stably transformed dandelion roots.
+
+Fluorescence microscopy revealed clear signals of mCherry and eGFP in the transformed roots, confirming that the tubulin promoter + 5'UTR is functional in stable transformations. This result indicates that our regulatory element designs are effective and suggests that optimizing our transient testing system is necessary to obtain reliable results for the remaining promoter + 5'UTR constructs.
+
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/cdb-677-tks-to-neg-new.webp> <caption <b Figure 15>: Microscopy image of <l <path /plant-transformation> <content Cut dip budding>> transformed <i Taraxacum> roots. Each subfigure is subdivided into four panels, where BF stands for brightfield and AF for autofluorescence. Shown below is the according mCherry and eGFP signal of the same root. A) Negative control B) <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>> in <i T. kok-saghyz> C) <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>> in <i T. officinale>. Autofluorescence Ex: 470 nm Em: 650 nm, mCherry Ex: 560 nm Em: 630 nm, eGFP Ex: 470 nm Em: 525 nm.>>
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/cdb-512-neg-new.webp> <caption <b Figure 16>: Microscopy image of <l <path /plant-transformation> <content Cut dip budding>> transformed <i Taraxacum> roots. Each subfigure is subdivided into four panels, where BF stands for brightfield and AF for autofluorescence. Shown below is the according mCherry and eGFP signal of the same root. A) Negative control of <i T. kok-saghyz> B) <el <url https://parts.igem.org/Part:BBa_K5088512> <content Measurement construct – Tubulin promoter+5'UTR from <i T. kok-saghyz> [BBa_K5088512]>> tested in <i T. kok-saghyz>. Autofluorescence Ex: 470 nm Em: 650 nm, mCherry Ex: 560 nm Em: 630 nm, eGFP Ex: 470 nm Em: 525 nm.>>
+
+
+<subsection Cycle 5 – An Improved Design for our Ratiometric Construct>
+
+
+<b Design>
+
+The insights from cycle 4 led us to conclude that further optimization of our ratiometric test construct was necessary. To address this, we designed an enhanced version capable of characterizing a broader range of regulatory elements. Based on the results of our 3'UTR characterization, we replaced the 35S 3'UTR with the strongest one we identified (<el <url https://parts.igem.org/Part:BBa_K5088109> <content T_pgm, Phosphoglucomutase, [BBa_K5088109]>>) to boost expression levels. Additionally, we optimized the constructs by incorporating brighter reporter genes, switching from eGFP to StayGold and from mCherry to mScarlet-I3. These upgrades allow for more precise and sensitive measurements, advancing our ability to characterize regulatory elements more effectively across diverse applications.
+
+
+Furthermore, we are planning to implement additional optimization steps for our protoplast and leaf infiltration protocols to improve the efficiency and reliability of our transient expression systems. These enhancements are crucial for obtaining consistent results with the remaining promoter + 5'UTR parts. By refining both our constructs and testing methods, we are moving closer to developing robust tools for dandelion genetic engineering.
+
+ <l <path /plant-transformation> <content For more details on these improvements, please refer to our plant transformation section.>>

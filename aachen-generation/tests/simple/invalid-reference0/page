@@ -1,0 +1,25 @@
+<header <title Page> >
+
+
+Hello World!
+
+<link <path /> <content Home>>
+<elink <url https://igem.org/> <content iGEM>>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/logo.svg>>
+<vid <url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1> <ratio 16/9>>
+<slider
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/logo.svg>>
+    <vid <url https://video.igem.org/videos/embed/1c4f6ed0-94a5-4a9c-b525-66bc112080c1> <ratio 16 / 9>>
+>
+
+<doi abc123>
+<isbn 978-0517884416>
+<isbn 0517884410>
+<webref <author Wikipedia Contributors> <title International Genetically Engineered Machine> <url https://en.wikipedia.org/wiki/International_Genetically_Engineered_Machine>>
+<refs
+    <doi 10.1093/nar/gkae367>
+    <isbn 978-0517884416>
+    <isbn 0517884410>
+    <webref <author Wikipedia Contributors> <title International Genetically Engineered Machine> <url https://en.wikipedia.org/wiki/International_Genetically_Engineered_Machine>>
+>

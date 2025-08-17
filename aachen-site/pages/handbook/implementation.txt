@@ -1,0 +1,130 @@
+<header
+    <title Dandelion Handbook>
+    <subtitle Part III – Implementation & Outlook>
+    <parent /handbook>
+>
+
+
+<section Dandelion in Agricultural Practice>
+    Despite its potential, large-scale cultivation of the russian dandelion (<i Taraxacum kok-saghyz>, TKS) has yet to be fully realized. Pilot projects and breeding programs are underway in several countries, including the U.S., Canada, Germany, the Netherlands, Spain, and China. The plant is adaptable to various soils and environmental conditions but thrives in temperate climates with high moisture and humus content. Its tolerance to salt, cold, and drought makes it suitable for diverse regions.
+
+
+    Research suggests that a planting density between 2.47 and 4.94 million plants per hectare balances rubber yield and root size. Higher densities promote faster soil coverage but reduce root size, lowering yields. Achieving this balance is key, as rubber yield depends on both root biomass and rubber concentration. Current trials yield 400 to 900 kg of natural rubber per hectare in six months without overwintering. However, to compete with traditional sources, TKS must achieve yields exceeding 1,000 kg/ha, a benchmark not yet consistently met.
+
+
+    <subsection Challenges with Dandelion Cultivation>
+        Through our human practices activities with dandelion breeders and farmers, we gained valuable insights into key real-world challenges that were not evident in the scientific literature. This underscores the importance of maintaining ongoing discussions with key stakeholders.
+
+
+        One of the main agronomic challenges we learned about for TKS cultivation is effective weed control.
+        In contrast to native Taraxacum species, TKS has limited competitive ability against local weeds. Weed regulation is particularly critical in the early growth stages, as the plant's leaves form a rosette structure close to the soil surface, which makes it slow to establish complete soil coverage. This delay allows weeds to thrive, and chemical weed control is often necessary until the rosettes expand enough to naturally suppress weed growth. Determining the optimal planting density is crucial to accelerate soil coverage and minimize the need for weed management.
+
+
+        Another significant limitation in scaling up TKS cultivation is the small seed size, which poses challenges for standard sowing practices. The seeds require shallow planting, but handling them efficiently with conventional farming equipment has proven difficult, reducing the effectiveness of large-scale sowing. Mechanizing both the sowing and harvesting processes is crucial for improving the scalability of TKS cultivation.
+
+
+        A specialized harvesting machine for dandelions has already been developed, which resembles a vacuum cleaner. This machine takes advantage of the natural ability of dandelion seeds to fly, harvesting them while airborne.
+
+        <image <url https://static.igem.wiki/teams/5088/wiki/images/agriculture/dandelion-vacuum.jpg> <caption <b Figure>: Harvesting machine for dandelion.>>
+
+
+        However, this characteristic limits the cultivation conditions for seed production, as windy regions are not suitable for efficient harvesting.
+
+
+        In an Human Practices interview with <link <path /human-practices/implementation/eickmeyer> <content Dr. Eickmeyer>>, we also learned that modifications to leaf and root structures – either through selective breeding or genetic engineering – would enhance the plant's suitability for mechanized harvesting, boosting yield and reducing labor costs. While there has been progress in TKS cultivation, key challenges such as achieving the necessary yield thresholds, effective weed control, and further mechanization must be addressed for TKS to become a viable alternative in the natural rubber market.
+
+    <subsection Advantages of Dandelion Cultivation>
+        Dandelion cultivation, while presenting challenges, also offers several promising advantages. One key benefit is its rapid growth, allowing for harvest within a year, unlike rubber trees that take much longer to mature. If the plant architecture is optimized, dandelions could be harvested using automated, mechanized processes, a feat that is not feasible for rubber tree cultivation.
+
+
+        Additionally, dandelion can supplement crop rotation, as it does not overly deplete soil nutrients or require significant fertilizer input.
+
+
+        Beyond its agricultural benefits, Russian dandelion is also a valuable food source for insects, contributing to increased biodiversity. Its potential for local production in various regions of the world further enhances its appeal as a sustainable alternative for natural rubber.
+
+<section Dandelion in Industry>
+    Dandelions, often considered mere weeds, have gained significant attention for their potential in sustainable rubber production. Unlike rubber trees that require tropical climates and lengthy maturation periods, TKS can be cultivated in temperate regions and harvested annually. The latex produced in TKS roots offers a renewable and eco-friendly alternative to traditional rubber sources. The shift towards dandelion-derived rubber reflects an industry-wide commitment to sustainability, supply chain security, and environmental stewardship.
+
+    <subsection Key Players in Dandelion Rubber Production>
+    <b Continental>
+    Continental's Taraxagum project aims to produce natural rubber from TKS cultivated near their manufacturing facilities. By localizing rubber production, they seek to minimize deforestation and reduce carbon emissions associated with long-distance transportation. Collaborating with research partners, Continental is working towards making TKS a commercially viable alternative to Hevea rubber, aligning with their sustainability objectives. The Taraxagum project has already seen success in producing bicycle tires and could pave the way for broader applications in automotive products.
+
+
+    <b American Sustainable Rubber>
+    American Sustainable Rubber focuses on domestic production of natural rubber through genetically modified TKS. By enhancing the rubber content in dandelion roots, the company aims to reduce the United States' dependence on imported rubber. Their approach addresses geopolitical risks and environmental factors, promoting a sustainable and self-sufficient supply chain. Through advanced biotechnology, they are increasing rubber yields, which could significantly impact the U.S. rubber industry by providing a reliable and locally sourced material.
+
+
+    <b Bridgestone>
+    In collaboration with the Program for Excellence in Natural Rubber Alternatives (PENRA), Bridgestone Americas is investigating TKS as a renewable source of tire-grade rubber. Their research evaluates the quality and performance of dandelion-derived rubber for large-scale tire manufacturing. Preliminary findings suggest that TKS rubber could serve as an eco-friendly alternative to traditional sources. Bridgestone's initiative aligns with their long-term environmental goals, potentially reducing the carbon footprint associated with rubber production and transportation.
+
+
+    <b Ford Motor Company>
+    Ford is exploring the integration of TKS-derived rubber into automotive components such as cup holders, floor mats, and bumper covers. Partnering with Ohio State University, Ford tests the performance of dandelion rubber blended with various plastics. This initiative is part of Ford's broader strategy to replace petroleum-based materials with sustainable, plant-based alternatives. Leveraging TKS's ability to grow abundantly in the United States, Ford aims to reduce its environmental impact while maintaining product quality and performance.
+
+
+    <b Goodyear>
+    Goodyear has partnered with the U.S. Department of Defense, the Air Force Research Lab, BioMADE, and Farmed Materials to commercialize TKS rubber. The initiative addresses supply chain vulnerabilities by establishing a domestic source of natural rubber. The project includes planting TKS in Ohio, with the goal of producing military aircraft tires that meet stringent durability and performance standards. This collaboration not only enhances national security by securing critical resources but also promotes sustainable agricultural practices.
+
+
+    <b KeyGene>
+    KeyGene contributes to the development of TKS as a sustainable rubber source through advanced breeding techniques. Supported by funding from the European Regional Development Fund and the province of Gelderland, they have enhanced the rubber-producing capabilities of TKS plants. Their work involves increasing rubber content, automating seed harvesting, and optimizing bio-refining processes to extract both rubber and valuable co-products like inulin. KeyGene's innovations accelerate the path towards commercial viability for dandelion-derived rubber.
+
+
+    <b Kultevat>
+    Founded by Daniel Swiger, Kultevat specializes in producing eco-friendly natural rubber using a proprietary variety of TKS known as Kultevar™. Through genetic engineering, they have improved crop yields, making rubber production more viable and cost-effective. Kultevat employs regenerative agriculture and green chemistry, contributing to soil health and supporting pollinators while offering sustainable rubber solutions for various industries. Their approach exemplifies how biotechnology and sustainable practices can converge to create viable industrial materials.
+
+
+    <b Linglong Tire>
+    Linglong Tire, in collaboration with Beijing University of Chemical Technology, has developed bio-based tire prototypes incorporating TKS rubber. Investing heavily in research and development, they have established pilot production lines and TKS plantations across multiple Chinese provinces. Linglong's efforts aim to reduce dependency on traditional rubber sources and mitigate environmental impacts associated with deforestation. By integrating TKS rubber into their products, they strive to enhance sustainability while meeting the performance demands of modern tires.
+
+
+    <b Nova-BioRubber>
+    Nova-BioRubber Green Technologies Inc. focuses on cultivating TKS in British Columbia to produce natural rubber and inulin. Partnering with the National Research Council Canada, they have developed a patented, solvent-free extraction process that is both cost-effective and environmentally friendly. Their green processing plant exemplifies sustainable practices in rubber production, with potential applications in the tire and automotive industries. Nova-BioRubber's innovations contribute to reducing the environmental footprint of rubber extraction and processing.
+
+
+    <b Sumitomo>
+    Sumitomo has initiated joint research with Kultevat to explore TKS as a new source of natural rubber. By cultivating dandelions in temperate regions, they aim to reduce reliance on Southeast Asian rubber trees and lessen transportation-related environmental impacts. This collaboration aligns with Sumitomo's goal of creating high-performance, fossil-free tires, building upon their success with the ENASAVE 100 – an entirely fossil resource-free tire. Sumitomo's commitment underscores the industry's shift towards sustainable materials without compromising on quality.
+
+
+<section Safety & Containment>
+    One of the major concerns pertaining to the cultivation of genetically modified (GM) crops is the possibility of negative, and unforeseen, consequences if they escape the field and are introduced in a wild ecosystem. Because of that, the iGEM community requires teams to acknowledge all possible biosafety and biosecurity issues of their projects, and strongly encourages them to develop solutions for such issues in the lab.
+
+
+    One of the main routes for the spread of GM traits is through cross-pollination with wild varieties, leading to the escape of transgenes into the native gene-pool. Alternatively, cross-breeding between cultivated fields via pollen may lead to contamination of non-GMO food supplies with GM material. In order to prevent this, farmers are encouraged to create buffer zones between GM and conventional crops. These zones can be a strip of empty land, physical barriers such as trees, or plots planted with non-GM crops that are sold together with the GM harvest. While their effectiveness is dependent on the type of buffer zone and the type of crop, multiple studies have shown that separating the two fields by 10 to 20 m can already drastically decrease the chance of cross-pollination <doi 10.2903/j.efsa.2015.4127>.
+
+
+    Because there is disagreement on what the ideal strategy for biocontainment is, countries vary in the requirements for buffer zone size. In the US, there is no federal law requiring buffer zones around GM fields, although some regulations have been passed at the State level. The USDA (United States Department of Agriculture) issues guidelines that encourage the implementation of buffer zones, while the exact implementation (type, width) remains for the farmer to decide.
+
+
+    In the European Union, on the other hand, regulation on the measures to prevent GM escape are much stronger. There, only a select few GM crops have been approved for use, and a buffer zone of 20 m is required by the EFSA (European Food Safety Authority). Nonetheless, countries inside the EU have implemented their own regulations. While Germany has enacted a blanket-ban on GM crops in 2009, prior to that it required a buffer distance of 150 m.
+
+
+    Although <i T. officinale> has a very low pollination rate, mostly reproducing through selfing, the Kazakh variety (<i T. koksaghyz>) does rely on pollination, making it a topic of interest for our team. Interestingly, the change for cross-pollination decreases drastically with distance between plants. Thus, implementing legislation that enforces the adequate use of buffer-zones and other physical barriers is the first step towards mitigation <doi 10.1016/j.eja.2015.09.005>.
+
+
+    In the case of dandelions, seed architecture poses an extra challenge. The parachute-like fluff (pappus) allows dandelion seeds to disperse over large distances. And although most seeds (99.5%) land within a 10 m radius, conducive weather conditions with strong updraft wind may increase this distance to more than 1 kilometer <doi 10.1055/s-2003-44789>. This not only creates the risk of GMO spread to native ecosystems and other cultivated fields, but also to nearby pasture where it can become feedstock for cattle <doi 10.1017/S0890037X00025367>. Therefore, knocking out the pappus is an engineering target in dandelion. Removing their ability to disperse seeds through wind would facilitate their biocontainment, making them more likely to be approved by regulatory authorities.
+
+<section Engineering Targets>
+    <subsection Increase of Biomass>
+        Dr. Eickmeyer shifted his focus from purely increasing rubber content to improving other traits in <i Taraxacum kok-saghyz>. One of the primary targets is increasing the plant's biomass, which would naturally result in higher rubber yields without compromising overall plant growth. To achieve this, crossbreeding with <i Taraxacum officinale> (common dandelion), which has a much larger root system, was considered. Initial crossbreeding attempts failed due to genetic incompatibility, but some success has been found with a diploid variety of <i T. officinale>, which is now being bred with TKS to enhance biomass.
+
+    <subsection Importance of Seed Size>
+        Another key limitation in scaling up TKS cultivation is the small seed size. This small size presents challenges for standard sowing practices, as the small seeds require shallow planting, and conventional farming equipment struggles to handle them efficiently. This makes large-scale sowing difficult. Mechanizing both the sowing and harvesting processes will be critical for the future scalability of TKS as a commercial crop.
+
+    <subsection Reducing Pesticide Use>
+        Pesticide use is a significant concern in dandelion farming because many common herbicides specifically target dandelions. Engineering dandelions with larger leaves could help combat this issue. Larger leaves would naturally cover the ground surrounding the plant, preventing weed growth and reducing the need for chemical pesticides. This approach would benefit both farming efficiency and environmental sustainability.
+
+    <subsection Seed Harvesting and Flower Synchronization>
+        The lack of flower synchronization in TKS as a key challenge, leading to seed harvesting periods that extend over several weeks. Synchronizing flowering times would greatly improve harvesting efficiency. Another challenge in seed harvesting is the presence of the pappus, the fluffy seed structure, which complicates collection. Specialized harvesting equipment, similar to a vacuum cleaner, has already been developed to capture the seeds in flight, separating them from the pappus before drying and storing.
+
+    <subsection Plant Morphology>
+        In addition to biomass, leaf and root morphology are also key engineering targets. Modifications to these structures, whether through selective breeding or genetic engineering, would make the plant more suitable for mechanized harvesting. Such improvements would boost overall yield and reduce labor costs, making TKS a more economically viable crop for large-scale rubber production.
+
+
+<section Conclusion>
+    Our journey with dandelions began with a simple goal: to explore the potential of Taraxacum kok-saghyz as a sustainable source of natural rubber. Along the way, we encountered various challenges, but we persevered. By reaching out to different stakeholders, we discovered that while increasing rubber yield is still limited, other traits – such as enhanced biomass, improved seed size, and synchronized flowering – are sought for, boosting agricultural crop production.
+
+
+    However, a single iGEM Team can not solve engineering efforts on this scale. This is why we wrote this handbook as a guide for future iGEM teams, sharing our insights, challenges, and solutions to pave the way for continued progress. We hope that we can inspire and guide future iGEM teams, as we believe in their potential to make significant contributions to a sustainable future!
+
+

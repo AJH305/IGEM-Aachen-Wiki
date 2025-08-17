@@ -1,0 +1,49 @@
+<header
+    <title Jana Gäbert>
+    <subtitle Farmer and Representative of an Agricultural Cooperative in Brandenburg, Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/resize-implementation-header-1.webp>
+    <parent /human-practices/implementation>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/gaebert/gaebert-call-all.webp> <width 30>>
+
+
+<quote <text One major question is: Is there a market [for the plant]?> <author Jana Gäbert>>
+
+
+<section Reason for Contact>
+We were happy that we had the chance to talk to Jana Gäbert as she is, among other things, a farmer and author for the non-profit organization <link <path /human-practices/legal-political/laibach-hoffie> <content EcoProg>>, where we got to see her the first time at the GASB webinar <link <path /human-practices/legal-political/gasb> <content "GASB meets PAW – Genetic Engineering Key Issue #3: Patents">>. We were keen on learning the possibilities and the necessary conditions for implementing dandelions in the real world.
+
+
+<section Most Significant Points>
+
+<subsection Balancing New Investments with Existing Equipment>
+<i "Currently, all of the plants we add to our repertoire fit more or less to the [agricultural] machines that we already own."> Buying new, special machines is a big investment that harbors risks. Therefore, Jana Gäbert strongly prefers to only include plants into her repertoire that fit the machines she already owns. She welcomes offers where investment partners lend special agricultural machines that are needed for the cultivation of certain plants. This concept is behind the success of the dandelion breeder <link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>> who supports dandelion farmers such as <link <path /human-practices/implementation/frank> <content Johannes Frank>> with the needed machines.
+
+
+<subsection Minimization of Financial Risks>
+"One major question is: Is there a market [for the plant]?" Introducing a new plant carries substantial financial risks, especially related to selling it and finding buyers. To mitigate these risks, Jana Gäbert welcomes contracts with investment partners that provide a guaranteed minimum support with performance bonuses, so the farmers can cover the base costs of their investment.
+
+
+<subsection Minimization of Information is the Foundation>
+"I want to have as much information as possible about the plant before I cultivate it."
+Jana Gäbert believes that minimizing risk is deeply tied to acquiring thorough knowledge. Understanding factors such as cultivation conditions, recommended fertilizers, seed acquisition, and root depth are just a few examples of the critical information required for informed decision-making.
+
+
+<section Inclusion in Our Project>
+Thanks to our interview with Jana Gäbert, we gained a deeper understanding of the complexities involved in integrating new plants into a farmer's crop rotation. This process is not only multifaceted, but also carries significant financial risks – especially without support from investment partners for necessary tools and equipment. As a result, access to comprehensive information is crucial.
+
+
+To address these challenges and bridge the knowledge gap in dandelion cultivation, we have developed a detailed <link <path /handbook> <content Dandelion Handbook>>. This resource shares the insights and experiences we've gathered, aiming to support and enhance the understanding of growing dandelions for everyone aiming to work with it.
+
+
+We are especially grateful to Jana Gäbert for participating in the interview. Her insights provided us with invaluable perspectives on the challenges of introducing a new plant into a farmer's repertoire.
+
+
+<tab
+    <row Process | Integration of Part>
+    <row Initial Thought | The most important factors in the introduction of new crops into a farmers repertoire are in regard to the cultivation.>
+    <row Learning through Interview | The integration is a multifaceted process which includes many risks in all kinds of sectors. >
+    <row Revisioned Thought | Next to information about the crop, financial and economic factors have a big influence.>
+>

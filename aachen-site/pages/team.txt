@@ -1,0 +1,313 @@
+<header
+    <title Team Members>
+    <subtitle Get to know our Team>
+    <image https://static.igem.wiki/teams/5088/wiki/images/examples/aachen-team-2024.webp>
+>
+
+<sec Our Team>
+
+Hello, we are the iGEM Team Aachen 2024!
+
+
+Our team name, <b Tarakate>, is a blend of the Latin genus name of the dandelion, <i Taraxacum>, and the name of the ancient Greek goddess <i Hecate>, who is associated with magic, crossroads, and transformation.
+
+According to one myth, <i Hecate> whispered her secrets to a single dandelion, entrusting it with the power to grant wishes.
+As the seeds were blown into the wind, they carried her whispers across the earth, spreading hope and magic wherever they landed.
+Our team draws inspiration from this story, aiming to bring transformative ideas to life and spread them through our research.
+
+
+<i Hint: Our Wiki is best enjoyed with a coffee so strong you can chew it, and a <el <url https://duckduckgo.com/?q=Doppelkeks&t=newext&atb=v420-1&iar=images&iax=images&ia=images> <content Doppelkeks>> on the side!>
+
+
+
+<subsec Student Leaders>
+
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/julia-rinn.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/julia-rinn-fun.webp>
+        <title Julia Rinn>
+        <text
+            Master's Student:
+
+            Molecular & Cellular Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/kevin-franzeck.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/kevin-franzeck-fun.webp>
+        <title Kevin Franzeck>
+        <text
+            Master's Student:
+
+            Chemistry
+
+            Student:
+
+            Pharmacy
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/leon-wimbes.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/leon-wimbes-fun.webp>
+        <title Leon Wimbes>
+        <text
+            Master's Student:
+
+            Computer Science
+        >
+    >
+>
+
+<subsec Students>
+
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/alexander-kuhne.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/alexander-kuhne-fun.webp>
+        <title Alexander Kuhne>
+        <text
+            Master's Student:
+
+            Molecular & Cellular Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/anne-schmitt.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/anne-schmitt-fun.webp>
+        <title Anne Schmitt>
+        <text
+            Bachelor's Student:
+
+            Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/caroline-rose-rumpler.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/caroline-rose-rumpler-fun.webp>
+        <title Caroline Rose Rümpler>
+        <text
+            Bachelor's Student:
+
+            Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/dascha-khalfine.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/dascha-khalfine-fun.webp>
+        <title Dascha Khalfine>
+        <text
+            Master's Student:
+
+            Molecular & Cellular Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/eva-caroline-alberts.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/eva-caroline-alberts-fun.webp>
+        <title Eva-Caroline Alberts>
+        <text
+            Student:
+
+            Teaching Biology & Politics in Secondary Schools
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/fiona-jaeger.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/fiona-jaeger-fun.webp>
+        <title Fiona Jaeger>
+        <text
+            Bachelor's Student:
+
+            History; North American Studies; Politics, Culture and Economics of the MENA Region
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/karlotta-holzlwimmer.webp>
+        <title Karlotta Hölzlwimmer>
+        <text
+            Bachelor's Student:
+
+            Biomedical Science
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/lena-zanoni.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/lena-zanoni-fun.webp>
+        <title Lena Zanoni>
+        <text
+            Master's Student:
+
+            Molecular & Cellular Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/lilly-fajen.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/lilly-fajen-fun.webp>
+        <title Lillian Fajen>
+        <text
+            Bachelor's Student:
+
+            Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/merle-wagner.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/merle-wagner-fun.webp>
+        <title Merle Wagner>
+        <text
+            Bachelor's Student:
+
+            Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/rowena-elen-gunther.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/rowena-elen-gunther-fun.webp>
+        <title Rowena-Elen Günther>
+        <text
+            Student:
+
+            Teaching Biology & German in Secondary Schools
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/simon-klute.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/simon-klute-fun.webp>
+        <title Simon Klute>
+        <text
+            Master's Student:
+
+            Molecular & Cellular Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/yasoo-morimoto.webp>
+        <title Yasoo Morimoto>
+        <text
+            Master's Student:
+
+            Molecular & Cellular Biology
+        >
+    >
+>
+
+<subsec PIs>
+
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/lars-voll.webp>
+        <title Lars Matthias Voll>
+        <text
+            Professor:
+
+            Our Primary PI
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/anke-becker-v2.webp>
+        <title Anke Becker>
+        <text
+            Professor
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/felix-willmund.webp>
+        <title Felix Willmund>
+        <text
+            Professor
+        >
+    >
+>
+
+<subsec Instructors>
+
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/amanta-seifried.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/amanta-seifried-fun.webp>
+        <title Amanta Seifried>
+        <text
+            Master's Student:
+
+            Plant Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/cedric-kilian-brinkmann.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/cedric-kilian-brinkmann-fun.webp>
+        <title Cedric Kilian Brinkmann>
+        <text
+            Bachelor's Student:
+
+            Data Science
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/michael-burgis.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/michael-burgis-fun.webp>
+        <title Michael Burgis>
+        <text
+            PhD Student:
+
+            Plant Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/rene-inckemann.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/rene-inckemann-fun.webp>
+        <title René Inckemann>
+        <text
+            Postdoctoral Researcher:
+
+            Plant Synthetic Biology
+        >
+    >
+>
+
+<subsec Advisors>
+
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/hannah-becker.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/hannah-becker-fun.webp>
+        <title Hannah Becker>
+        <text
+            Master's Student:
+
+            Molecular & Cellular Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/hinrik-plaggenborg.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/hinrik-plaggenborg-fun.webp>
+        <title Hinrik Plaggenborg>
+        <text
+            PhD Student:
+
+            Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/julia-seufer.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/julia-seufer-fun.webp>
+        <title Julia Seufer>
+        <text
+            PhD Student:
+
+            Biology
+        >
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/vinca-seiler.webp>
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/vinca-seiler-fun.webp>
+        <title Vinca Seiler>
+        <text
+            M.Sc. Biology
+
+            Bachelor's Student:
+
+            Sustainability
+        >
+    >
+>

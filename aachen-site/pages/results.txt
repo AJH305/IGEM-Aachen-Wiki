@@ -1,0 +1,216 @@
+<header
+    <title Results>
+    <subtitle This Years Achievements>
+    <image https://static.igem.wiki/teams/5088/wiki/images/results/results-01-1.webp>
+>
+
+Our goal was to establish four efficient transformation protocols for dandelion, allowing us to carry out both transient and stable transformations efficiently. Using these methods, we aimed to characterize a collection of endogenous dandelion regulatory elements, expanding the genetic toolbox available for plant synthetic biology. By developing these protocols and validating key parts, we are paving the way for future research into dandelion engineering and its potential as a sustainable source of natural rubber.
+<section Establishing Rapid Testing Systems and Optimizing Measurement Setup>
+One of the first hurdles we aimed to overcome in our project was simplifying and speeding up plant transformations. We wanted to develop protocols that were not only efficient but also accessible for both transient and stable plant transformation. We designed the Tarakate – Test construct RUBY [<el <url https://parts.igem.org/Part:BBa_K5088676> <content BBa_K5088676>>] as a reliable tool for rapid visual confirmation of transformation success to assess these new methods effectively.
+
+
+This construct utilizes the RUBY reporter system <doi 10.1038/s41438-020-00390-1>. RUBY produces a vivid red pigment in plant tissues by synthesizing betalains, giving us an easy and visual way to track expression without complex equipment. Its simplicity and visual clarity made it ideal for our initial experiments.
+
+
+Strong and efficient expression is essential when establishing a new protocol. Therefore, we chose the 35S promoter, TMV omega 5'UTR, and included the 35S 3'UTR to drive the RUBY construct (Figure 1). These regulatory elements, which have a viral origin, are known for their strength and are widely used across different plant species, including model organisms and important crops. This construct was a critical resource in our project's early stages, helping us familiarize ourselves with plant transformation methods and fine-tune critical aspects of each protocol. Its clear and immediate visual output allowed us to quickly assess whether our methods worked as intended, making it an invaluable tool for troubleshooting and refinement.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/bba-k5088676.png> <caption <b Figure 1:> SBOL scheme of Tarakate – Test construct RUBY [<el <url https://parts.igem.org/Part:BBa_K5088676> <content BBa_K5088676>>]>>
+<subsection Proof of Concept via <i Nicotiona benthamiana> Leaf Infiltration>
+After designing the RUBY test construct, we needed a reliable and well-established testing system to evaluate its functionality. One of the most suitable and widely used systems for transient expression analysis is leaf infiltration. Tobacco (<i Nicotiana benthamiana>) is a particularly common testbed for such infiltrations, making it our chassis of choice to test the functionality of our constructs.
+
+
+Following iGEM team <el <url https://2021.igem.org/Team:Bielefeld-CeBiTec> <content Bielefeld 2021>>, we employed a similar procedure for RUBY expression in tobacco leaves. In this protocol, mature tobacco leaves are infiltrated on the abaxial side using a tuberculin syringe containing an infiltration solution with <i A. rhizogenes> K599, which harbors the T-DNA with the RUBY reporter.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/plant-synthetic-biology/li-nb-pruby-neg.webp> <caption <b Figure 2:> <b A:> WT NB, showing no RUBY expression. <b B: > Transgenic NB RUBY leaves, infiltrated with <el <url https://parts.igem.org/Part:BBa_K5088676> <content Tarakate – Test construct RUBY [BBa_K5088676]>>>>
+After infiltration, we allow three days of expression before cutting out <protected 0.7 mm> leaf discs. We extracted the betalains from these discs and measured the absorption at <protected 535 nm>. This allowed us to quantify the betalain content through plate reader measurements. When measuring the whole spectra of the extracted betalain samples, we observed specific absorbance peaks, confirming the successful expression of the RUBY construct (Figure 2, 3).
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/nb-ruby-measurements.webp> <caption <b Figure 3:> Absorption measurement after betalain extraction, reveals successful transformation. A) Box plot for absorption measurement at 535 nm. B) Dot plot for Absorption spectrum measurement 450 nm - 600 nm.>>
+While the RUBY reporter system effectively provided visual confirmation of gene expression, it had limitations for precise quantitative measurements (<l <path /measurement> <content see measurements section>>) due to the slow enzymatic reaction of betalain synthesis. For building a versatile dandelion toolbox, precise quantification was crucial to characterize different cis-regulatory elements. Therefore, we needed a faster and more reliable system for dynamic measurements. To achieve this, we turned to a fluorescent reporter from the iGEM distribution kit, offering more accurate and measurable results essential for assessing our regulatory parts.
+<subsection Proof of Concept via Dandelion Leaf Infiltration>
+After confirming that our constructs worked successfully in tobacco, we aimed to extend this proof of concept to our dandelion species (<i Taraxacum kok-saghyz> and <i T. officinale>). Initially, we attempted to use the same infiltration protocol developed for tobacco; however, we encountered difficulties in achieving consistent and strong expression.
+
+
+The leaf infiltration protocol for dandelion was modified based on a previously published method tailored for dandelion <doi 10.1186/s13007-021-00760-3>.
+
+
+Transient gene expression was noticeable after four days, with betalain accumulation serving as a clear visual cue for successful expression. This enabled us to quickly improve our leaf infiltration procedure. Similar to the tobacco tests, we also observed betalain accumulation four days after infiltration, confirming the construct's effectiveness in dandelion (see Figure 4).
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/li-tks-pruby-neg-measurement.webp> <caption <b Figure 4:> A) WT TKS, showing no RUBY expression. B) Transgenic TKS RUBY leaves, infiltrated with <el <url https://parts.igem.org/Part:BBa_K5088676> <content Tarakate – Test construct RUBY [BBa_K5088676]>>. C) Two leaf disks from samples of B) were excised, and betalain was extracted. The absorbance spectrum was measured in a 96-well plate using a plate reader.>>
+<subsec Shifting to Fluorescent Reporters for Precise Quantitative Measurements Building a Genetic Toolbox>
+We aimed to create a versatile dandelion toolbox by characterizing different cis-regulatory elements. While the RUBY reporter was helpful in visual confirmation of gene expression, it proved less ideal for quantitative measurements (<l <path /measurement> <content see measurements section>>). Due to its slow enzymatic reaction, measuring dynamic relationships with RUBY is impossible. To address this limitation, we turned to a fluorescent reporter from the iGEM distribution kit for more precise and measurable results.
+
+
+We designed a new testing construct that replaced RUBY with the <b avGFP> reporter Tarakate – Test construct GFP [<el <url https://parts.igem.org/Part:BBa_K5088675> <content BBa_K5088675>>], allowing us to determine whether this fluorescent marker could serve as a reliable tool for testing regulatory elements in our constructs. After assembling the construct, we conducted successful proof-of-concept experiments in tobacco, demonstrating the effectiveness of avGFP (Ex: 408 nm/Em: 508 nm) for quantitative expression analysis.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/nb-pgfp-image.webp> <caption <b Figure 5:> Successful transformation of <i N. benthamiana> with Tarakate – Test construct GFP [<el <url https://parts.igem.org/Part:BBa_K5088675> <content BBa_K5088675>>] <b A:> Negative control, no UV light, <b B:> Negative Control, UV light, <b C:> BBa_K5088675, no UV light, <b D:> BBa_K5088675, UV light>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/nb-pgfp.png> <caption <b Figure 6:> Box plot shows avGFP (Ex: 408 nm/Em: 508 nm) expression, compared to negative controls.>>
+
+<subsection Proof of Concept of Fluorescence Measurements via Protoplast Transformation of Dandelion>
+Protoplast transformation is a powerful method for temporarily screening multiple constructs. It allows for high-throughput screening of multiple parts, which is necessary for establishing a toolbox <doi 10.1186/s13007-021-00760-3>. Depending on the situation, we wanted to present an easy method, such as leaf infiltration, as well as an efficient and quick method like protoplast isolation.
+
+
+In our experiments, protoplasts were isolated and transfected using PEG-mediated transformation, a method that facilitates the delivery of free DNA into the protoplasts. The expression of fluorophores can be measured <protected 15-24 hours> after transformation, either through a plate reader assay or under a microscope.
+
+
+After several attempts and adjustments to the isolation and transfection protocol, we successfully transformed protoplasts from both <i Taraxacum officinale> (TO) and <i Taraxacum koksaghyz> (TKS), establishing this system as an efficient and reliable method for rapid testing in our project <l <path /plant-transformation> <content plant transformation>>.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/pgfp-protoplasts-to.webp> <caption <b Figure 7:> Box plot reveals fluorescence intensity for avGFP from <el <url https://parts.igem.org/Part:BBa_K5088675> <content BBa_K5088675>>>>
+Even after several optimisation rounds, the signal intensity three times over the background remained rather low. Curious about this observation, we took a look into the GFP variant from the distribution kit, which turned out to be the original version isolated in1962 from <i Aequorea aequorea>. This suggested that the GFP variant we were using (avGFP) from the distribution kit was too dim for reliable measurements <doi 10.1002/jcp.1030590302>. To improve signal strength, we switched to eGFP, a modern, brighter drive. Additionally, literature research revealed that certain plant promoters can trigger transcription in <i Agrobacterium>, causing false positives, which then appear as a signal during primary screening of the leaf infiltrations. To address this, we introduced the potato ST-LS1 intron into the eGFP coding sequence, a strategy proven to prevent <i Agrobacterium> expression <doi 10.1101/2022.02.02.478917>.
+
+
+Another challenge was the variability in transformation efficiency during <i Agrobacterium>-mediated leaf infiltration and protoplast transformation, complicating quantitative measurements across biological replicates. To address this issue, we adopted a ratiometric approach, incorporating mCherry as a secondary reporter driven by the <i Arabidopsis> ubiquitin promoter, allowing for normalization and more accurate quantification <doi 10.1038/nmeth.3659>.
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/consensus-sbol.png> <caption <b Figure 8:> SBOL scheme of Tarakate – Consensus measurement construct <el <url https://parts.igem.org/Part:BBa_K5088677> <content [BBa_K5088677]>>>>
+<subsec Testing the Ratiometric Approach>
+In order to validate the changes to our test constructs, we transformed multiple new constructs into <i N. benthamiana> as a proof of concept. As a way of further evaluating the expression strength, we measured fluorescence intensities for eGFP and mCherry using a plate reader. We saw that eGFP showed substantially higher brightness compared to avGFP.
+
+
+To further refine the analysis, we applied a ratiometric approach for normalization. First, the median intrinsic fluorescence from the wild-type sample was subtracted from the measured values to eliminate background signal. Any resulting values below 1 were set to 1, preventing negative or disproportionately large ratios. We then calculated the natural logarithm of these adjusted values and determined the expression strength of eGFP by dividing its logarithmic value by that of mCherry. This approach allowed for accurate comparison between the two reporters, minimizing variability and providing a more reliable assessment of construct performance across experiments.
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/nb-consensus-construct.webp> <caption <b Figure 9:> A+C) no UV light, B+D) UV light, A+B) Infiltration of <i N. benthamiana> with WT, no GFP expression. C+D) Infiltration with Tarakate – Consensus measurement construct[<el <url https://parts.igem.org/Part:BBa_K5088677> <content BBa_K5088677>>]>>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/nb-avgfp-egfp-mcherry.png> <caption <b Figure 10:> Comparison between <el <url https://parts.igem.org/Part:BBa_K5088675> <content Tarakate – Test construct GFP [BBa_K5088675]>> and <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>. The control represents non infiltrated leaf disk of <i N. benthamiana>, K599 show leaf disks infiltrated with <i A. rhizogenes> K599 and <i A. tumefaciens> GV3101 P19 as additional negative controls. A) avGFP expression [Ex: 408nm ± 6nm; Em: 515nm ± 6nm] B) mCherry expression [Ex: 570nm ± 6nm; Em: 610nm ± 6nm] C) eGFP expression [Ex: 472nm ± 6nm; Em: 515nm ± 6nm].>>
+
+After confirming that the construct worked in tobacco, we performed leaf infiltration on both TKS and TO. Our results showed that the <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>> functioned effectively across both species. However, the transformation rate in dandelion was relatively low, leading us to consider incorporating pre-screens using a fluorescent microscope in future experiments to improve efficiency and minimizing the testing of clear negative samples.
+
+<img
+    <url https://static.igem.wiki/teams/5088/wiki/images/results/li-tks-to-677-neg-bino.webp>
+    <caption <b Figure 11:> Fluorescence bino images (BF=Brightfield, AF=Autofluorescence Ex: 470nm Em: 650nm, mCherry Ex: 560nm Em: 630nm, eGFP Ex: 450nm Em: 525nm) A) Negative control TO leaves infiltrated with WT <i Agrobacterium rhizogenes> K599 B) Transgenic TKS leaves, infiltrated with Tarakate – Consensus measurement construct <el <url https://parts.igem.org/Part:BBa_K5088677> <content [BBa_K5088677]>> C) Transgenic TO leaves, infiltrated with Tarakate – Consensus measurement construct <el <url https://parts.igem.org/Part:BBa_K5088677> <content [BBa_K5088677]>>>
+>
+<img
+    <url https://static.igem.wiki/teams/5088/wiki/images/results/240923-to-4days-gfpandcherry.webp>
+    <caption <b Figure 12>: Plate reader measurement of WT TO and transgenic TO leaves, infiltrated with [<el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct BBa_K5088677]>>. A) The fluorescence intensity of eGFP (Ex: 472nm, Em: 515nm) is plotted, showing the expression levels of the GFP compared to the control. B) The fluorescence intensity of mCherry (Ex: 570nm, Em: 610nm) is plotted, showing the expression levels of the mCherry compared to the control.>
+>
+<img
+    <url https://static.igem.wiki/teams/5088/wiki/images/results/240923-tks-4days-gfpandcherry.webp>
+    <caption <b Figure 13>: Plate reader measurement of WT TKS and transgenic TKS leaves, infiltrated with <el <url https://parts.igem.org/Part:BBa_K5088677> <content Tarakate – Consensus measurement construct [BBa_K5088677]>>. A) The fluorescence intensity of eGFP (Ex: 472nm, Em: 515nm) is plotted, showing the expression levels of the GFP compared to the control. B) The fluorescence intensity of mCherry (Ex: 570nm, Em: 610nm) is plotted, showing the expression levels of the mCherry compared to the control.>
+>
+
+<sec Identification of Novel Endogenous Regulatory Parts Using Transcriptomics>
+To develop a comprehensive toolkit of endogenous regulatory elements for <i Taraxacum kok-saghyz> (TKS), we leveraged transcriptomic data to identify strong candidates with stable and high-level expression. We conducted an extensive analysis of RNA-seq data from the Genome Sequencing Archive at the China National Center for Bioinformation <doi 10.1093/nsr/nwx101> across multiple tissues and developmental stages to pinpoint genes which show the desired expression profile. From these genes, we identified adjacent putative regulatory elements, such as promoters and untranslated regions (UTRs), with consistent expression patterns.
+
+
+Figure 14 shows the transcript variance vs. mean across the different tissue and developmental stages. The highlighted area represents the genes with high mean expression and low variance, making them promising candidates for constitutive promoters.
+
+
+In our data, we have further investigated the over 750 genes of interest.
+<img <url https://static.igem.wiki/teams/5088/wiki/lab/transcriptomics/mean-variance.png> <caption <b Figure 14:> Transcript mean vs. variance after applying regularized log (rlog) and variance stabilizing transformation (VST). Each point represents a single gene, with the x-axis showing the mean expression and the y-axis representing the variance across samples. The dashed lines indicate the thresholds for filtering: genes with high mean expression (above the 95th percentile) and low variance (below 30%) are highlighted in the purple shaded area for further selection.>>
+
+
+Following the identification of promising candidates, we performed gene annotation analysis using <i eggNOG-mapper>, a widely used tool for assigning orthologous groups and functional annotations based on DNA and amino acid homology. This allowed us to map TKS genes to genes in other species, offering insights into their potential biological roles.
+
+
+We then analyzed the functional profiles of the selected genes using Gene Ontology (GO) terms and KEGG pathway assignments. This step ensured that the candidate genes were associated with known key housekeeping genes, which natively are expected to be constitutive. By linking our gene candidates to these functional categories, we got a strong indication of their suitability as constitutive regulatory elements for future genetic engineering in TKS.
+
+
+<l <path /transcriptomics> <content Read more about our transcriptomic analysis.>>
+<sec Part Characterization>
+The identified regulatory elements were successfully cloned and integrated into a MoClo-based toolbox to facilitate genetic modifications in TKS and potentially TO. This toolkit includes 37 characterized promoter-5'UTR fusions and 3'UTRs, designed to provide precise control over gene expression.
+
+
+Each element was cloned into a ratiometric construct (Figure 15) for further part characterization, ensuring accurate assessment and optimization of their performance. By expanding the available genetic parts, this toolkit allows for more advanced engineering of agricultural traits, aiding in the development of TKS as a sustainable natural rubber source. Moreover, it opens new avenues for future research and biotechnological applications.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/part-collection/consensus-sbol-trial1.webp> <caption <b Figure 15:> Illustration of the ratiometric test construct in SBOL standard. As an example <el <url https://parts.igem.org/Part:BBa_K5088677> <content BBa_K5088677>> is shown.>>
+<subsec Ratiometric Part Characterizations in Dandelion Protoplasts>
+After establishing the normalization system and cloning the test constructs, we evaluated the functionality of our regulatory parts in TKS and TO protoplasts, since multiple constructs could be tested efficiently at once. We characterized 37 constructs containing varying promoter + 5'UTR or 3'UTR elements. The experiments successfully detected eGFP and mCherry signals, confirming that this approach is effective in non-model plants like dandelions.
+
+
+Crucially, the mCherry normalization cassette, driven by the <i Arabidopsis> ubiquitin promoter, worked effectively in dandelion protoplasts, validating its reliability for future experiments and establishing a solid foundation for accurate quantification in dandelion species.
+
+
+Most of the 3'UTR constructs in both TKS and TO displayed GFP and mCherry signals, indicating reliable expression. However, only one of the promoter + 5'UTR constructs showed a detectable GFP signal. These results demonstrate the robustness of our ratiometric approach in characterizing 3'UTR elements, while also suggesting the need for further optimization of the ratiometric construct and the protoplast transformation procedure.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/pp-614.webp> <caption <b Figure 16:> Fluorescense microscopy images (Nikon Ti, camera: Andor Zyla VSC-01427, objective: Plan APO VC 20x CIC N2, mCherry: Ex 575 nm, Em 647 nm, eGFP: Ex 470 nm, Em 525 nm). A) WT TKS protoplasts, showing no mCherry and eGFP expression. B) Transgenic TKS protoplasts, transfected with <el <url https://parts.igem.org/Part:BBa_K5088614> <content BBa_K5088614>> BBa_K5088614, showing mCherry and eGFP expression 17 h post transfection.>>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/tks-protoplast-3-combined.png> <caption <b Figure 17:> Measurement of 3'UTR parts in protoplast assay of <i T. kok-saghyz>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/tks-protoplast-p-5-combined.png> <caption <b Figure 18:> Measurement of Promoter + 5'UTR parts in protoplast assay of <i T. kok-saghyz>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/to-protoplast-3-combined.png> <caption <b Figure 19:> Measurement of 3'UTR parts in protoplast assay of <i T. officinale>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/to-protoplast-p5-combined.png> <caption <b Figure 20:> Measurement of Promoter + 5'UTR parts in protoplast assay of <i T. officinale>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+<subsec Ratiometric Part Characterizations in Tobacco>
+To evaluate the performance of our regulatory elements, we tested all parts using the reliable tobacco leaf infiltration system. We were additionally interested in ensuring that these regulatory parts function independently of the host's native regulatory mechanisms.
+
+
+We observed mCherry fluorescence in almost all constructs, confirming successful transformation. Additionally, GFP signals were detected in most constructs, validating the functionality of the 31 regulatory elements we tested.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/n-benthamiana-3-utr-leaf-infiltration.png> <caption <b Figure 21:> Measurement of 3'UTR parts in leaf disk assay of <i N. benthamiana>. Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/n-benthamiana-promoter-5-utr-leaf-infiltration.png> <caption <b Figure 22:> Measurement of Promoter + 5'UTR parts in leaf disk assay of <i N. benthamiana> . Graphs show expression of A) eGFP, B) mCherry. C) Shows the normalized ratio of log of eGFP divided by log of mCherry signal.>>
+<subsec Ratiometric Part Characterizations via Dandelion Leaf Infiltration>
+Following the promising results from the tobacco test system, we aimed to determine whether dandelion leaf infiltration could also produce detectable GFP signals for the promoter + 5'UTR constructs within the dandelion system itself. Additionally, some selected 3'UTR test constructs were also tested in this setup.
+
+
+Encouragingly, a few promoter-5'UTR candidates did produce weak GFP signals in dandelion leaves. However, the signal strength was significantly lower compared to what we observed in tobacco, highlighting the need for further optimization to enhance gene expression in dandelions. These findings suggest that while the constructs are functional, improvements to the infiltration method or expression system may be required to achieve stronger signals in dandelion.
+<sec Evaluating Promising Regulatory Elements in Stable Plant Transformation>
+To ensure that the regulatory elements we developed can be used by future scientists, it is crucial to demonstrate that fully transgenic plants can be regenerated from transformed tissues. This requires testing the functionality of the regulatory elements after their stable integration into the genome.
+
+
+To assess this, we employed the "Extremely simplified cut-dip-budding (ES-CDB) delivery system". This protocol involves cutting dandelion roots into segments, which are then treated with <i Agrobacterium>, followed by a waiting period for root and shoot induction.
+
+
+This method leverages the natural ability of dandelions to regenerate entire plants from root segments, allowing for the potential to produce fully transgenic plants. This regenerative capability, along with the simplicity of the method, made it an appealing approach to incorporate into our project.
+<subsec Proof of concept ES-CDB>
+We successfully reproduced the transformation results employing <el <url https://parts.igem.org/Part:BBa_K5088676> <content BBa_K5088676>> and using this technique, observing both RUBY-red transgenic roots and shoots. Betalains were extracted from the pink tissues and quantified using plate reader measurements, following the same process as with our tobacco experiments (Figure 23).
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/cdb-tks-pruby-measurement-neg-new-3.webp> <caption <b Figure 23:> A) WT TKS, showing no RUBY expression. B) Transgenic TKS RUBY shoot, transformed with <el <url https://parts.igem.org/Part:BBa_K5088676> <content Tarakate – Test construct RUBY [BBa_K5088676]>> . C) Transgenic TKS RUBY roots, transformed with <el <url https://parts.igem.org/Part:BBa_K5088676> <content Tarakate – Test construct RUBY [BBa_K5088676]>>. D) Absorbance spectrum of stably transformed TKS root in comparison to a WT root of TKS. The curve from the transgenic roots is clearly distinguishable from the WT sample. >>
+To further optimize the protocol, we explored different transformation methods, comparing the efficiency of coating root segments with <i Agrobacterium> grown on plates versus inoculating segments in liquid cultures. Both approaches achieved successful transformations, with liquid inoculation yielding slightly better results.
+<subsec Ratiometric part testing>
+Building on the success of the RUBY marker, we also evaluated several promising regulatory elements selected from earlier experiments. We observed successful transgenic root formation and stable integration of these elements, as evidenced by eGFP and mCherry expression in newly developed tissue (Figure 24 and 25). However, while root transformation was efficient, further optimization is needed to improve the induction of transgenic shoots, which remains suboptimal. Given the challenges in accurately quantifying the performance of regulatory parts within the ES-CDB system, we prioritized verifying stable integration at this stage over conducting detailed toolbox characterization.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/cdb-677-tks-to-neg-new.webp> <caption <b Figure 24: > Fluorescence bino images (BF= Brightfield, AF= Autofluorescence Ex: 470nm Em: 650nm, mCherry Ex: 560nm Em: 630nm, eGFP Ex: 450nm Em: 525nm). A) WT TKS, showing no eGFP and mCherry expression. B) Transgenic TKS roots, inoculated with <el <url https://parts.igem.org/Part:BBa_K5088677> <content BBa_K5088677>>. C) Transgenic TO roots, inoculated with BBa_K5088677.>>
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/cdb-512-neg-new.webp> <caption <b Figure 25:> Fluorescence bino images (BF= Brightfield, AF= Autofluorescence Ex: 470nm Em: 650nm, mCherry Ex: 560nm Em: 630nm, eGFP Ex: 450nm Em: 525nm). A) WT TKS, showing no eGFP and mCherry expression. B) Transgenic TKS roots, inoculated with <el <url https://parts.igem.org/Part:BBa_K5088512> <content BBa_K5088512>>.>>
+
+<sec Sterile Culture Techniques for Stable Plant Transformation>
+Sterile plant transformation is a critical method in plant biotechnology, allowing for greater control over experimental variables and minimizing contamination risks. The use of sterile conditions not only enhances the reproducibility of results but also increases the success rate of developing transgenic plants with improved traits.
+
+
+For our work, we adapted a sterile transformation protocol modeled after iGEM Aachen 2023 for stable transformation in TKS and TO. Roots from two-week-old sterile seedlings were excised and immersed in <i Agrobacterium tumefaciens> ARqua1 carrying a plasmid containing the RUBY reporter. After a 14-day incubation, we successfully regenerated transgenic RUBY roots, confirming the protocol's effectiveness (Figure 26).
+
+
+Despite this success, we decided not to continue with further experiments using the sterile protocol. One of our key objectives is to develop non-sterile transformation methods that make plant synthetic biology more accessible to future iGEM teams. This shift aligns with our broader goal of democratizing plant biotechnology by simplifying and reducing the barriers to entry for transformative genetic work.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/sterile-arqua1-ruby-neg-new.webp> <caption <b Figure 26:> A) WT TKS, showing no RUBY expression. B+C) Transgenic TKS RUBY roots, transformed with 35S:RUBY (Addgene plasmid #160908)>>
+
+<sec Alternatives to <i Agrobacterium-mediated> Plant Transformation>
+While <i Agrobacterium remains> the most widely used bacterium for plant transformation, research has shown that other alphaproteobacteria could also be leveraged to introduce genetic material into plants. This opens up new possibilities for expanding transformation techniques beyond traditional <i Agrobacterium> species, offering greater flexibility and potentially overcoming species-specific limitations.
+
+
+Inspired by literature, we aimed to explore these alternatives. Our goal was to experiment with different alphaproteobacteria to create a host-independent virulence plasmid. This reduced plasmid would retain only the essential elements necessary for plant transformation, while also carrying a T-DNA cassette with root-inducing genes, specifically designed to produce the hairy root phenotype – a hallmark of <i Agrobacterium rhizogenes> infection.
+
+
+Achieving this hairy root phenotype would be particularly advantageous, as it is directly linked to root initiation and transformation efficiency. This approach has the potential to be used with the cut-dip-budding method, which has shown promise for enabling plant regeneration and stable transformation. By combining the simplicity of cut-dip-budding with alternative alphaproteobacteria, this method could provide a versatile and accessible tool for plant transformation without relying solely on traditional <i Agrobacterium> species.
+<sec Characterization of Selected Alphaproteobacteria for Potential non-AMT Application>
+The first step toward utilizing alternative alphaproteobacteria for plant transformation is to thoroughly characterize the bacterial strains for their suitability in the lab environment. This is crucial for ensuring that they can be effectively employed in plant synthetic biology.
+
+
+To this end, we conducted <b antibiotic assays> to identify which strains are compatible with our transformation protocols (Figure 27, 28). These assays helped us screen for bacterial strains that exhibit excessive antibiotic resistance, which could otherwise interfere with standard selection processes. By identifying strains with suitable antibiotic profiles, we ensured that critical antibiotics could still be used effectively for plant transformation.
+
+
+We were able to test a wide variety of antibiotics across multiple bacterial strains, and these results provided valuable insights into which antibiotics to use when constructing the <b pViRi> plasmid. This foreshadows the next stage of our work, where we aim to design a host-independent virulence plasmid capable of functioning across different bacterial species. The antibiotic compatibility data gathered here is crucial for making informed decisions about which strains and antibiotics to include in our future transformation strategies.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/bacterial-abtests-plot-matrix.svg> <caption <b Figure 27:> Matrix of plots showing OD600 over time for different bacterial strains exposed to varying antibiotic concentrations. Each plot represents a strain-antibiotic combination, providing insights into the resistance profiles across the tested conditions.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/bacterial-abtests-heatmap.svg> <caption <b Figure 28:> Heat map displaying the OD600 values over time for various bacterial strains exposed to different antibiotic concentrations. Each square represents the growth resistance of a strain-antibiotic combination, with color intensity indicating bacterial growth rates across the tested conditions.>>
+In addition to antibiotic resistance screening, we performed <b growth curve analysis> on most of the strains we planned to work with (Figure 29, 30). Understanding the growth phases of these bacteria is vital, as their growth stage significantly influences the efficiency of bacterial-mediated plant transformation. By characterizing their growth dynamics, we can more accurately predict when the bacteria will be in optimal condition for transformation experiments, thus increasing the likelihood of successful plant integration.
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/bacterial-growthcurve-matrix.svg> <caption <b Figure 29:> Matrix of growth curves showing OD600 plotted against time for various bacterial strains, each plot representing a single strain. This matrix allows for visual comparison of bacterial growth dynamics across different strains.>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/bacterial-growthcurve-mean.svg> <caption <b Figure 30:> Plot showing the mean OD600 over time for all bacterial strains, highlighting the average growth patterns and enabling direct comparison of growth dynamics between different strains.>>
+
+
+<sec Constructing a Host-Independent Virulence Plasmid for Non-AMT Approaches>
+The next step, after successfully characterizing suitable bacterial strains, was to enable them to transform plants. In <i Agrobacterium>-mediated transformation, this ability is conferred by the virulence (<i vir>) plasmid, which contains essential <i vir> genes. These genes are responsible for initiating and facilitating the transfer of T-DNA into the plant genome. However, plant transformation via <i Agrobacterium> is not solely dependent on the vir plasmid but also on the bacterial chromosomal background, which influences transformation efficiency and host range.
+
+
+To make our bacterial strains capable of plant transformation, we needed to design and construct a plasmid that enables plant transformation. This new plasmid had to include the most essential <i vir> genes to ensure high transformation efficiency, irrespective of the bacterial host. Additionally, the plasmid would carry a T-DNA region encoding root-inducing genes, allowing us to exploit the hairy root phenotype that arises from infection by <i Agrobacterium rhizogenes>. This characteristic is particularly useful for our goals, as it promotes root initiation and stable transformation in plants.
+
+
+With this in mind, we embarked on building the host-independent virulence plasmid, which will be essential for expanding plant transformation capabilities beyond traditional <i Agrobacterium> strains.
+
+
+In designing a fully orthogonal virulence plasmid, we considered several key factors: high transformation efficiency, easy induction of the virulence region, genomic decoupling, and the inclusion of root-inducing genes in the T-DNA.
+
+
+<b High transformation efficiency> is critical for producing rapid and reliable results, both in laboratory settings and for potential industrial applications. Achieving consistent and high-efficiency transformation ensures faster experiments and better reproducibility across different plant species.
+
+
+<b Ease of induction> of the virulence region is also essential. A system that requires fewer inducers simplifies laboratory handling, reducing the complexity of balancing multiple inductors. Moreover, since non-Agrobacteria will lack the chromosomal machinery to register the native inductors, these cannot be used to induce virG, without introducing a larger amount of genes, which would make handling more challenging.
+
+
+We also focused on <b chromosomal decoupling>, allowing the virulence plasmid to function independently of the host's chromosome. This approach enables researchers to transfer the virulence plasmid to different bacterial species or strains with ease, facilitating adaptation for the transformation of novel plant species and expanding its versatility.
+
+
+Finally, we included the <b root-inducing genes> from <i Agrobacterium rhizogenes> strain K599 in the T-DNA. These genes are crucial for generating the hairy root phenotype, which is highly desirable in many plant transformation experiments, particularly for enabling efficient root and shoot induction during the transformation process.
+
+
+The envisioned virulence plasmid (<b pViRi>) is planned to look as shown in Figure 31:
+<img <url https://static.igem.wiki/teams/5088/wiki/images/lab/non-amt/viri-1.webp> <caption <b Figure 31:> The <i in silico> design of decoupled virulence plasmid pViRi[<el <url https://parts.igem.org/Part:BBa_K5088720> <content BBa_K5088720]>>>>
+<l <path /non-amt> <content Learn more about our non-AMT approach.>>
+
+
+During the course of our project, we successfully cloned every construct necessary for the assembly of <b pViRi>. However, due to time constraints this season, we were unable to assemble the finished <b pViRi> plasmid. Figure 32 shows an example of one of the key parts we cloned as part of the complex assembly process via GoldenGate Figure.
+
+<img <url https://static.igem.wiki/teams/5088/wiki/images/results/t-dna-1.webp> <caption <b Figure 32:> Plasmid map of the a Golden Gate Level 2 part, harboring the root inducing genes of <i A. rhizogenes> K599 [<el <url https://parts.igem.org/Part:BBa_K5088708> <content BBa_K5088708>>]>>

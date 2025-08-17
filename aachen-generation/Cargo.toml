@@ -1,0 +1,38 @@
+[package]
+name = "aachen-generation"
+version = "0.1.0"
+edition = "2021"
+
+
+[lib]
+proc-macro = true
+
+
+[dependencies]
+aachen-ast = { path = "../aachen-ast", features = ["generation"] }
+
+# Page Generation
+quote = { workspace = true }
+proc-macro2 = { workspace = true }
+syn = { workspace = true }
+
+# Page Parsing
+thiserror = { workspace = true }
+winnow = { workspace = true }
+validator = { workspace = true, features = ["derive"] }
+regex = { workspace = true }
+walkdir = { workspace = true }
+
+# References
+once_cell = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+reqwest = { workspace = true, features = ["blocking", "json"] }
+ratelimit = { workspace = true }
+
+
+[dev-dependencies]
+# Testing
+rstest = { workspace = true }
+pretty_assertions = { workspace = true }
+dioxus = { workspace = true, features = ["web", "router"] }

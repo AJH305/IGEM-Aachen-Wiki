@@ -1,0 +1,13 @@
+.idea/
+.vscode/
+
+target/
+
+# Used during development
+aachen-site/assets/tailwind.css
+
+# Used for testing
+aachen-generation/references_cache.json
+
+# Comment out the following line if you are building the site locally and want to push the generated files to the repository
+#dist/

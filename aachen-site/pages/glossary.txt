@@ -1,0 +1,276 @@
+<header
+    <title Glossary>
+    <subtitle Frequently Used Terms>
+    <image https://static.igem.wiki/teams/5088/wiki/images/glossary/background-knowledge-01.webp>
+>
+
+<section A>
+<subsection Acetosyringone>
+
+1-(4-Hydroxy-3,5-dimethoxyphenyl)ethan-1-one. Phenolic secondary plant metabolite, found in exudates of wounded and metabolic active plant cells, allows <i Agrobacterium> to recognize susceptible cells. Acetosyringone activates Vir gene expression. Adding exogenous acetosyringone improves transformation efficiency <doi 10.1007/BF00021308>.
+
+<subsection Adaxial/Abaxial leaf>
+Adaxial: Upper surface of a leaf, specialized for light capturing. Abaxial: Lower surface for gas exchange <doi 10.1016/S0070-2153(10)91005-3>.
+
+<subsection Agrobacterium>
+<i Agrobacterium> is a gram-negative phytopathogenic soil bacteria, causing crown gall disease in dicotyledonous plants or hairy root disease, belonging to the class of <i Alphaproteobacteria>. Due to its natural ability to transfer DNA into eukaryotic host cells on wound sites, it is widely used in biotechnological and basic research approaches as a vector for transformation <doi 10.1126/science.25.643.671>. Different <i Agrobacterium> strains harbor different plasmids, functioning as tumor-inducing (Ti) or hairy root-inducing (Ri) plasmids, responsible for the above-mentioned diseases.
+
+<subsection AMT>
+<i Agrobacterium>-mediated transformation. Indirect method for plant transformation mediated by <i Agrobacterium tumefaciens> strains. A binary vector system is used to achieve plant transformation: <b First Vector (T-DNA Vector)>: This vector contains the gene of interest, flanked by T-DNA border sequences that facilitate its integration into the plant genome. It also can include plant selection markers, beside its Origin of replication and Bacterial selection marker. <b Second Vector (Ti/Ri-helper Plasmid)>: This vector carries the <i vir> genes essential for the transfer and integration of the T-DNA into the plant genome <doi 10.1128/microbiolspec.plas-0010-2013>.
+The plant transformation process starts with the induction of VirA-VirG, a two-component sensory machinery of <i Agrobacterium> followed by the expression of virulence proteins through host-specific phenolic signal molecules derived from the plant (or through extern added substances like <l <path /glossary#acetosyringone0> <content <b acetosyringone>>>). The T-DNA is nicked by the VirD2/VirD1 endonuclease complex and a single strand T-DNA is released from the Ti-plasmid. The VirD2 molecule stays attached to its 5'-end. This complex is then coated with VirE2 ssDNA binding molecules and transported via the type IV secretion system (VirB/VirD4 T4SS) from the bacteria into the plant host cell cytoplasm <doi 10.1016/j.bbamcr.2004.02.013>. VirE3 is also imported into the plant cytoplasm and plays a role in nuclear import of the T-DNA complex. The still attached VirD2 molecule interacts with cyclophilins to maintain the structure in the cytoplasm. For the nuclear import VirD2 interacts with AtKAPα. Inside the nucleus, VirD2 is possibly dephosphorylated through PP2C. Different protein interactions in the nucleus guide the T-DNA to the side of integration, the integration itself happens randomly in the genome <doi 10.1016/B978-0-12-381466-1.00007-9>.
+
+<subsection Anthocyanin>
+Secondary polyphenolic plant metabolites, subgroup of flavonoids. Structurally anthocyanidins modified by sugars and acyl acid and synthesized via the shikimate pathway. They play significant roles in plant propagation, ecophysiology and plant defense mechanisms. A wide range of colors exists, susceptible to pH, light, temperatures and metal ions. They are produced at a specific developmental stage and may be induced by environmental factors including UVB radiation, cold temperatures and water stress <refs <doi 10.3390/molecules25235500> <doi 10.1111/j.1751-1097.1999.tb01944.x>>.
+
+<subsection Antibiotic resistances>
+(see <b <l <path /glossary#kanr0> <content KanR>>>, <b <l <path /glossary#specr0> <content SpecR>>> etc.)
+
+<subsection ARqua1>
+<i Agrobacterium tumefaciens> strain.
+
+<section B>
+<subsection Betalain>
+Betalain is one of the three major natural pigments in plants and has a simple biosynthesis pathway. Only three enzymes are needed for the betalain production out of the substrate tyrosine: CYP76AD1, DODA, and glucosyl transferase (also see <b <l <path /glossary#ruby0> <content RUBY>>>) <refs <doi 10.1038/s41438-020-00390-1> <doi 10.3390/f14030637>>.
+
+<section C>
+<subsection CAMBIA>
+CAMBIA, established in 1992 by Richard Anthony Jefferson and based in Australia, focuses on the intersection of biotechnology and public engagement. The social enterprise is dedicated to advancing open science, biology, innovation system reform, and intellectual property. It emphasizes the critical role of transparency and exchange in shaping real-world applications of scientific advancements.
+
+<subsection Cefotaxime>
+β-lactam antibiotic, class of cephalosporins. Inhibits bacterial cell wall synthesis but is not effective against plants, can therefore be used to eliminate <i Agrobacterium> after sterile plant transformation. Literature also showed that cefotaxime can enhance the morphogenesis of embryogenic callus from <i Zea mays> L. <doi 10.1023/B:RUPP.0000035752.09295.55>.
+
+<subsection Constitutive Promoter>
+Ubiquitous, active in all tissues and cell types and genes under constitutive promoter regulation are expressed under almost all conditions. They regulate the genes commonly known as 'housekeeping genes'. Constitutive promoters are useful in plant engineering. One example is the 35S promoter from plant pathogen cauliflower mosaic virus (CaMV), which is the most well studied and experimentally used regulatory component in synthetic biology of plants <refs <doi 10.1017/qpb.2023.10> <doi 10.1016/j.cpb.2020.100179>>.
+
+<subsection CreLox>
+The Cre-Lox system is a site-specific recombination technology derived from the P1 bacteriophage, allowing for precise DNA modifications through the Cre recombinase enzyme, which targets specific loxP sequences. By placing loxP sites in specific orientations, this system enables a range of genetic manipulations, such as deletions, inversions and translocation <refs <doi 10.1016/0022-2836(81)90375-2> <doi 10.1128/mcb.20.2.648-655.2000>>.
+In plant transformations, the Cre-Lox system can be used to remove selectable marker genes after the successful integration of desired traits. This reduces potential negative effects on plant growth and allows the subsequent use of the same selection marker. This ensures that only the intended genetic modifications remain in the plant genome, thereby improving the efficiency of genetic engineering <doi 10.1371/journal.pone.0002005>.
+
+
+<subsection CRISPR-Cas9>
+CRISPR-Cas9 (clustered regularly interspaced palindromic repeats- CRISPR-associated protein 9) is a targeted genome editing method in living organisms and is a streamlined version of the bacterial antiviral defense mechanism. Introducing the Cas9 enzyme and a custom-designed guide RNA (gRNA) into a cell allows for precise cutting of the genome at specific sites, enabling the knock-out or knock-in of genes directly within the living organism. It is an alternative genetic engineering technique to classical plant breeding and genome modification via T-DNA insertion. It is simple, flexible and highly efficient by allowing the targeting of the desired genes directly giving high potential for gene targeting <doi 10.1146/annurev-biophys-062215-010822>.
+
+<subsection Cut-Dip-Budding>
+Cut-dip-budding (CDB) is an innovative plant transformation technique for different plant species that involves immersing a cutted root segment in a transformation solution containing Agrobacterium, facilitating the introduction of transgene root tissue, which can grow into full transgenic plants <doi 10.1016/j.xinn.2022.100345>.
+
+<section D>
+<subsection Dual-use>
+Dual-use refers to technologies or materials that can be used for both civilian and military purposes. All research or innovations have a dual-use potential, in various contexts, such as biotechnology or security, dual-use items can serve legitimate applications while also posing risks if misused. For example, certain biological research tools might advance medical science but could also be repurposed for harmful activities. Research that poses a high risk of misuse is considered "dual-use research of concern" <doi 10.1177/17470161241261466>.
+
+<section E>
+<subsection Extremely Simplified Cut-Dip-Budding>
+ Cut-dip-budding (CDB) is an innovative plant transformation technique for different plant species that involves immersing a cutted root segment in a transformation solution containing <i Agrobacterium>, facilitating the introduction of transgene root tissue, which can grow into full transgenic plants (Cao et al.). The currently published "Extremely Simplified Cut-Dip-Budding" method has been specifically optimized for <i Taraxacum kok-saghyz>, enabling stable transformation of roots and regeneration of stably shoots within just 14 days directly from root. The method employs 2-3 mm root segments from six-week-old, unsterilized dandelion plants, inoculated with the highly effective <i Agrobacterium rhizogenes> K599 strain. This technique is notably faster than traditional transformation protocols used for model organisms like <i Arabidopsis thaliana> and is easy for iGEM teams to implement, as it does not require sterile tissue culture or specialized equipment <doi 10.59717/j.xinn-life.2023.100040>.
+
+<section F>
+<subsection Fair Rubber e.V>
+Fair Rubber e.V. is an organization that promotes fair trade in natural rubber by improving the working conditions of primary rubber producers and supporting environmentally sustainable production through fair trade principles, with member companies being self-committed to paying Fair-Trade premiums for the use of its logos.
+
+<subsection Floral dip>
+Dipping developing floral tissues in <i Agrobacterium> solution to produce stable transformed seeds by transforming the female gametophyte <doi 10.1038/nprot.2006.97>.
+
+<section G>
+<subsection GASB>
+<el <url https://gasb.de> <content German Association for Synthetic Biology – GASB e.V.>>
+
+<subsection Germination>
+Seed germination starts with water uptake by the dry seed, followed by embryo expansion. Basic requirements are water, oxygen and appropriate temperature and nitrate and light can also be important. A non-dormant seed can germinate over a wide range of physical environmental factors. In contrast, dormant seeds, whose germination is repressed through different environmental and endogenous signals, is delayed until conditions are optimal for survival and growth <refs <doi 10.1111/j.1469-8137.2006.01787.x> <doi 10.1146/annurev.arplant.59.032607.092740>>.
+
+<subsection GFP>
+The Green Fluorescent Protein (GFP) is stable. Its chromophore, formed in an autocatalytic cyclization, does not require a cofactor. Fusion of GFP to a protein does not alter the function or location of the protein. Therefore, it is a commonly used biological marker. It was initially found in the jellyfish Aequorea victoria <doi 10.1038/s41438-020-00390-1> The <el <url https://www.fpbase.org/protein/avgfp/> <content <b avGFP>>> has an excitation wavelength of 395nm and emission wavelength of 509nm. <el <url https://www.fpbase.org/protein/egfp/> <content <b eGFP>>> can be excited at 488nm and its emission can be detected at 507nm.
+
+
+<subsection Golden Gate Assembly>
+Golden Gate Assembly is a Type IIS restriction enzyme-based cloning method that efficiently assembles DNA fragments in a defined order <refs <doi 10.1371/journal.pone.0003647> <doi 10.1021/sb4001504>>.
+
+<subsection Golden Rice>
+A rice variety (<i Oryza sativa>) which synthesizes β-carotene, a precursor of vitamin A, in the endosperm. <i Oryza sativa> was genetically modified to reduce vitamin A shortage in countries where people's nutrition mainly relies on rice. An international research group around scientists Ingo Potrykus and Peter Beyer invented this new variety in late 1990 <doi 10.1038/nbt1082>.
+
+<subsection Grafting>
+Grafting is a horticultural technique in which tissues from one plant are inserted into those of another so that the two sets of tissues join and grow together, allowing the desirable traits of both plants – such as disease resistance or improved fruit production – to be combined <doi 10.1016/j.cub.2015.01.029>.
+
+<subsection GV3101 P19 strain>
+The GV3101 strain is a genetically modified silencing strain variant of <i Agrobacterium tumefaciens>, harboring the pBin61-p19 plasmid use for suppression of gene silencing. Its widely use as a co-transformation strain in transient plant transformations. Originating from the C58 background, it has been engineered to improve its efficiency in transferring DNA into plant cells, making it a key tool for plant genetic engineering <refs <doi 10.1186/s13007-021-00760-3> <doi 10.1111/nph.16981>>. The strain carries the expression cassette for the P19 viral silencing suppressor protein, which inhibits RNA silencing through small RNA binding in vivo <refs <doi 10.1111/nph.16981> <doi 10.1038/sj.emboj.7600096>>. GV3101 is particularly effective at transforming dicotyledonous plants and has also demonstrated success with certain monocots. This strain typically carries a binary vector system, which enables the insertion of target genes and selectable markers, streamlining the plant transformation process.
+
+<section H>
+<subsection Hairy root>
+<i Agrobacterium rhizogenes> causes the hairy root disease. T-DNA of the Ri-plasmid encodes enzymes for the production of auxin and cytokinin and the changed hormonal concentration after transformation leads to the growth of hairy roots at the wounded side (also see <b Ri-plasmid>) <doi 10.1016/j.pbi.2006.03.008>.
+
+<subsection Herbicides>
+Herbicides can be applied before or after planting or post-harvest and can kill or damage plants by alteration of metabolic processes like photosynthesis or carbohydrate metabolism. Pre-emergence herbicides are taken up by the seed before emergence of roots, hypocotyl, cotyledons or leaves whereas post-emergence herbicides are taken up primarily by foliage and stems. Several herbicides are proherbicides as for example some acetyl-coenzyme A carboxylase (ACCase)-inhibitors, which are converted to an active metabolite after plant uptake. Some herbicides need light for their activity, e.g. carotenoid synthesis inhibitors or photosystem II (PS II)-inhibitors <doi 10.1002/ps.6535>.
+
+<subsection <i Hevea brasiliensis>>
+Commonly known as rubber tree or rubber plant and belongs to the family of Euphorbiaceae and is a perennial crop of Amazonian origin, spread over the whole tropical belt <doi 10.1093/aob/mcm133>. It is currently the only commercial source for natural rubber, covering around 40% of the world's total rubber production <refs <doi 10.1016/j.indcrop.2022.114562> <doi 10.1093/aob/mcm133>>. The latex is synthesized in laticiferous rings in vessels systems, in the inner bark of the tree and is collected by periodic incision of the bark <doi 10.1007/BF02914415>.
+
+<subsection HSPs and HSFs>
+Heat shock proteins (HSP) are a diverse class of proteins, often with chaperone activity, defined by their increased expression or abundance under heat stress. These promoters contain specific motifs that are recognized by heat shock transcription factors (HSFs). These heat shock factors (HSFs) in question are transcriptional regulators that are able to react to this heat stress by activating the heat shock response. In eukaryotes, HSFs undergo complex post-translational modifications that modulate their activity and interaction with other cellular pathways <doi 10.1007/s42977-022-00138-z>.
+
+<section I>
+<subsection Invasive species>
+An invasive species is a non-native organism that, when introduced to a new environment, causes or is likely to cause economic, environmental, or human health harm. These species can disrupt local ecosystems, outcompete native species for resources, and lead to biodiversity loss
+
+
+<section J>
+<subsection JKI>
+Julius Kühn-Institut, Federal Research Center for Cultivated plants.
+
+<section K>
+<subsection K599>
+<i Agrobacterium rhizogenes> strain (pRi2659), carrying Ri-plasmid, causing hairy root disease <doi 10.1007/s11627-007-9071-4>.
+
+<subsection KanR>
+Kanamycin is an aminoglycoside, which inhibits protein synthesis. The KanR resistance gene <i (NPTII)> enables phosphorylation of kanamycin, which inactivates it. This <i NPTII> gene confers resistance to several aminoglycosides, and provides bacterial and eukaryotic selection <doi 10.1007/s11627-007-9071-4>.
+
+<subsection KZ -Rubber>
+The KZ-Rubber project aims to establish Kazakhstan as a global leader in sustainable rubber production by commercializing natural rubber from the indigenous <i Taraxacum Kok-Saghyz> dandelion through the development of a factory and production hub with strong logistical ties to Asia and Europe <el <url https://kzrubber.co/><content KZ-Rubber>>.
+
+<section L>
+<subsection Latex>
+The chemical composition varies widely, can include different rubbers, resins, essential oils and inulin <doi 10.1016/j.indcrop.2022.114562>
+
+<subsection Leaf Infiltration>
+Leaf infiltration is a method for transient plant transformation. An <i Agrobacterium> solution is directly injected into the abaxial side of a plant leaf via a syringe without needle. Different bacterial strains and different constructs can be infiltrated and tested in the same plant, which is a major advantage of this technique <doi 10.1016/j.pbi.2022.102190>.
+
+<subsection Laticifer>
+Secretory cell type found in latex producing plants. The latex synthesis takes place in laticifer tissue <doi 10.1002/j.1537-2197.1968.tb07389.x>.
+
+<section M>
+<subsection mCherry>
+Red fluorescent protein, excitation wavelength of 570 nm and emission wavelength of 610 nm.
+
+<subsection MoClo>
+Modular cloning or short MoClo is the method for assembling multiple DNA parts into functional plasmids. It is based on Golden Gate assembly and uses the Type IIS restriction enzymes BsaI and BpiI/BbsI to cut outside of their recognition side, leaving a 4 pb overhang. The system consists of three sets of cloning vectors, level 0, 1 and 2, which can be used in the assembly steps. DNA basic parts like promoters, UTRs or coding sequences can be inserted into Level 0 plasmids, which creates a Level 1 vector with a single transcriptional unit. Different Level 1 parts can be assembled to a Level 2 vector, forming a functional genetic unit <refs <doi 10.1021/sb4001504> <doi 10.1371/journal.pone.0016765>>.
+
+<subsection MS-media>
+Murashige & Skoog media for <i in vitro> cultivation of plant cells, tissues and organs. It is the most widely used media for plant tissue culture and contains macronutrients, micronutrients and vitamins to provide optimal conditions for plant growth and development <el <url https://plantcelltechnology.com/blogs/blog/blogfor-beginners-definition-preparation-and-applications-of-ms-media/> <content MS-media>>.
+
+<section N>
+<subsection Natural rubber>
+Consists of polymerized isoprenes (2-methyl-1,3-butadien) polymerized to a cis-1,4-polyisoprene structure . Can be found e.g. in <i Taraxacum roots> and <i Hevea brasiliensis>, the latter is currently the only commercial source for natural rubber <doi 10.1007/s002530051627>.
+
+<subsection Nagoya Protocol>
+"The <i Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization (ABS) to the Convention on Biological Diversity> is a supplementary agreement to the Convention on Biological Diversity. It provides a transparent legal framework for the effective implementation of one of the three objectives of the CBD: the fair and equitable sharing of benefits arising from the utilization of genetic resources." Before using biological material, the approval process needs to be completed, which is one of the main implications of the Nagoya Protocol. This approval process affects the material, which country of origin differs from the research institution that may use the material.
+It was adopted on 29 October 2010 in Nagoya, Japan and entered into force on 12 October 2014. <el <url https://www.cbd.int/abs/about/><content Nagoya protocol>>
+
+<subsection NGT>
+99New genomic techniques. Plants have been modified or created with techniques that emerged or have been developed since 2021 are considered NGT-plants. NGT-plants are created through targeted mutagenesis or cisgenesis. Knock-ins of foreign genes are still NGT plants, but do not fall under the new NGT Legislation (NGT1 plants). Transformed plants can be indistinguishable from those created through traditional breeding. The EU is evaluating if NGT-plants, especially the cisgenesis derived, should be exempt from the strict regulations applied to genetically modified organisms <doi 10.3389/fpls.2019.00236>.
+
+ <matrix
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/glossary/gain4crops-ngt1plants-amended-graph-1.webp> <caption Criteria of equivalence of plants obtained via New Genomic Techniques (NGTs) to conventional plants>>
+    <img <url https://static.igem.wiki/teams/5088/wiki/images/glossary/gain4crops-ngt1plants-definitions-graph-2.webp> <caption Key NGT terms > <alt SimpleText>>
+    >
+
+
+
+
+<subsection NGT framework>
+The NGT (New Genomic Techniques) framework refers to the regulatory approach proposed by the European Commission in July 2023, aimed at ammending the existing GMO framework from 2001 to account for advances in gene-editing technologies like CRISPR. This new law focuses on agricultural applications of NGTs, providing greater flexibility for plants modified without the introduction of foreign DNA, with the goal of promoting sustainable farming practices while addressing public concerns about biotechnology.
+
+<subsection Non-AMT>
+Transformation method via non-<i Agrobacterium> strains by introducing Ti-or Ri-plasmid + T-DNA vector into bacteria, which usually do not carry virulence plasmids.
+
+
+<section O>
+<subsection ÖkoProg>
+<el <url https://oekoprog.org> <content Öko-Progressives Netzwerk e.V.>>
+
+<section P>
+<subsection pCAMBIA>
+pCAMBIA vectors are used in plant transformation with Agrobacteria. They have a backbone derived from pPZP vectors, are easy to handle, stable and a wide range of selection and reporter genes exist <doi 10.1016/j.plasmid.2015.07.003>.
+
+<subsection PEG>
+Polyethylene glycol. PEG4000 is used in protoplast isolation.
+
+<subsection Phytohormones>
+Signal molecules predominantly produced naturally in plants. Phytohormones are plant growth regulators, which can act locally or are transported in the plant to mediate growth and developmental processes. They also play a role in mediating responses to stress. Examples are abscisic acid (ABA), gibberellins (GA), auxins (AA) or cytokinins (CKs) <doi 10.1007/s10725-014-0013-y>.
+
+<subsection Plant Regeneration>
+Plant regeneration is the physiological renewal, repair or replacement of tissue in plants and is based on the principle of totipotency and pluripotency of plant cells. Via tissue culture, whole plants can be generated out of somatic cells <i in vitro>. It is used e.g. in basic research or transgenic breeding <doi 10.1242/dev.134668>. Via the cut-dip budding method we were able to regenerate shoots and roots from cutted root segments of <i Taraxacum>.
+
+<subsection Protoplast>
+Plant protoplasts are single cells without a cell wall, osmotically fragile. Can be used in genomic, proteomic and metabolomic approaches <doi 10.1016/j.biotechadv.2004.09.008>.
+
+
+<section R>
+<subsection Ratiometric (Fluorescence) Testing>
+This method helps to normalize analyte signals. Typically, one or more references are introduced along the target analyte for signal normalization. Changes in the ratio of these signals can be calculated <doi 10.1016/j.snb.2022.132392>. We used GFP and mCherry as two different fluorescent proteins in our constructs e.g. <el <url https://parts.igem.org/Part:BBa_K5088677> <content BBa_K5088677>>. The reference, here mCherry, is usually stable and constitutively expressed. For the mCherry protein we used the nopaline synthase (NOS) promotor and for GFP different constructs of <i T. kok-saghyz> promotor + 5'UTRs or cauliflower mosaic virus 35S promoter and specific <i T. kok-saghyz> 3'UTRs
+
+<subsection RNA-seq>
+Is a next generation sequencing method for providing insight into the transcriptome of a cell. Compared to Sanger sequencing and microarray-based methods, RNA-seq provides higher coverage and greater resolution of the dynamic nature of the transcriptome (also see <l <path /glossary#transcriptome0> <content transcriptome>>) <doi 10.1101/pdb.top084970>.
+
+<subsection Root Suckering>
+Root suckering is a form of vegetative propagation where new shoots emerge from the roots of a parent plant, often forming a clonal colony of interconnected plants. This process allows the plant to expand and reproduce asexually, contributing to its survival and spread in favorable conditions. This ability is harnessed in techniques like the cud-dip budding experiment, where plant cuttings are treated with genetic material to create transgenic plants. The resulting shoots can grow into genetically identical clones, which can exhibit enhanced traits <doi 10.1038/s41438-020-00390-1>.
+
+<subsection Ri-Plasmid>
+Carried by <i Agrobacterium rhizogenes>, required for virulence and causes hairy root disease in dicotyledonous plants. Shares extensive functional homology with the Ti-plasmid <doi 10.3390/f14030637>.
+
+<subsection RUBY>
+The RUBY reporter is particularly valuable for iGEM teams as it enables visual confirmation of successful transformations. The artificial open reading frame <i RUBY> encodes three enzymes that convert tyrosine into betalain, producing a bright red pigment that can be observed with the naked eye, eliminating the need for expensive fluorescence microscopes <doi 10.1021/cr010142r>. It is a non-invasive reporter and does not require staining. The RUBY reporter is based on the characteristics of betalain. Two 2A peptide coding sequences link <i CYP76AD, DODA>, and <i glucosyl transferase> into a fusion gene as a single cassette, which enables expression via a single promoter and terminator. These 2A peptides undergo self-cleavage, thus releasing the tree individual enzymes for betalain synthesis. If betalain is successfully expressed in transformed plants, red color appears (also see <l <path /glossary#betalain0> <content Betalain>>) <doi 10.1021/cr010142r>.
+
+<section S>
+<subsection Selective Breeding>
+Selective breeding is the process by which humans intentionally breed plants or animals with specific desirable traits, such as higher yield, disease resistance, or better adaptability in specific environments, to enhance these traits in future generations <doi 10.1006/rwgn.2001.1167>.
+
+<subsection South American Leaf Blight>
+Main fungal disease of rubber trees in South America caused by hemibiotrophic ascomycete <i Microcyclus ulei>. Infestation with this ascomycete inhibits natural rubber production on a commercial scale. The disease is still restricted to the continent of origin, but risks of distribution around the globe are high due to transcontinental airline connections <doi 10.1093/aob/mcm133>.
+
+<subsection SpecR>
+Spectinomycin is an aminoglycoside, which inhibits prokaryotic protein synthesis. SpecR therefore provides resistance against this antibiotic and can be used as a selection marker on plasmids. Can be used in organelles of prokaryotic origin in plants and bacteria.
+
+
+<subsection Stable Transformation>
+Foreign DNA, transferred into the host is fully and permanently integrated in the nuclear genome and passed through the next generation. This term is often used as an antonym to transient transformation <doi 10.1186/s13007-021-00760-3>.
+
+<subsection Sterile Transformation>
+Transfromation that utilises plants grown in sterile culture. Here refered to as Sterile plant transformation method to stably integrate T-DNA from Agrobacterium into the host genome to generate genetic modified organisms under sterile conditions <doi 10.3117/plantroot.11.64>. Seeds were sown out on sterile plates and cultivated for a specific period of time. Afterward the roots are cut off and shoots are soaked in Agrobacterium solution and subsequently plated out on a new sterile petri dish with 0.5x MS media and cefotaxime. Transgenic roots will regenerate after time.
+
+<subsection Stomata>
+ Stomata, which are pores present on leaf surfaces, are created by a pair of guard cells and are essential for plant gas exchange. These guard cells expand or contract in response to turgor pressure, which is regulated by the movement of ions through ion channels located in the plasma membrane <doi 10.1016/bs.abr.2022.02.010>.
+
+<subsection Symbiont>
+Microbes that form persistent, noninvasive associations with host organisms. These microbes offer the capabilities for synthesizing nutrients for the host or degrade toxic compounds <doi 10.1111/mec.12421>.
+
+
+<section T>
+<subsection Taraxagum by Continental>
+ First bike tires produced out of the natural rubber from <i Taraxacum>.
+
+
+<subsection T-DNA>
+Transfer-DNA, specific DNA segment located at <i Agrobacterium> T-DNA vector (see AMT) and is transferred into the host cell nucleus and probably in the host genome during AMT. Typically the T-DNA is annotated as left and right border <doi 10.1128/MMBR.67.1.16-37.2003>.
+
+<subsection Ti-Plasmid>
+Megaplasmids, carried by <i Agrobacterium> strains and required for its virulence. Cause formation of undifferentiated plant tumors, for production of opines and amino acids. The plasmid carries genes for the opine synthesis, plasmid replication and maintenance, conjugative transfer, virulence and sensory perception of exogenous signals released by the plant host. These genes are clustered on the Ti-plasmid, with exception of two distinct regions, the virulence (vir) region and the transfer-DNA (T-DNA) region, required for infection, and the regions required for conjugative plasmid transfer (<i tra> and <i trb> regions). The Ti-plasmid is the basis for binary or tertiary vector systems used in molecular science <doi 10.1007/BF02704657>.
+
+
+<subsection TKS>
+<i Taraxacum kok-saghyz>- native to Kazakhstan, Uzbekistan and northwest China – is known for its high quality natural rubber content in the roots. TKS is a promising alternative to <i H. brasiliensis> or other rubber producing plants <doi 10.1111/pbi.13181>. Its latex is also an alternative source of high quality secondary metabolites like inulin or triterpenes <refs <doi 10.1111/pbi.13181> <doi 10.1515/9783112529980>>.
+
+<subsection TO>
+<i Taraxacum officinale> – can thrive in a wide range of conditions, from sea level to alpine elevations and can be found on all continents except Antarctica <doi 10.1186/s13007-021-00760-3>.
+
+
+<subsection Transcriptome>
+All transcripts present in a given cell type, tissue or organ, coding and non-coding RNA molecules. It is influenced by cell cycle, exposure to drugs, aging and a lot of other variables <doi 10.1007/978-3-319-11985-4_1>.
+
+
+<subsection Transient Transformation>
+Temporary expression of genes. The organism is not stably transformed and target protein is expressed only for a specific time in the plant cell. The expression peaks around 2-4 days post infection for most transient expression methods in plants <doi 10.1016/j.biotechadv.2015.03.012>. Most widely used methods are protoplast transformation or leaf infiltration with <i Agrobacterium>.
+
+
+
+<section U>
+<subsection UTR´s>
+An untranslated region (UTR) refers to sections of messenger RNA (mRNA) that do not get translated into protein. There are two main types: The 3'UTR plays a role in translation termination and post-transcriptional regulation. It often includes signals for polyadenylation as well as binding sites for regulatory proteins and microRNAs. On the other hand, 5'UTR is essential for initiating translation. It may also contain regulatory elements that affect mRNA stability and the efficiency of translation <doi 10.1016/j.indcrop.2022.114562>.
+
+<section V>
+<subsection Vermiculite>
+Vermiculite is a naturally occurring mineral that expands significantly when heated, transforming into lightweight, fluffy flakes. It is primarily composed of magnesium, iron, and aluminum silicate and is known for its excellent moisture retention and aeration properties. Commonly used in plant cultivation as a soil amendment, vermiculite enhances plant growth by improving soil structure and nutrient availability. Here we use it to cultivate the <i Taraxacum> root segments after transformation of cut-dip budding.
+
+<subsection Vernalization>
+Process of promotion of flowering in plants. Some plant species require a longer cold period to induce flowering or Bolting. This regulation should ensure bolting or flowering only in spring after a winter period. In <i A. thaliana> vernalization results in suppression of genes that repress flowering. Chromatin-modifying complexes are recruited to a class of repressors, that are epigenetically silenced through histone modifications <doi 10.1007/s002530051627>.
+
+<subsection Virulence plasmid>
+See <l <path /glossary#amt0> <content AMT>> and <l <path /glossary#vir-genes0> <content vir genes>>.
+
+<subsection Vir Genes>
+Virulence (vir) genes in Agrobacterium are critical for the process of Agrobacterium-mediated plant transformation, enabling the transfer of T-DNA from the bacterium to plant cells. The main vir genes include <b virA, virB, virC, virD, virE, virF, and virG>, which collectively facilitate T-DNA processing, transport, and integration into the plant genome. These genes are activated in response to plant-derived signals, such as phenolic compounds released from wounded tissues, which trigger a cascade of events leading to successful transformation (also see <b AMT>) <doi 10.1186/1746-4811-9-39>.

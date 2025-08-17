@@ -1,0 +1,38 @@
+<header
+    <title Girls' Day>
+    <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/girls-day/girlsday-header.webp>
+    <parent /public-engagement>
+>
+
+
+During our interview with the <link <path /public-engagement/women-in-science/women-representative> <content Women's Representative>> at the University of Aachen, it became clear that women remain underrepresented in synthetic biology, especially in leadership positions. This motivated our iGEM team to take action and inspire young women to explore this part of science. As part of Germany's annual Girls' Day, we organized an event called "Discover the Wonders of Synthetic Biology", inviting 25 girls aged 9 to 15, to our lab for a day of learning and hands-on experience.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/girls-day/girls-day-material.webp> <title Script and Materials> <text Girls' Day 2024>>
+>
+
+
+<section Introducing Synthetic Biology>
+We started the day with an introduction to synthetic biology and our iGEM project, focusing on the basics of DNA. Through interactive discussions, we peaked the girls' curiosity and asked them about their interest in science and what they hoped to learn and achieve.
+
+After laying the theoretical groundwork, we transitioned into lab activities. The girls participated in a DNA extraction experiment using strawberries making the DNA precipitate and therefore visible, which gave them an accessible introduction to molecular biology. In the second experiment they observed genetically transformed plants under the microscope, learning about the RUBY reporter system that gave the plants' roots a red hue. Continuing with the last experiment, work was done with the model organism <i E. coli>. Colonies were streaked out and fluorescent cells with the mScarlet and GFP fluorescent markers were observed under UV light. These activities helped bridge theory with real-world applications, making synthetic biology both accessible and engaging.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/girls-day/girls-day-lilly.webp> <title Discovering Synthetic Biology> <text Girls' Day 2024>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/girls-day/girls-day-girls.webp> <title Extracting DNA from strawberries> <text Girls' Day 2024>>
+>
+
+
+<section Our Impact>
+To assess the impact of the event, we asked the girls to share their thoughts before and after the day. Their answers revealed a noticeable positive shift in their attitudes toward science. Several participants who initially expressed only moderate interest became much more enthusiastic by the end of the day, and their confidence in their scientific abilities increased as well.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/girls-day/girls-day-excitement.webp> <title Transmitting the joy for Science> <text Girls' Day 2024>>
+>
+
+
+<section Conclusion>
+We saw first-hand how engaging activities and hands-on experiences can inspire a deeper interest in science. As a team, it was incredibly rewarding to watch the girls' curiosity grow throughout the day, and we hope that this experience will spark their interest in pursuing careers in synthetic biology or other STEM fields in the future.

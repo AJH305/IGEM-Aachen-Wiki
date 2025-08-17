@@ -1,0 +1,171 @@
+<header
+    <title Project Description – Tarakate>
+    <subtitle
+        From Rainforest Deforestation to Sustainable Rubber:
+
+        Using Plant Synthetic Biology to Make Dandelion Easier to Engineer
+    >
+    <image https://static.igem.wiki/teams/5088/wiki/images/description/description-hero.webp>
+>
+
+
+
+<section Abstract>
+
+The production of rubber from the tree <i Hevea brasiliensis> has led to significant environmental and economic challenges, including <b deforestation of four million hectares of rainforest>, labor exploitation and abuses, and vulnerability to diseases like South American leaf blight. Given the annual <b global requirement of 30 million tons of rubber> and the production of 50,000 different rubber products, finding a sustainable alternative is critical.
+The dandelion (<i Taraxacum kok-saghyz>) emerges as a promising alternative due to its inherent rubber-producing capabilities. Through consultations with key stakeholders such as <link <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>> and <link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>>, we discovered that the primary limitation in breeding and engineering dandelions is not the rubber yield but other agriculturally significant traits, including plant morphology.
+
+
+To address these challenges, we developed a <b comprehensive collection of characterized genetic parts specific to dandelions>, including constitutive promoters. Using a <b ratio-metric approach>, we characterized these regulatory elements by comparing fluorescence signals between mCherry and GFP reporters, allowing for precise measurement and comparison of gene expression. This method corrects for variability in transformation efficiency, ensuring reliable results across experiments.
+We tested our constructs by using <b four different transformation methods:> two transient methods (leaf infiltration and protoplast transformation) and two stable transformation methods ("extremely simplified cut-dip-budding" (CDB) and sterile transformation).
+Our efforts include the creation of easy and efficient protocols for dandelion transformation, and implementing advanced engineering tools like the Cre-Lox system for the post-transformational removal of T-DNA and selection markers.
+
+To enhance real-world applications, we also explored alternatives to Agrobacterium-mediated transformation via engineering a decoupled virulence plasmid, aiming to make plant engineering more accessible, particularly for small and medium-sized enterprises.
+
+Our vision extends beyond reducing the environmental impact of natural rubber production; <b we aim to make our tools accessible to the iGEM community>, enabling future teams to easily start projects using dandelion as a chassis. This accessibility could lead to diverse applications, contributing to more sustainable practices across various industries.
+
+
+<section The Challenge>
+The <b global dependence on natural rubber> is profound, with an annual requirement of 30 million tons supporting the production of 50,000 different rubber products <web <url https://www.myrubbercouncil.com/> <title Malaysian Rubber Council (MRC)> <author MRC>>. This essential material plays a critical role in various industries, most notably the tire industry, which consumes 73 percent of the global rubber supply <web <url https://www.continental.com/en/press/press-releases/20220928-responsible-sourcing-of-natural-rubber/> <title Responsible Sourcing of Natural Rubber: Continental Takes on Pioneering Role> <author Continental>>. Every truck tire, for instance, requires 25 kilograms of natural rubber <doi 10.1016/j.aiepr.2022.08.006>. The importance of rubber and its products is further underscored by their status as the world's 20th most traded products, with a total trade of $227B.
+
+Today, natural rubber is extracted <b almost exclusively from the latex of <i Hevea brasiliensis>>. Originally native to the tropical forests of Brazil, the primary cultivation areas for this tree are now located in Southeast Asia. Despite the increasing demand for natural rubber, current production levels are insufficient to meet the future demand. Recognizing its strategic importance both, the European Union and the US Defense Logistics Agency, have listed natural rubber as a critical raw material, emphasizing its unique status as the only <b biogenic strategic material> <doi 10.2873/11619>.
+
+Given the geographical dispersion of rubber-producing nations, the European Union is entirely dependent on imports for its rubber supply. In response to this dependency, the European Union has introduced the <b Supply Chain Act>, which mandates that industries provide proof of deforestation-free raw materials and compliance with human rights in production processes. This legal framework adds further pressure on industries to find alternative sources of natural rubber that meet both environmental and ethical standards. Considering that rubber cultivation provides a primary livelihood for up to 30 million people worldwide, any shift in the supply chain has far-reaching economic and <link <path /human-practices/social> <content social implications>>.
+
+
+In light of these challenges, sustainable and innovative solutions are urgently needed to ensure a stable, ethical, and resilient supply of natural rubber for the future.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/home/hero1-v2.webp> <caption Deforestated Rainforest Area> <width 20>>
+
+
+<section The Problem>
+Rubber production is fraught with numerous issues, including corruption, land grabs, human and labor rights violations <doi 10.3390/su151511623>, illegal logging, and deforestation. This industry is responsible for the <b deforestation of four million hectares of rainforest> <doi 10.1007/s43539-023-00071-7>, highlighting its severe environmental impact. Furthermore, rubber trees take between four and seven years to start producing unprocessed latex, posing significant challenges and risks to supply chains. Natural rubber production is predominantly located in Asian countries, which are responsible for 89% of global production. This geographical concentration increases the risk of supply chain issues, particularly from pests like the Leaf Fall disease (primarily caused by the fungus <i Pestalotiopsis spp.> (Fair Rubber)), the South American leaf blight (SALB) (caused by the endemic fungus <i Microcyclus ulei> (recently renamed to <i Pseudocercospora ulei> <doi 10.1016/j.indcrop.2014.12.034>)), and numerous other diseases threatening the continuance of Hevea Brasiliensis <doi 10.1007/s42464-023-00230-6>.
+
+<b The genetic base of Asian rubber plantations is extremely limited>, as they all originate from a few seedlings brought from Brazil. This limited genetic diversity, further narrowed by selective breeding for productivity over disease resistance, <b makes these plantations particularly vulnerable to diseases>.
+
+With the progression of climate change, the supply chain of natural rubber is even further threatened. To understand how <i Hevea brasiliensis> is impacted by climate change in the future and to identify potential growth regions for alternative rubber sources, we <l <path /gis> <content processed and analyzed weather and climate data>>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/home/cultivation-zone.webp> <caption Potential cultivation areas of <i H. brasiliensis> and <i T. kok-saghyz>> <width 30>>
+
+
+All in all, the convergence of these issues surrounding <i Hevea brasiliensis> – environmental degradation, supply chain vulnerabilities, and limited genetic diversity – highlights the urgent need for innovative and sustainable solutions to secure the future of rubber production and mitigate its adverse impacts <refs <doi 10.1007/s43539-023-00071-7> <doi 10.1093/aob/mcm133> <doi 10.1038/s41586-023-06642-z>>.
+
+
+<section Our Solution>
+Over 2,500 plant species produce natural rubber, but only a small subset yields economically viable, high-quality rubber in significant quantities <web <url https://www.continental.com/en/press/press-releases/20220928-responsible-sourcing-of-natural-rubber/> <title Responsible Sourcing of Natural Rubber: Continental Takes on Pioneering Role> <author Continental>>. Among these, <b the dandelion (<i Taraxacum kok-saghyz>) stands out as a promising alternative due to its inherent rubber-producing capabilities>. Unlike the traditional rubber tree, which requires seven to ten years to deliver the first harvest, dandelions grow annually, offering a quicker solution.
+
+
+Dandelions thrive in temperate climates (find out more <link <path /gis> <content here>>) and are extremely resilient, capable of growing in areas with soil compaction or dryness, where other plants cannot survive. This adaptability makes dandelions <b suitable for cultivation in moderate climates and even on former industrial sites> that may be heavily polluted. By cultivating them in soil that is not suitable for food and feed crops, <b dandelions would not compete with agricultural land>, further enhancing their appeal as an alternative rubber source <refs <doi 10.1007/s11270-014-2256-7> <doi 10.1007/BF01734301>>.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/home/dandelion-v2.webp> <caption <i Taraxacum kok-saghyz>> <width 20>>
+
+
+While dandelion rubber may not entirely replace traditional sources, it has the potential to compensate for the increasing demand in the future. This makes dandelions an attractive option for supplementing natural rubber production, providing a sustainable and resilient alternative to meet global needs.
+
+
+<section Project Inspiration>
+Concerned about the pressing challenges of climate change, we began to explore the significant environmental impacts associated with various industries. Our research revealed that traditional rubber production, primarily sourced from rubber trees, is a major contributor to deforestation and habitat destruction. Yet, rubber remains an essential resource in numerous applications. Driven by a desire to address these environmental challenges, we sought innovative solutions to support sustainable rubber production. This journey led us to discover the potential of dandelions, particularly <b <i Taraxacum kok-saghyz>>, as an alternative source of natural rubber. As a result, we set out to explore the challenges of genetically engineering dandelions and to identify <b how we could contribute to advancing their potential as a valuable crop>.
+
+
+<section Integrated Human Practices>
+To achieve our goal to contribute to advancing dandelions' potential, we <b needed to understand the key limitations of using dandelions for natural rubber production>. Through consultations with key stakeholders in our <link <path /human-practices> <content Human Practices>> approach, including the dandelion breeder <link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>>, we discovered that the primary limitation was not the rubber yield but other agriculturally significant traits. While elite dandelion lines already produce a maximum rubber yield of 15% in their roots, <b attempts to increase latex yield further have resulted in severe detrimental phenotypes> <doi 10.1016/j.eja.2017.12.003>.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/implementation/eickmeyer/eickmeyer-gruppe-nah.webp> <caption Visit at Dr. Fred Eickmeyer's> <width 20>>
+
+
+
+Currently, large-scale cultivation of dandelion is challenging because they are not as domesticated as other crops. Agricultural practices for dandelions are still under development, and there is a need for machinery to support seeding, seed harvesting, and root harvesting. Key traits to facilitate agricultural practices and seed production include <b larger seed size, synchronized flower induction, improved seed germination rates, and plant morphology adaptations to specific harvesting machines>, such as the positioning of leaves. Additionally, traits like increased biomass, particularly root biomass, and larger roots are crucial since latex is predominantly found in the roots.
+
+
+Our discussions with <link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>> highlighted the importance of stakeholder engagement to understand real-world needs and problems. To explore how these traits could be engineered and identify the missing engineering tools, we consulted with <link <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>>, a leading expert in the molecular biology and engineering of dandelion. We learned that <b even basic gene expression tools for dandelions are lacking>, which are essential for engineering more complex traits. These tools are necessary for fine-tuning the expression of transcription factors that control plant morphology. Equipped with this insight, we set out to develop the fundamental tools for dandelion engineering, aiming to pave the way for sustainable rubber production.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/home/pruefer-v2.webp> <caption Visit at Prof. Dirk Prüfer's> <width 20>>
+
+
+<section Facilitating Dandelion Engineering>
+To leverage synthetic biology principles for dandelion engineering, it is essential to develop standardized genetic parts. Synthetic biology relies on these well-characterized and standardized components to enable precise and predictable genetic modifications. Although there are existing MoClo/Golden Gate toolkits for plant engineering <doi 10.1021/sb4001504>, such as those designed according to the Phytobrick standard, these toolkits primarily focus on model plants like Arabidopsis, Tobacco, and Maize, with part characterization data heavily skewed towards these species.
+
+
+Our project aims to bridge this gap by developing a dedicated <link <path /part-collection> <content collection of genetic parts specifically for dandelion engineering>>. This collection includes constitutive promoters, 5'UTRs, 3'UTRs, heat-inducible promoter systems. By <link <path /transcriptomics> <content utilizing existing RNA-seq datasets of <i Taraxacum koksaghyz>>>, we re-analyzed this data to identify these regulatory elements.
+In this approach, RNAs expressed across all tissues and time points likely serve as robust constitutive elements, while those expressed under specific conditions were defined as tissue-specific elements.
+
+
+Importantly, our <b focus on endogenous parts> aligns with the current discussions surrounding the EU's New Genomic Techniques (NGTs) proposal <doi 10.2760/710056>, which aims to modernize the regulatory framework for genetic modifications in plants. NGTs encompass innovative gene-editing technologies that allow for more precise modifications, and the proposal seeks to encourage the use of these techniques in agricultural practices while ensuring safety and environmental sustainability. By emphasizing the need for a collection of characterized endogenous parts, our project not only adheres to this regulatory landscape but also highlights the potential for utilizing native genetic components to enhance the engineering and <link <path /human-practices/implementation> <content implementation>> for real-world applications of dandelions.
+
+
+To validate these parts for heterologous gene expression in dandelions, we will create several reporter constructs. Our <link <path /measurement> <content ratio-metric method approach>> involves creating constructs with a standard transcriptional unit expressing mCherry constitutively, alongside another unit with a different reporter gene (e.g., GFP). In this setup, mCherry acts as a constant fluorescence marker, allowing us to compare the fluorescence signals of the regulatory elements directly. Only by taking the ratio of the fluorescence emitted by GFP (under the control of our regulatory elements) to that of mCherry, we can accurately characterize and compare the activity of different regulatory elements. Using only absolute fluorescence emission values would be problematic, as factors such as variable transformation efficiency, cell viability, or experimental conditions could skew the results. The ratio-metric approach corrects for these variables, ensuring reliable comparisons across experiments.
+
+
+This approach can be used in transient transformation methods such as <link <path /plant-transformation#1-leaf-infiltration0> <content leaf infiltration>> and <link <path /plant-transformation#2-protoplast-transformation0> <content protoplast transformation>>. Transient transformation methods are essential for rapidly assessing the efficacy of genetic modifications without the lengthy process of generating stable lines. By employing both protoplast transformation and leaf infiltration techniques, we successfully demonstrated our ability to introduce genetic material into dandelions. These methods allow for quick evaluation of gene expression and regulatory element functionality, providing immediate feedback on the performance of the constructed genetic parts.
+
+
+Additionally, we implemented a simple stable transformation method called <link <path /plant-transformation#3-cutdipbudding0> <content "extremely simplified cut-dip-budding" (CDB),>> which has recently been reported. In this system, stably transformed dandelion shoots are regenerated within 14 days of transformation, without the need for plant tissue culture or specialized equipment <doi 10.59717/j.xinn-life.2023.100040>. This transformation method enabled us to verify the constitutive expression of genetic parts across all tissues and developmental stages. Additionally, it allows for stable transformation within the tight timelines of iGEM teams, providing a significant advantage over other stable plant transformation methods, including those for Arabidopsis.
+
+
+An additional stable transformation we implemented is the <link <path /plant-transformation#4-sterile-transformation0> <content sterile transformation method>> that allowed us to test gene expression in roots even faster than with the CDB method, while ensuring the plants were contamination-free, further enhancing the reliability of our genetic modifications. Both methods helped us verify whether the genetic parts are constitutive and ensure their expression across all tissues and developmental stages.
+
+
+<section Addressing Challenges in Real-World Application>
+Bringing a scientific project from the lab to real-world application involves overcoming numerous challenges that vary depending on the stakeholders involved. It's essential to gather <b as many perspectives as possible before taking any concrete steps>. After tackling the technical challenges of genetic engineering, we shifted our focus to understanding the <link <path /human-practices/legal-political> <content political dimension and legal framework>>.
+
+
+A key development is the <b new EU law on New Genomic Techniques (NGTs)>, proposed by the European Commission in July 2023. This law aims to update the outdated GMO regulations from 2001, considering advancements in gene-editing technologies like CRISPR. It offers more flexibility for plants modified without foreign DNA, aiming to promote sustainable agriculture. To align with this emerging framework, we made the strategic decision to exclusively characterize endogenous dandelion genetic parts, ensuring that our work could be readily applied to industrial contexts without running into strict GMO regulations. During interviews, our <link <path /human-practices/economic-stakeholders> <content economic stakeholders>> emphasized that compliance with political regulations is non-negotiable for real-world applications.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/legal-political/ngt-criteria-v2.webp> <caption Criteria for EU's new law on New Genomic Techniques (NGTs)> <width 20>>
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/legal-political/ngt-definitions.webp> <caption Definitions for EU's new law on New Genomic Techniques (NGTs)> <width 20>>
+
+
+
+<link <path /human-practices/implementation> <content Implementation>> challenges don't stop at regulatory compliance. Farmers we spoke with highlighted the financial risks and logistical challenges of introducing a new crop into their farming systems. The extra administrative burdens that come with certain regulations can be the decisive factor in whether they choose to adopt a new genetically modified plant. Therefore, minimizing these hurdles is crucial to ensure successful field <link <path /human-practices/implementation> <content Implementation>>.
+
+<link <path /public-engagement> <content Public engagement>> also played a vital role in shaping our project. At events such as the <link <path /public-engagement/exhibition-schreiber> <content plant market>> and the <link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>, we discussed our work with potential end users. Concerns were raised about safety and the potential for uncontrolled dandelion spread. In response, we consulted <link <path /human-practices/safety-security> <content biosafety>> experts to ensure our approach poses no environmental risks, underscoring our commitment to responsible innovation.
+
+
+Next, we sought to identify additional factors that are limiting the practical application of engineered dandelions for sustainable rubber production. Since in Germany, one of the main concerns in the current political discussion around GMOs and genome-edited plants centers on patents.
+Patents can hinder innovation by creating a complex web of overlapping claims. This can lead to high financial burdens particularly for small and medium-sized companies that may lack the resources to navigate the complex patent landscape.
+
+Upon investigation, we found that Agrobacterium-mediated plant transformation is associated with a dense patent landscape, and faces restrictions in many countries to prevent spreading of this plant pathogen. This resembles a massive hurdle particularly for small and medium-sized enterprises and complicates the use of this method in plant engineering. Furthermore, our interview with experts in the field, emphasized the need for <link <path /non-amt> <content non-AMT-approaches>>.
+
+To create an alternative and promote open access, we explored the potential of using alternative bacteria, such as plant symbionts, for plant transformation. Our objective is to <b transfer the entire plant transformation machinery> to these alternative bacteria. This involved <b engineering a decoupled virulence plasmid that functions independently of the Agrobacterium genomic background>, thereby bypassing the need for Agrobacterium strains.
+
+We initially identified potential candidate bacterial species, characterizing them based on growth behavior, and antibiotic resistance. This comprehensive characterization allowed us to select the most promising candidates that could be utilized for efficient plant transformation.
+
+
+<section Dandelion as a New Chassis for the iGEM Community>
+We believe that dandelions hold <b tremendous potential as a novel plant chassis for <link <path /plant> <content synthetic biology>>>, particularly within the iGEM community. To unlock this potential, we aimed to establish the groundwork for making genetic engineering of dandelions more accessible. Therefore, we created a characterized set of dandelion genetic parts, collected in a <link <path /part-collection> <content dandelion part collection>> that will be a valuable resource for future iGEM teams, simplifying the initiation of projects involving dandelions and advancing sustainable rubber production.
+
+Furthermore, it is essential to develop methods for prototyping and transformation that are as straightforward and reliable as those used for common plant chassis like Arabidopsis and Tobacco. Our project aims to bridge this gap by providing a comprehensive resource that includes all the <link <path /experiments> <content protocols>>, methods, and knowledge we have gathered about dandelions.
+
+To facilitate this, we created a <link <path /handbook> <content "Dandelion Handbook">> that compiles detailed information on dandelion biology, growth conditions, genetic transformation techniques, and experimental protocols. This <link <path /handbook> <content handbook>> will serve as an invaluable guide for future iGEM teams, enabling them to start working with dandelions more easily and effectively.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/home/handbook-v2.webp> <caption Dandelion Handbook> <width 20>>
+
+
+<section Outlook and Vision>
+Our journey with dandelions began with a simple goal: to explore the potential of <i Taraxacum kok-saghyz> as a sustainable, additional source of natural rubber. Along the way, we uncovered a <b diverse range of interests and needs from various stakeholders>, revealing a complex landscape beyond just genetic engineering. We explored not only the scientific <link <path /human-practices/challenges> <content challenges of engineering dandelions>> but also the practical requirements for field <link <path /human-practices/implementation> <content implementation>>, the <link <path /human-practices/economic-stakeholders> <content economic drivers>> influencing its adoption, and the <link <path /human-practices/legal-political> <content legal and political frameworks>> shaping its accessibility.
+
+
+As part of our research process, we took a critical look at the <link <path /human-practices/history> <content historical context>> of the data and resources we were using.
+Additionally, by <link <path /public-engagement> <content engaging with the public>> through events like the <link <path /public-engagement/science-slam> <content FLINTA* Science Slam>> and an <link <path /public-engagement/exhibition-schreiber> <content exhibition at the botanical garden>>, we were able to present our project to non-scientists and gain valuable feedback, listening to their concerns and opinions.
+
+
+With these insights, our vision for the dandelion project expanded. While we made significant progress, there were still areas left unexplored due to time constraints. Given more time, we would have liked to further test our heat-shock-induced Cre/lox system and develop tissue-specific regulatory elements. Moreover, with our <link <path /non-amt> <content non-Agrobacterium-mediated transformation (non-AMT) approach>>, the next step would be to combine our plant transformation plasmid with the most promising bacterial strains, enabling us to demonstrate an alternative, more accessible method for dandelion engineering.
+
+
+<b Dandelions hold immense potential far beyond rubber production.> Many species within the <i Taraxacum> genus have been shown to naturally hyperaccumulate environmental pollutants, making them ideal candidates for bioremediation. Further research could explore engineering dandelions for <b synchronized flowering, increasing root size and volume> via engineering plant development, which are key to enhancing rubber yield. Additionally, dandelions could have promising applications in fields like <b biofuels> and even <b medicine>.
+
+
+However, we recognize that the scale of these challenges cannot be fully addressed by a single iGEM team within one season. Our focus has been on creating a suite of <link <path /part-collection> <content genetic tools>> and <link <path /plant-transformation> <content transformation methods>> to lay the foundation for future work. By sharing these resources through our <link <path /handbook> <content Dandelion Handbook>>, we hope to inspire future iGEM teams to take up the challenge, unlocking the unique properties of dandelions for a wide range of applications.
+
+
+<b Our ultimate vision is to see dandelions serve as a versatile chassis in synthetic biology>, providing solutions for sustainability, environmental remediation, and more. Through our efforts, we hope to empower future teams to continue exploring the full potential of dandelions, paving the way for innovative and impactful projects in years to come.
+
+
+<vid <url https://video.igem.org/videos/embed/82273ff3-9de5-494a-98b8-f4b160c84a22?loop=1&autoplay=1&muted=1> <ratio 16 / 9> <caption Dandelion Seedling's Month-Long Journey>>

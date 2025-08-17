@@ -1,0 +1,49 @@
+<header
+    <title Dr. Nina Schumacher and Stefanie Riedasch>
+    <subtitle Gender Equality Officers at the Philipps-Universität Aachen>
+    <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/women-in-science-header1.webp>
+    <parent /public-engagement/women-in-science>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/women-in-science/women-representative.webp> <caption Dr. Nina Schumacher and Stefanie Riedasch>>
+
+
+<section Reason for Contact>
+This year it is a matter of the heart of our team to endorse the topic "Women in Science". For this reason we were very excited to start our project with an informative and empowering interview with Dr. Nina Schumacher and Stefanie Riedasch who are responsible at our university to encourage women.
+We would like to acknowledge that the way of usage of "women" includes all those who identify as a woman.
+
+
+<section Most Significant Points>
+
+<subsection Women in STEM and Male-Dominated Structures>
+Most women face a double bind in male-dominated environments, where adopting masculine traits can lead to negative perceptions, yet expressing femininity can also be penalized. Success requires balancing authentic self-presentation with the prevailing norms while recognizing and addressing the structural inequalities they face.
+
+<subsection STEM Representation>
+Encouraging girls to pursue STEM fields requires targeted initiatives like Girls' Day and mentoring programs. When girls see that these opportunities are open to them, they can envision a future in STEM, particularly if they are introduced to application-oriented subjects that resonate with them.
+
+
+"In one of our projects we do surveys with school girls about their own rating of their capability in STEM. Before the girls had the opportunity to try out science, in general they rate their abilities in studying STEM significantly lower [...]. They then realize that they have the ability to do science and become a scientist"
+
+
+<subsection Young Girls and Role Models>
+Role models are crucial for women's empowerment, but over-reliance on a single, exceptional figure can be counterproductive. It's essential to highlight diverse experiences, including challenges, to offer a more realistic and inspiring vision of success.
+
+
+<subsection Workplace Gender Dynamics>
+Women in male-dominated fields are expected to navigate different gender expectations. Conforming to "male" behavior can be seen as inappropriate, while feminine traits may lead to invisibility. A solution might require both individual adaptation and systemic changes in workplace expectations.
+
+
+<subsection Caregiving and Career Progression>
+To make professional environments more inclusive, workplaces must adapt to accommodate caregivers, especially when opportunities arise outside traditional working hours. This would help reduce the exclusion of women from key career advancements.
+
+
+<subsection Leaky Pipeline in Academia>
+The "leaky pipeline" refers to the declining representation of women in higher academic positions, especially in STEM. Barriers such as gender stereotypes, discrimination, and work-life balance challenges contribute to this trend, underscoring the need for structural change.
+
+
+<section Inclusion in Our Project>
+When we reached out to Dr. Nina Schumacher and Stefanie Riedasch were hoping to receive information about women in science in general and specifically at our university. We were impressed by the work already done, but for our project we wanted to go further by providing a
+<link <path /public-engagement/girls-day> <content Girls' Day>> and hosting a
+<link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>. After receiving the theoretical input we wanted to talk with women who are working in the academic science with our interviews with
+<link <path /public-engagement/women-in-science/kahmann-buerstenbinder> <content Prof. Regine Kahmann and Prof. Katharina Bürstenbinder>>.

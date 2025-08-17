@@ -1,0 +1,89 @@
+<header
+    <title Prof. Dr. Dirk Prüfer>
+    <subtitle Leading Expert in Dandelion Engineering Research in Münster, Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/challenges/challenges.webp>
+    <parent /human-practices>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/challenges/pruefer-himself.webp> <caption Prof. Dr. Dirk Prüfer> <width 20>>
+
+
+<quote <text What one has for Arabidopsis [in terms of genetic tools] and maybe for other plants as well, is of course still very limited for dandelion.> <author Prof. Dr. Dirk Prüfer>>
+
+
+<section Reason for Contact>
+To gain a deeper understanding of the key challenges of developing dandelion into a viable rubber-producing crop, we explored the practical aspects of introducing a new plant into agriculture. To guide us in this, we connected with Prof. Dr. Dirk Prüfer, a renowned expert in dandelion biology and genetic engineering. His expertise offered us invaluable insights into both the scientific and practical challenges we might face.
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/challenges/pruefer-seminar-room.webp> <caption Interview with Prof. Dr. Dirk Prüfer> <width 30>>
+
+
+<section Most Significant Points>
+
+<subsection Learning the Basics about the Two Different Dandelion Species>
+In the beginning of our visit, Prof. Prüfer explained the key morphological differences between Taraxacum officinale and <i Taraxacum kok-saghyz> (TKS). <i Taraxacum officinale>, commonly found in Germany, has a much larger biomass, featuring bigger roots and leaves, and grows more upright. However, its natural rubber production is quite low. In contrast, TKS, which originates from the foothills of the Tian Shan mountains in southeastern Kazakhstan, has a smaller root system and leaves that stay close to the ground, but it produces significantly more natural rubber.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/challenges/pruefer-tks-1.webp> <title <i Taraxacum kok-saghyz>> <text Species native to Kazakhstan>>
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/challenges/pruefer-to-1.webp> <title <i Taraxacum officinale>> <text The common dandelion species in Germany>>
+>
+
+He also shared an unexpected challenge he faced early in his research on TKS. The high rubber-producing TKS lines he was studying initially yielded almost no rubber. Upon further investigation, it was discovered that many botanical gardens had misidentified their specimens. Instead of <i Taraxacum kok-saghyz>, they were actually cultivating <i Taraxacum brevicorniculatum>, a different species that often grows alongside TKS in southeastern Kazakhstan. This misidentification caused considerable confusion and setbacks in the research, underscoring the critical importance of accurate species identification for successful dandelion-based rubber production.
+
+
+We are very grateful to Prof. Dr. Dirk Prüfer for providing us with verified TKS seeds for our project. His lab's verification ensures that the seeds are indeed TKS and not <i Taraxacum brevicorniculatum>, effectively addressing the common misidentification issue that has previously hindered research in this area.
+
+
+<subsection Identifying Promising Engineering Targets for Dandelion>
+After gaining a deeper understanding of TKS traits, our next goal was to identify the gaps in dandelion engineering and determine which traits would be most beneficial for advancing agricultural practices.
+
+
+Prof. Prüfer emphasized the importance of researching disease and herbicide resistance in dandelions. Currently, there are only two herbicides that do not impact dandelions, so improving resistance would be crucial for effective weed management and overall crop protection.
+
+
+He also suggested the need to synchronize dandelion flowering times, potentially divided into early and late flowering periods. This synchronization would allow farmers to harvest seeds simultaneously, increasing efficiency and reducing labor costs.
+
+
+In addition, Prof. Prüfer recommended further research on the seed dispersal mechanism, specifically the characterization of the seeds' flight apparatus. Developing seeds that are no longer dispersed by wind would enhance biosafety by preventing uncontrolled spreading, addressing public concerns regarding the potential invasiveness of genetically modified dandelions.
+
+
+However, he highlighted a significant challenge in achieving these research targets: the lack of even basic genetic tools for dandelions. This includes characterized promoters and other regulatory elements necessary for expressing genes of interest. At present, the only available and tested regulatory part is the 35S promoter, along with a few others. This scarcity hampers progress in dandelion engineering. Therefore, Prof. Prüfer stressed the high desirability of developing a standardized collection of regulatory parts for dandelions to facilitate genetic modifications aimed at improving these traits.
+
+
+<subsection Learning about Working with Dandelion in the Lab>
+After learning about the lack of genetic tools and identifying engineering targets for dandelions, we also gained valuable knowledge about specific laboratory protocols essential for working with this plant. Prof. Dr. Dirk Prüfer and his team provided us with detailed information on the optimal growth conditions required to cultivate dandelions in the lab, including efficient methods for seed germination. They also shared important tips for plant transformation protocols specific to dandelions, which are crucial for successful genetic engineering experiments. We are very grateful for all the insights we received, as they gave us a significant head start in working with dandelions in our own laboratory.
+
+
+<subsection Rubber Extraction at the Lab Scale>
+At the conclusion of our visit, Prof. Prüfer gave us a hands-on demonstration of how rubber is extracted from dandelion roots. He introduced us to a specialized machine that his team had developed specifically for this purpose. We were surprised by the relative simplicity of the extraction process: the dandelion roots are harvested, cleaned, and then processed through the machine to isolate the raw rubber. This machine efficiently separates the rubber from the plant matter, streamlining what could otherwise be a labor-intensive task.
+
+
+<blockblock
+    <block <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/challenges/pruefer-mill.webp> <title The Mill> <text Machine that separates the rubber from the plant matter>>
+>
+
+Once the rubber is extracted, its quality and composition are analyzed using Nuclear Magnetic Resonance (NMR) spectroscopy. Prof. Prüfer explained how NMR helps in assessing the purity and molecular structure of the rubber, which are critical factors in determining its suitability for industrial applications. This step ensures that the rubber produced meets the standards required for various uses, such as in tires or other rubber products.
+
+
+This demonstration gave us valuable first-hand insight into the practicalities of rubber production from dandelions. Seeing the entire process, from root extraction to quality analysis, deepened our understanding of the challenges and potential of using dandelions as a sustainable source of natural rubber. It also highlighted the innovation and technology involved in making this process viable on a larger scale, bridging the gap between agricultural science and industrial application.
+
+
+<section Inclusion in Our Project>
+During our visit, we uncovered several key insights that profoundly shaped our project. Most notably, we realized the absence of advanced genetic tools specifically tailored for dandelions. In light of this feedback, we decided to focus our efforts on developing these essential genetic tools for dandelion engineering, particularly by characterizing regulatory parts unique to the species. (For further information on that take a look into our <link <path /transcriptomics> <content transcriptomics>> approach). Additionally, we gained preliminary insights into the engineering targets required to transform dandelion into a viable crop for natural rubber production
+(<link <path /plant> <content Plant SynBio>> <link <path /part-collection> <content Part Collection>>).
+
+
+This conversation highlighted the critical need to understand the practical challenges of cultivating dandelions. To further our project, we realized it was essential to engage directly with experts in dandelion breeding and cultivation to gain a deeper understanding of the agricultural requirements needed to adapt this plant. To gain further insights, we reached out to <link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>>, a dandelion breeder and Managing Director of ESKUSA, who was also recommended to us by Prof. Prüfer.
+
+
+For more details on how we pursued these efforts, please read about our subsequent <link <path /human-practices> <content Human Practices>> initiatives.
+
+
+<tab
+    <row Process | Integration of Part>
+    <row Initial Thought | We had a general understanding that dandelions could be a potential source of natural rubber, but we were not fully aware of the practical challenges and technical aspects involved in its production.>
+    <row Learning through Interview | During our visit, Prof. Prüfer explained the key morphological differences between Taraxacum officinale and Taraxacum kok-saghyz (TKS), shared insights into the challenges of species misidentification, and highlighted the practical obstacles in dandelion engineering such as the need for disease and herbicide resistance, synchronized flowering, and better genetic tools. He also demonstrated the rubber extraction process and introduced us to the machine his team developed for this purpose, along with explaining how NMR spectroscopy is used to assess the quality of the rubber.>
+    <row Revisioned Thought | After gaining deeper insights from Prof. Prüfer, we now understand the complexities of cultivating dandelions for rubber production, including the technical challenges in genetic engineering, practical crop management needs, and the steps involved in rubber extraction and quality control. This knowledge has reshaped our approach, focusing on the necessity of advancing genetic tools and considering practical agricultural applications.>
+>

@@ -1,0 +1,44 @@
+<header
+    <title Dr. Mareike Blumberg>
+    <subtitle PhD Thesis Covering the History of Dandelion Rubber in Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/history.webp>
+    <parent /human-practices/history>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/blumberg/blumberg.webp> <width 20>>
+
+<section Reason for Contact>
+After our visit to <l <path /human-practices/challenges/pruefer> <content Professor Dr. Dirk Prüfer>> in Münster, he shared historical documents about the systematic research of the Nazis regarding the alternatives to the rubber tree.
+
+
+<section Most Significant Points>
+
+<subsection Ideologization of Science>
+After the take-over of the National Socialist party the sector of industries and research was included in the general ideologies of the Nazis. Thus, the ability to gain independence of importation of goods. Thus, they became interested in the research about dandelion rubber that started in the Soviet Union past the First World War.
+
+
+<subsection The Plan Behind Dandelion Rubber>
+Dr. Mareike Blumberg mentioned to us, that historical research of this topic is difficult as important documents were destroyed by the Nazis at the end of WWII. During a wider investigation of this topic, it is important to note that a significant part of the research of the Nazi was destroyed by themselves towards the end of the Second World War to prevent the usage of their research later on by others. Thus, it is known about the plan of the Nazis that they aimed to produce 100,000 tons of dandelion rubber. This was supposed to be possible through cultivation of the dandelion in occupied East European countries. However, Dr. Maraike Blumberg mentions, the project ultimately failed do to resistance in the civil population, who would sabotage test field and planted other crops in their stead. Thus, the plan failed as the people of these countries sabotaged the aim of the Nazis to farm dandelions and instead planted other crops.
+
+
+<subsection Nazi Leader Board>
+Out of historical documents it is visible that Heinrich Himmler, a leading member in the Nazi party and main architect for the Holocaust was reasonably involved in the rubber dandelion research. Through directives of Adolf Hitler himself traveled before the beginning of the Second World War into the Soviet Union to observe the research and plantings. Further Himmler was responsible for recruiting researchers to Germany who later worked in the research institutions in Auschwitz.
+
+
+<subsection Research Situation in Auschwitz>
+In the concentration camp Auschwitz the Nazis established multiple research institutions which were powered by forced labor. But not all people involved were from the concentration camp, some especially scientists were from the outside. The dandelion research was located in the subcamp of Rajsko. Of the 150 people involved in the plant breeding command the majority was formed by female inter with biological background knowledge. The tasks of the plant breeding command was wider as it might first appear, thus around seven translators were working on translation Soviet research from Russian into German. But the forced laborer sabotaged the research in multiple ways from not picking the roots with the highest rubber to not documenting the research to make it unrepeatable.
+
+
+<section Inclusion in Our Project>
+Through interviewing Dr. Mareike Blumberg we received a deeper understanding of the research about dandelion rubber during the Nazi regime and especially its connections to forced labor and the concentration camp Auschwitz.
+We are very thankful that Dr. Mareike Blumberg took the time for this interview. It gave us an incredible overview of the historical usages of the dandelion rubber during the Nazi time and the Second World War.
+
+We were reminded how important the awareness of historical implications and contexts are when doing research.
+
+It was important for us to be aware of the past of our research.
+
+
+In order to deepen our knowledge of these topics, Dr. Mareike Blumberg recommended us to talk to
+<link <path /human-practices/history/heim> <content Dr. Susanne Heim>>, an expert in modern research and the handling of historic knowledge.
+Besides her own profound expertise Dr. Mareike Blumberg recommended us to talk to the historian <l <path /human-practices/social/heim> <content Dr. Susanne Heim>> for a deeper inside view regarding modern research and handling of historic knowledge.

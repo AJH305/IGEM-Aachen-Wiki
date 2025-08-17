@@ -1,0 +1,23 @@
+{
+  "name": "igem-aachen-2025",
+  "version": "1.0.0",
+  "description": "Welcome to the repository for the iGEM Team aachen 2025 Wiki!",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AJH305/IGEM-Aachen-2025.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AJH305/IGEM-Aachen-2025/issues"
+  },
+  "homepage": "https://github.com/AJH305/IGEM-Aachen-2025#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  }
+}

@@ -1,0 +1,28 @@
+<header
+    <title FLINTA* Science Slam>
+    <image https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-header.webp>
+    <parent /public-engagement>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-group.webp> <caption iGEM Team Aachen 2024> <width 30>>
+
+After speaking with <link <path /public-engagement/women-in-science/women-representative> <content Women's Representatives of our university>> and the <link <path /public-engagement/women-in-science/sommer> <content Kaja Sommer>>, we recognized the significant underrepresentation of women and other FLINTA* individuals in the scientific sector. To address this, we organized our FLINTA* Science Slam. A Science Slam involves scientists presenting their research in an engaging, entertaining, and accessible way to a non-expert audience, often incorporating humor and creativity.
+
+
+We took the opportunity to honor both current and historical contributions of women in science. Young women and girls are often misled to believe that science has always been a male-dominated field, but this is a misconception. By incorporating a quiz where the audience could guess whether a certain scientific invention was made by a female or male scientist, we highlighted that women have always played a crucial role in research. Despite facing significant barriers and lacking the same privileges as their male colleagues, their contributions were equally valuable, even if their achievements frequently went unnoticed.
+
+
+We aimed to give a non-scientist audience an understanding of the science we are doing and bring it out of our scientific bubble. We prioritized presenting our project in a format that was accessible to our non-scientist audience. Engaging in two-way communication, we actively sought feedback and learned that while our audience was generally open to genetically modified organisms (GMOs) and appreciated our focus on dandelion research, but there were concerns about growing GMOs in open fields due to the dandelion's pappus mechanism, which could lead to uncontrolled proliferation. In response, we set a goal to incorporate the degradation of the pappus into our project. By taking the fears and concerns of the broader public into consideration, our project is more likely to be accepted by a larger group.
+
+
+In conclusion, our FLINTA* Science Slam not only celebrated the contributions of women in science but also aimed to popularize scientific research for a broader audience. By addressing the historical and ongoing underrepresentation of women and FLINTA* individuals in STEM, we sought to inspire and empower the next generation of scientists. The feedback we received highlighted the importance of making science accessible and engaging, as well as the need for ongoing dialogue between scientists and the public. By incorporating the public's concerns into our project, we aim to foster greater acceptance and understanding of scientific advancements. Ultimately, our efforts underscore the value of inclusivity and communication in advancing both scientific knowledge and public trust.
+
+
+<slider
+    <image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-audience-stage.webp> <caption Impressions of the FLINTA* Science Slam>>
+    <image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-fiona.webp> <caption Impressions of the FLINTA* Science Slam>>
+    <image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-group.webp> <caption Impressions of the FLINTA* Science Slam>>
+    <image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-julia.webp> <caption Impressions of the FLINTA* Science Slam>>
+    <image <url https://static.igem.wiki/teams/5088/wiki/images/publicengagement/science-slam/science-slam-merle-amanta.webp> <caption Impressions of the FLINTA* Science Slam>>
+>

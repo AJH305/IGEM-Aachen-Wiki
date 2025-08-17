@@ -1,0 +1,66 @@
+<header
+    <title Dr. Carsten Venz>
+    <subtitle Site Manager of the Taraxagum Lab Anklam Continental>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/economic-stakeholders/resize-economic-header-1.webp>
+    <parent /human-practices/economic-stakeholders>
+>
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/economic-stakeholders/venz-screenshot-1.webp>>
+
+<section Reason for Contact>
+After our visit to
+<link <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>> and
+<link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>>, during which we learned a lot about the laboratory work, breeding and cultivation conditions of dandelions, we realized that it is also important to include the processing of dandelion rubber in an industrial context. To this end, we conducted an interview with Dr. Carsten Venz, a chemist and site manager at the Taraxagum Lab Anklam. Continental is one of the world's leading suppliers to the automotive industry, with divisions specializing in braking systems, instruments, systems and components for powertrains and chassis, vehicle electronics, infotainment solutions and technical elastomers
+<webref <author Continental AG> <title Continental Tires> <url https://www.continental-tires.com/de/about/our-company/continental-tires/>>. In the area of research and development, Continental has set up a research and testing laboratory in Anklam to work on rubber made from dandelions. This project is called Taraxagum. A bicycle tire made from dandelion rubber has been developed there.
+
+
+<section Most Significant Points>
+<subsection Advantages of Dandelion for Utilization>
+One of the first points Dr. Venz mentioned, was that dandelion rubber is equivalent to the natural rubber of the rubber tree <i Hevea brasiliensis>, which is predominantly used industrially for the manufacture of products such as tires, medical products such as catheters, rubber tubes or balloons.
+Each material has its own disadvantages, and dandelion rubber is no exception. However, Dr. Venz assured us that most of these disadvantages can be overcome during production. The processing of dandelion rubber into tire compounds has shown that it is possible to eliminate disadvantages such as contamination from soil cultivation can be eliminated by using special mixing ratios.
+By growing dandelions in Europe or Germany, a domestic value chain with relatively short transportation distances to the tire factories could be established. In addition, large-scale, local cultivation could enable a rapid response to a short-term increase in demand for rubber, as import difficulties are eliminated, transportation routes are shortened and dandelions grow significantly faster than rubber trees. While dandelion is a 1-2 year old plant, the rubber tree needs 5-7 years of growth before it can be harvested. This allows for greater flexibility in cultivation.
+
+
+<subsection Advantages of Rubber Cultivation in Germany>
+Advantageous for processes such as the development of harvesting and sowing machines. The establishment of dandelions can serve to advance the development of new harvesting and sowing machines. The advantage is that these would then also be available for the establishment of other plants in the future.
+
+
+<subsection The Industrialisation of Dandelion Rubber Harvest>
+The processing after extraction and cleaning of dandelion rubber is the same as that of rubber from the rubber tree. Dandelion rubber, which is extracted from the root and harvested from the ground, is often contaminated with dirt particles. This means that more cleaning is required. Water-based methods and no chemical solvents are used for this purpose. It is important that aging protection is added to dandelion rubber, as dandelion does not naturally contain this. If no antioxidant is added, the rubber can be attacked by light and atmospheric oxygen during storage, as the double bonds contained in the raw rubber are very reactive. This leads to a deterioration of the properties. The double bonds of the raw rubber molecule are also accessible for additional reactions, meaning that halogens, oxygen and sulfur can be added to the molecule. This can also cause the material to become brittle. The rubber can also become sticky and melt at temperatures above 150 °C.
+
+Agriculture and the domestication of a wild plant into a crop currently pose challenges when working with dandelions, because although cultivation in greenhouses or on small areas works well, dandelions cannot be integrated into traditional market crop farms with several hundred hectares. Problems include the high amount of manual labor required, the different flowering times of the plant and the unstable yields.
+Isolating the rubber from the root is already working well. Work is being done on harvesting the root as cleanly as possible.
+
+
+<subsection Possibility of NGTs in Rubber Farming>
+Continental's R&D division is not currently working with genetic engineering methods, as cultivation of GMO crops are not permitted in the EU. In addition Continental is wary of the public and social acceptance of products produced using GMOs, according to Dr. Venz. All improvements of the crop are being tried to be solved using conventional breeding without genetic engineering. However, researcher using genetic engineering methods to find target genes for conventional breeding. Dr. Venz gave us the example of identifying genetic markers that are involved in rubber production. In this way, the breeder can screen for variants containing modifications in the targets genes even in seeds or seedlings, a process called SMART breeding. If the legal situation in the EU changes, for example because of the new NGT law, Continental is prepared to examine the use of genetic engineering methods if they bring decisive advantages for the establishment of dandelions.
+
+
+<subsection Impact of Rubber from Dandelions on Global Rubber Production>
+Dandelion rubber is not intended to replace existing rubber production from hevea, but to supplement it. If dandelion rubber were to be produced on a large scale, this would have an impact on the value chain of small farmers who live from rubber production in Southeast Asia, as rubber production is an important economic factor in the countries where it is grown. Dandelion as a new crop is intended to offer our local farmers an alternative to wheat, maize, sugar beet and potatoes. Dandelions could then be used to supplement crop rotation.
+
+
+<subsec Continental's Motivation to Diversify and Create the Dandelion Products>
+The Fraunhofer Institute in Münster, which conducts research into alternative raw material sources, approached Continental in the mid-2000s in search of an industrial partner. The production of a car tire made from dandelion rubber with properties similar to those of a conventional tire made from rubber tree rubber prompted a rethink. Social upheaval and crises (corona, shortage of raw materials) have also led to alternatives being considered. The question of the CO2 footprint left by tire construction and rubber cultivation was also essential. Dandelion rubber can be a building block for CO2 neutrality.
+
+
+<subsec Political Reverberations of Dandelion Rubber Production>
+The project met with a great response in local politics around Anklam and also at state level in Mecklenburg-Vorpommern, as the establishment of Continental in Anklam has brought a major corporation to the industrially sparsely populated region. The project is a flagship project for both Continental and the region, which is why the project is also being supported at state level. In order to achieve the goals of the project, it requires the involvement of federal policy or even European policy.
+
+
+<subsec Growth Prospects for Dandelion on the Market and Consumer Interest>
+If certain sticking points such as cultivation in cash crops with satisfactory rubber quality are resolved in research, there is great potential for rubber extraction from dandelions. Continental plans to use up to 10% of its own rubber requirements from dandelions in the future. A bicycle tire with a tread made from dandelion rubber is already on the market and can be purchased by consumers. Products made from pure rubber, such as car tires, conveyor belts, add-on parts, treadmills or door stoppers could be made from dandelion rubber in the future if dandelion rubber can be harvested in sufficient quantities.
+
+
+<subsec Does It Need Synthetic Rubber in Products Because There Is Not Enough Natural Rubber? >
+Tires, for example, are not only made of natural rubber, but also with a synthetic rubber component made from oil. This ratio is necessary to give the tire the required properties. The mixture of components is noticeable in tires in terms of rolling resistance, wet grip and braking. However, natural rubber is always essential, because the robust properties that you want in bicycle and car tires can only be achieved with natural rubber.
+
+
+<section Inclusion in Our Project>
+During the interview, we gained valuable insights into dandelion cultivation and its future potential from an industrial perspective. By combining different viewpoints from research, breeding, cultivation, and industrial processing of dandelion rubber, we were able to identify the key processes that need to work together to successfully establish dandelion as a new crop.
+We are very thankful that Dr. Carsten Venz took time for this interview. It gave us an overview of the industrial usage of the dandelion rubber.
+
+
+
+
+

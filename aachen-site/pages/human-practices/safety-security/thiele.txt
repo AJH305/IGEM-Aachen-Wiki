@@ -1,0 +1,46 @@
+<header
+    <title Katja Thiele – Julius-Kühn-Institut>
+    <subtitle Biosafety Expert of Biotechnology in <i Taraxacum kok-saghyz> at the Federal Research Center for Cultivated Plants in Quedlinburg, Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/resize-safety-security-header-1.webp>
+    <parent /human-practices/safety-security>
+>
+
+
+<slider
+<img <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/thiele/interview-thiele.webp>>
+<img <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/safety/thiele/thiele-pointing-3.webp>>
+>
+
+
+<section Reason for Contact>
+Biosafety has been a core focus of our project from the very beginning of our work with dandelions. A
+main concern raised at our <link <path /public-engagement/science-slam> <content FLINTA* Science Slam>>
+by audience members was the fear of dandelion becoming an invasive threat.
+<link <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>> directed us to the Julius Kühn Institute (JKI),
+the federal authority responsible for conducting risk assessment of genetically modified plants. This
+led us to contact Katja Thiele, a research associate of the JKI and specialist in risk assessment of <i
+Taraxacum kok-saghyz> (<i T. kok-saghyz>).
+
+
+<section Most Significant Points>
+<quote
+<text I am not of the opinion that dandelion, in any form, poses a [ecological] risk.> <author Katja Thiele>>
+
+
+<subsection Importance of Monitoring Plant Introductions>
+Katja Thiele emphasizes that introducing plants into a new environment (neophytes) must be carefully monitored to minimize disruption to the native ecosystem and prevent the introduced species from becoming invasive. With that in mind, and regarding the introduction of <i T. kok-saghyz>, Thiele concluded that the risk of it becoming an invasive species is minimal.. She reached this conclusion because other Taraxacum species are already endemic (native) to the European ecosystem, with over 170 species documented in Germany alone. The ecosystem is thus adapted to a wide variety of similar species fulfilling comparable ecological roles, making the introduction of a new species unlikely to cause significant disruption.
+
+
+<subsection Experimental Evidence of <i T. kok-saghyz> low invasive potential>
+As part of her Work for the JKI, Thiele conducted field trials to analyze the spread potential of <i T. kok-saghyz> and its different crossings with other native <i Taraxacum> species in Germany <doi 10.25673/113011>. Her results suggest that <i T. kok-saghyz> is unable to outperform other weeds and is therefore unable to establish itself in the German ecosystem. This is crucial in determining that the plant is not invasive. Additionally, further experiments with cross-bred versions of the plant yielded similar results, showing that they also do not establish themselves permanently in the local ecosystem. Thiele states that her findings are consistent with observations of other cultivated crops, which often fail to establish themselves permanently in the German environment, outside of the field.
+
+
+<subsection Concerns Around Flowering Synchronicity and Vernalization>
+<l <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>> stated previously that increasing flower synchronicity would simplify seed harvesting of <i T.kok-saghyz>. Therefore, our project also revolves around the issue of flowering synchronicity in <i T. kok-saghyz>. To address this, our team has been attempting to <link <path /plant> <content remove the need for vernalization from the plant>>. Vernalization is a process where plants need a period of cold exposure to initiate flowering. By removing this process, the goal is to limit the time a plant can flower, which would help in controlling the spread of seeds, shorten seed harvesting time and minimize the risk of the plant becoming invasive. However, when consulted on this issue, Thiele noted that the biosafety and biodiversity implications of removing vernalization remain unclear.
+
+
+On the one hand, limiting the flowering process may reduce the chances of the plant spreading uncontrolled. On the other hand, increased flowering might actually benefit the native insect population, providing them with more resources compared to large farming areas without flowers. This aspect is particularly relevant in areas where agricultural land may not provide sufficient floral resources for insects. Thiele concluded that there is currently not enough information to definitively say which approach – retaining or removing vernalization – would be better for the ecosystem. However, based on the available data, neither approach is expected to negatively impact the environment in a significant way.
+
+
+<section Inclusion in Our Project>
+We are deeply grateful to Katja Thiele for providing valuable insights into the challenges of introducing a novel plant species into a new ecosystem. Our initial concern that <i T. kok-saghyz> could become invasive in the European climate and therefore could pose an increased biosafety risk, has been thoroughly addressed and can now be considered highly unlikely. Additionally, we have gained a deeper understanding of how controlling the flowering process in dandelions could lead to a wider range of outcomes than we originally anticipated. Moving forward, it would be advantageous to use only mutants with shorter flowering cycles when seed production is necessary. For plants grown solely for rubber production, they should be cultivated in environments where flowering induction is not triggered.

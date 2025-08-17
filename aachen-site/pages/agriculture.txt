@@ -1,0 +1,67 @@
+<header
+    <title Agriculture>
+    <image https://static.igem.wiki/teams/5088/wiki/hero-header/agriculture-hero.jpg>
+>
+
+<section Introduction>
+
+When people think about agriculture, their minds often go straight to food production.
+Even within the description of the iGEM Village "Agriculture," the focus is primarily on improving food systems. However, agriculture encompasses so much more than just food. It provides us with fibers like cotton, pharmaceuticals such as morphine and cancer therapies, fragrances from roses and lavender, biofuels, and even construction materials like bamboo. Another critical area is the cultivation of rubber trees for natural rubber production. Through our project, we aim to raise awareness of the diverse and vital roles agriculture plays in our lives, highlighting humanity's deep dependence on these varied agricultural sectors.
+
+
+<section The Status Quo – The Rubber Tree>
+
+<i H. brasiliensis> trees are typically planted at a density of around 550 trees per hectare. After planting, the trees require about 6 to 7 years of growth before they can be tapped for latex extraction. Once mature, they provide latex for approximately 20 to 30 years before productivity declines, necessitating replanting. On average, these plantations produce around 1,500 kilograms of latex per hectare annually, though this can vary widely based on climate, cultivars, and agricultural practices.
+
+
+Proper management practices – such as fertilization, disease control, and canopy maintenance – are crucial for maintaining tree health and optimizing yields. However, these practices often rely on chemical inputs like pesticides and fertilizers, which pose significant environmental risks. Disease outbreaks, such as South American Leaf Blight (SALB) and leaf fall diseases, can cause substantial economic losses, prompting many plantations to depend heavily on pesticides. This extensive use of chemicals exacerbates soil and water pollution, with potential long-term effects on human health and biodiversity.
+
+
+<section Dandelion Cultivation and Agricultural Practices>
+
+Despite its potential, large-scale cultivation of the russian dandelion (<i Taraxacum kok-saghyz>, TKS)
+has yet to be fully realized.
+Pilot projects and breeding programs are underway in several countries, including the U.S., Canada, Germany, the Netherlands, Spain, and China. The plant is adaptable to various soils and environmental conditions but thrives in temperate climates with high moisture and humus content. Its tolerance to salt, cold, and drought makes it suitable for diverse regions.
+
+
+Research suggests that a planting density between 2.47 and 4.94 million plants per hectare balances rubber yield and root size. Higher densities promote faster soil coverage but reduce root size, lowering yields. Achieving this balance is key, as rubber yield depends on both root biomass and rubber concentration. Current trials yield 400 to 900 kg of natural rubber per hectare in six months without overwintering. However, to compete with traditional sources, TKS must achieve yields exceeding 1,000 kg/ha, a benchmark not yet consistently met.
+
+
+<subsection Challenges>
+
+Through our human practices activities with dandelion breeders and farmers, we gained valuable insights into key real-world challenges that were not evident in the scientific literature. This underscores the importance of maintaining ongoing discussions with key stakeholders.
+
+
+One of the main agronomic challenges we learned about for TKS cultivation is effective weed control.
+In contrast to native Taraxacum species, TKS has limited competitive ability against local weeds. Weed regulation is particularly critical in the early growth stages, as the plant's leaves form a rosette structure close to the soil surface, which makes it slow to establish complete soil coverage. This delay allows weeds to thrive, and chemical weed control is often necessary until the rosettes expand enough to naturally suppress weed growth. Determining the optimal planting density is crucial to accelerate soil coverage and minimize the need for weed management.
+
+
+Another significant limitation in scaling up TKS cultivation is the small seed size, which poses challenges for standard sowing practices. The seeds require shallow planting, but handling them efficiently with conventional farming equipment has proven difficult, reducing the effectiveness of large-scale sowing. Mechanizing both the sowing and harvesting processes is crucial for improving the scalability of TKS cultivation.
+
+
+A specialized harvesting machine for dandelions has already been developed, which resembles a vacuum cleaner. This machine takes advantage of the natural ability of dandelion seeds to fly, harvesting them while airborne.
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/agriculture/dandelion-vacuum.jpg> <caption <b Figure 1>: Harvesting machine for dandelion.>>
+
+
+However, this characteristic limits the cultivation conditions for seed production, as windy regions are not suitable for efficient harvesting.
+
+
+In an interview with Dr. Eickmeyer, we also learned that modifications to leaf and root structures – either through selective breeding or genetic engineering – would enhance the plant's suitability for mechanized harvesting, boosting yield and reducing labor costs. While there has been progress in TKS cultivation, key challenges such as achieving the necessary yield thresholds, effective weed control, and further mechanization must be addressed for TKS to become a viable alternative in the natural rubber market.
+
+
+<subsection Advantages of Dandelion Cultivation>
+
+Dandelion cultivation, while presenting challenges, also offers several promising advantages. One key benefit is its rapid growth, allowing for harvest within a year, unlike rubber trees that take much longer to mature. If the plant architecture is optimized, dandelions could be harvested using automated, mechanized processes, a feat that is not feasible for rubber tree cultivation.
+
+
+Additionally, dandelion can supplement crop rotation, as it does not overly deplete soil nutrients or require significant fertilizer input.
+
+
+Beyond its agricultural benefits, Russian dandelion is also a valuable food source for insects, contributing to increased biodiversity. Its potential for local production in various regions of the world further enhances its appeal as a sustainable alternative for natural rubber.
+
+
+<subsection Implementation to Our Project>
+
+Throughout our project, we gained valuable insights into agricultural practices and the unique challenges faced by non-model crops like dandelion in real-world applications. It was only through these discussions and learnings that we were able to define a project goal that addresses a tangible problem with practical implications. As a result, we made it our primary objective to develop the genetic tools necessary to re-engineer the plant architecture of dandelion, adapting it to meet the specific agricultural needs discussed earlier, such as mechanized harvesting and flower synchronization.
+This approach ensures that our project directly contributes to making dandelion a more viable crop for sustainable natural rubber production.

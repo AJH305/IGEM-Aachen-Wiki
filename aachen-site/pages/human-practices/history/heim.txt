@@ -1,0 +1,50 @@
+<header
+    <title Dr. Susanne Heim>
+    <subtitle Historian – Specialized Research on Rubber Production in Nazi Germany>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/history.webp>
+    <parent /human-practices/history>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/history/heim/susanne-heim-videocall-all.webp> <width 20>>
+
+
+<quote <text I think that it is very important to be aware of where the knowledge you are building your research on comes from and under which conditions it was gained.> <author Dr. Susanne Heim>>
+
+
+<section Reason for Contact>
+We were very happy that we had the chance to interview Susanne Heim as she is the expert in the field of the dandelion usage of the National socialists. Not only did
+<l <path /human-practices/history/blumberg> <content Dr. Mareike Blumberg>> recommend reaching out to her, but also was it an inspirational example
+<l <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>> gave us when he worked with Dr. Susanne Heim together.
+
+
+
+<section Most Significant Points>
+
+<subsection History Matters>
+Understanding the historical background of research, especially when it involves unethical origins, is crucial. Dr. Heim stressed the need to be aware of where and under what conditions knowledge was developed.
+
+
+Dr. Heim emphasized to reflect upon the circumstances of past research. During the discussion with her, we realized that within the public opinion things are barely reflected that deeply nor set apart from other things. Thus, we developed the idea of stepping out to the public and would like to come in a dialog with them upon using knowledge that was gained under unethical conditions.
+
+
+<subsection Awareness of Previous Research / Moral Aspects of Science>
+Susanne Heim highlighted the importance of integrating general knowledge in scientific research. Thus, she highlighted that interdisciplinary collaboration is essential for addressing complex issues as moral contemplations. This might include reflecting on the condition of the development of knowledge. Due to Susanne Heim's personal experience in working interdisciplinary with scientists of all fields she encouraged us to work with aspects of research that are general knowledge and to think outside the box. Even though she was aware there is still a certain limitation to it as scientists are not trained for research within the humanitarian sector. Thus, she highlighted the importance of working interdisciplinary on projects as we do.
+
+
+<subsection Ethical Reflection of Our Project>
+By working with <i Taraxacum kok-saghyz> as we did it is important to reflect upon its history as the research was mainly established by the Nazis in the German scholar. Thus, Susanne Heim highlighted the importance of awareness of the circumstance of research done about the topics:
+"I think that it is very important to be aware of where the knowledge you are building your research on comes from and under which conditions it was gained. […] But after all, you cannot withdraw the state of knowledge. And even if the findings were made under unethical conditions, the question remains: is it possible to banish knowledge even if wanted from the research?"
+
+
+Susanne Heim's advice has guided us to seek expert assessments as with
+<l <path /human-practices/history/koessler> <content Gottfried Kößler>> and address these ethical considerations thoughtfully.
+
+
+<section Inclusion in Our Project>
+After talking to Susanne Heim we realized how important it is not only to show sensibility and responsibility as scientists regarding social and historical dimensions. Thus, we were inspired by Susanne Heim to follow her expertise and started working on our
+<l <path /human-practices/social> <content Social Consequences>> part. Further we wanted to include the perspective of
+<l <path /human-practices/social/magzieva> <content Kamila Magzieva and Sulushash Magzieva>> from the NGO KZ Rubber in Kazakhstan.
+
+
+We are very thankful that Susanne Heim took the time for this interview. It gave us an incredible inside view into the responsibilities that come with history.

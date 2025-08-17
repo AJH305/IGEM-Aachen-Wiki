@@ -1,0 +1,43 @@
+<header
+    <title Jonas Dallinger>
+    <subtitle Advisor Sustainable Supply Chains and Standards from the German Agency for International Cooperation (GIZ)>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/social/resize-social-header-1.webp>
+    <parent /human-practices/social>
+>
+
+
+<quote <text The smaller the producer, the greater the vulnerability.> <author Jonas Dallinger>>
+
+
+<section Reason for Contact>
+We contacted Jonas Dallinger from GIZ (Deutsche Gesellschaft für Internationale Zusammenarbeit – German Society for International Cooperation) to gain insights into the social, environmental, and sustainability aspects of natural rubber production. Jonas Dallinger is involved in projects that focus on improving rubber cultivation in Indonesia, where GIZ, in partnership with companies like Continental, has developed a fully traceable rubber supply chain. This partnership supports sustainable farming practices through a digital traceability system, ensuring transparency from cultivation in Indonesia to tyre production in Germany. Through their efforts, the GIZ has trained over 4,500 smallholder farmers in sustainable rubber cultivation, helping them produce higher-quality natural rubber while protecting local ecosystems. These improved practices allow farmers to earn higher prices for their crops and secure their livelihoods <webref <author GIZ> <title About the GIZ> <url https://www.giz.de/de/ueber_die_giz/1689.html>>.
+
+
+We reached out to Jonas Dallinger to gain insights into the current challenges faced in rubber production. Our goal was to understand the existing conditions in rubber cultivation and explore how our project, introducing an additional rubber source, could influence these dynamics.
+
+
+<section Most Significant Points>
+
+<subsection Vulnerability of Small Farmers>
+Rubber cultivation primarily occurs in tropical, developing regions, encompassing a range of producers from large plantations to vulnerable small-scale farmers. In Indonesia, small farmers face significant challenges, with many living below a "living income," which hinders their ability to meet essential needs such as education and healthcare. As Jonas Dallinger noted, "The smaller the producer, the greater the vulnerability." Economic difficulties are exacerbated by price fluctuations and a power imbalance in the supply chain, where small farmers often rely heavily on middlemen.
+
+
+<subsection Threats of Climate Change and Challenges from new Regulations>
+Climate change poses a growing threat to rubber farmers, as extreme weather events can lead to substantial crop losses. Dallinger emphasized the importance of adaptation, stating, "The effects of climate change can lead to crop losses."
+
+The rubber industry also faces increasing pressure to reduce its carbon footprint, particularly concerning deforestation, which is a significant issue in agricultural practices. Recent EU regulations regarding deforestation-free products present significant challenges for small farmers, who often lack the resources to demonstrate compliance. Dallinger highlighted that "mapping costs resources and money," effectively excluding farmers with limited means from the market. GIZ's training initiatives aim to improve the quality of rubber production, enabling farmers to secure better prices while adopting sustainable practices that protect the environment.
+
+
+<subsection Importance of Sustainable Practices>
+To foster sustainability, GIZ promotes agroforestry and intercropping methods that enhance biodiversity and improve soil health. For example, by planting crops like bananas or coffee between rubber trees, farmers can diversify their income and create a more resilient farming system. Dallinger described some rubber plantations as "a bit of a wild, almost jungle with rubber trees", indicating a more diverse ecosystem. Additionally, reducing the use of pesticides and herbicides is crucial for ensuring long-term sustainability in rubber farming.
+
+
+<section Inclusion in Our Project>
+We are very grateful to Jonas Dallinger for taking the time for this interview. In exploring local alternatives to natural rubber, such as dandelion, it's essential to understand the conditions under which rubber from <i Hevea brasiliensis> is cultivated. Natural rubber is a vital livelihood for many inhabitants of developing countries, particularly in Indonesia and India.
+
+Key challenges that the majority of rubber farmers face include the threat of climate change to <i Hevea brasiliensis>, which affects yields, and compliance with supply chain regulations like the EU's deforestation-free policies, which many smallholders struggle to meet. Initiatives from organizations like GIZ focus on training local farmers in sustainable practices, improving rubber quality, and promoting environmental stewardship.
+
+Our research aims to raise awareness of these issues, emphasizing that dandelion rubber should complement, not replace, traditional rubber. We aspire to diversify the rubber economy, enhancing benefits for all stakeholders while safeguarding the livelihoods of rubber farmers. Therefore, it is crucial for our project to consider these dynamics to avoid jeopardizing farmers' livelihoods.
+
+
+To deepen our understanding of the social context, we engaged with <link <path /human-practices/social/hoermann> <content Stefan Hörmann from Fair Rubber>>, who provided insights into the complexities of the rubber supply chain and the challenges faced by farmers. Our interview with <link <path /human-practices/challenges/pruefer> <content Prof. Dirk Prüfer>> also inspired us to consider the broader picture and the social consequences that our research can have.

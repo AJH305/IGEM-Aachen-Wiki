@@ -1,0 +1,48 @@
+<header
+    <title Dr. Veronika Beer – Association of the German Rubber Industry (wdk)>
+    <subtitle Head of the Sustainable Development Department>
+    <image https://static.igem.wiki/teams/5088/wiki/images/human-practices/economic-stakeholders/resize-economic-header-1.webp>
+    <parent /human-practices/economic-stakeholders>
+>
+
+
+<image <url https://static.igem.wiki/teams/5088/wiki/images/human-practices/economic-stakeholders/beer-visit.webp> <width 30>>
+
+
+<section Reason for Contact>
+We were happy that we had the chance to talk to Dr. Veronika Beer from the Association of the German Rubber Industry (wdk). We were recommended to the association by the Federal Ministry for Economic Affairs and Climate Action.
+
+
+<section Most Significant Points>
+
+<subsection Importance of Natural Rubber>
+In the European Union (EU) and in Germany, natural rubber is primarily used in tire manufacturing but also various everyday products like transportation and industrial sectors. Dr. Veronika Beer highlighted that "the world would simply come to a standstill" without natural rubber highlighting its importance:
+
+
+"In Germany, rubber is actually the only raw material recognized as critical that is organic and not a mineral. Because it is absolutely essential for certain applications where there is no alternative. [...] Natural rubber is systemically relevant."
+
+
+<subsection Sustainability>
+Dr. Veronika Beer highlighted that sustainability is a very complex issue which has to be examined from both ecological and social perspectives. This will be staged in the following:
+
+
+<subsubsection Collection of Data>
+Ecologically, the carbon footprint and land use associated with natural rubber production are significant concerns. However, obtaining accurate data on the carbon footprint is challenging due to the multifaceted nature of the process. For example, some calculations include transportation emissions, while others do not, making it difficult to contextualize the data. This raises the question of whether such measurements are even useful, as one expert described the situation as a "huge problem".
+
+
+<subsubsection New EU Deforestation Regulation (EUDR)>
+According to Dr. Veronika Beer the EU Deforestation Regulation presents challenges, as synthetic rubber can only partially replace natural rubber. Even then, it is questionable whether this replacement is more sustainable. There is no commercially viable alternative that offers the same durability as natural rubber.
+
+
+Producing rubber domestically in Germany could offer ecological benefits, such as reducing transportation distances, said Dr. Veronika Beer. Beyond sustainability, supply security is also a critical factor. Local cultivation reduces the risk of supply chain disruptions, ensuring that production can continue locally.
+
+
+There could be a shift in sources of supply due to the EUDR, but it is important to consider that each type of rubber has its own unique properties. Producers would need to adjust their formulas to accommodate these differences, requiring a consistent supply of raw materials. For more information regarding this see our interview with <link <path /human-practices/economic-stakeholders/venz> <content Continental>>.
+
+
+<subsubsection Social Aspects>
+As social aspects contribute to the consideration of Sustainability. The association works on improving the situations of Human and Children Rights. For example by supporting the Fair Rubber initiative. This association supports, according to Dr. Veronika Beer, projects that have the potential to help the people directly. For more information reading this see our interview with <link <path /human-practices/social/hoermann> <content Stefan Hörmann from Fair Rubber>>.
+
+<section Inclusion in Our Project>
+We learn how significant the rubber production is and how crucial an error in the supply chain would be. Through further interviews with Fair Rubber and continental we could see how multilayered this project is.
+We are very thankful that Dr. Veronika Beer took the time for this interview. It gave us an incredible inside view into the world of rubber beyond the laboratory.

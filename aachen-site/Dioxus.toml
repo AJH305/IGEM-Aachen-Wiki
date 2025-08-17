@@ -1,0 +1,24 @@
+[application]
+
+# App (Project) Name
+name = "aachen-site"
+
+# resource (assets) file folder
+asset_dir = "assets"
+
+[web.app]
+
+# HTML title tag content
+title = "Aachen - iGEM 2025"
+
+base_path = "aachen"
+
+[web.watcher]
+
+# when watcher trigger, regenerate the `index.html`
+reload_html = true
+
+index_on_404 = true
+
+# which files or dirs will be watcher monitoring
+watch_path = ["src", "assets"]

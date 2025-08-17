@@ -1,0 +1,150 @@
+<header <title Credits & Licenses> >
+
+Without the amazing work of open source contributors, the digital world as we know it wouldn't be possible.
+
+This website is no exception, as it directly and indirectly uses the work of many other people.
+
+Since listing all the indirect dependencies would be far too much, we at least list the direct dependencies used to create this website.
+
+<table
+    <row Name | Details | License>
+    <row
+        <elink <url https://fontawesome.com/> <content Font Awesome>> |
+        Font Awesomes free web fonts is used to display icons |
+        <elink <url https://github.com/FortAwesome/Font-Awesome/blob/6.x/LICENSE.txt> <content SIL OFL 1.1 License>>
+    >
+    <row
+        <elink <url https://www.jetbrains.com/lp/mono/> <content JetBrains Mono>> |
+        JetBrains Mono is used to display monospaced text |
+        <elink <url https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt> <content SIL OFL 1.1 License>>
+    >
+    <row
+        <elink <url https://rsms.me/inter/> <content Inter>> |
+        Inter is used to display text |
+        <elink <url https://raw.githubusercontent.com/rsms/inter/v4.0/LICENSE.txt> <content SIL OFL 1.1 License>>
+    >
+    <row
+        <elink <url https://earth.google.com/> <content Google Earth>> |
+        Google Earth is the source for two images on the landing page |
+        <elink <url https://about.google/brand-resource-center/products-and-services/geo-guidelines/#google-earth> <content Attribution Required>>
+    >
+    <row
+        <elink <url https://elements.envato.com/> <content Envato>> |
+        Envato is the source of the stock footage used on this website |
+        <elink <url https://elements.envato.com/license-terms> <content Various>>
+    >
+    <row
+        <elink <url https://tailwindcss.com/> <content TailwindCSS>> |
+        TailwindCSS is used for styling |
+        <elink <url https://github.com/tailwindlabs/tailwindcss/blob/next/LICENSE> <content MIT License>>
+    >
+    <row
+        <elink <url https://plotly.com/> <content Plotly>> |
+        Plotly is used to render interactive plots |
+        <elink <url https://github.com/plotly/plotly.js/blob/master/LICENSE> <content MIT License>>
+    >
+    <row
+        <elink <url https://archive.ics.uci.edu/dataset/53/iris> <content Iris>> |
+        The iris dataset is used for exemplary plots |
+        <elink <url https://archive.ics.uci.edu/dataset/53/iris> <content Creative Commons Attribution 4.0 International License>>
+    >
+    <row
+        <elink <url https://dioxuslabs.com/> <content Dioxus>> |
+        Dioxus is the library used to build this website |
+        <elink <url https://github.com/DioxusLabs/dioxus/blob/main/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/DioxusLabs/dioxus/blob/main/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/rustwasm/wasm-bindgen/tree/main/crates/web-sys> <content web-sys>> |
+        web-sys is used for low-level interactions with web APIs |
+        <elink <url https://github.com/rustwasm/wasm-bindgen/blob/main/crates/web-sys/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/rustwasm/wasm-bindgen/blob/main/crates/web-sys/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/dtolnay/quote> <content quote>> |
+        quote is used for page generation |
+        <elink <url https://github.com/dtolnay/quote/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/dtolnay/quote/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/dtolnay/proc-macro2> <content proc-macro2>> |
+        proc-macro2 is used for page generation |
+        <elink <url https://github.com/dtolnay/proc-macro2/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/dtolnay/proc-macro2/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/dtolnay/syn> <content syn>> |
+        syn is used for page generation |
+        <elink <url https://github.com/dtolnay/syn/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/dtolnay/syn/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/dtolnay/thiserror> <content thiserror>> |
+        thiserror is used for page parsing |
+        <elink <url https://github.com/dtolnay/thiserror/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/dtolnay/thiserror/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/winnow-rs/winnow> <content winnow>> |
+        winnow is used for page parsing |
+        <elink <url https://github.com/winnow-rs/winnow/blob/main/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/Keats/validator> <content validator>> |
+        validator is used for page parsing |
+        <elink <url https://github.com/Keats/validator/blob/master/LICENSE> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/rust-lang/regex> <content regex>> |
+        regex is used for page parsing |
+        <elink <url https://github.com/rust-lang/regex/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/rust-lang/regex/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/BurntSushi/walkdir> <content walkdir>> |
+        walkdir is used for page parsing |
+        <elink <url https://github.com/BurntSushi/walkdir/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/matklad/once_cell> <content once_cell>> |
+        once_cell is used for reference handling |
+        <elink <url https://github.com/matklad/once_cell/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/matklad/once_cell/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/serde-rs/serde> <content serde>> |
+        serde is used for reference handling |
+        <elink <url https://github.com/serde-rs/serde/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/serde-rs/serde/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/serde-rs/json> <content serde_json>> |
+        serde_json is used for reference handling |
+        <elink <url https://github.com/serde-rs/json/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/serde-rs/json/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/seanmonstar/reqwest> <content reqwest>> |
+        reqwest is used for reference handling |
+        <elink <url https://github.com/seanmonstar/reqwest/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/seanmonstar/reqwest/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/pelikan-io/rustcommon> <content ratelimit>> |
+        ratelimit is used for reference handling |
+        <elink <url https://github.com/pelikan-io/rustcommon/blob/main/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/pelikan-io/rustcommon/blob/main/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/la10736/rstest> <content rstest>> |
+        rstest is used for testing |
+        <elink <url https://github.com/la10736/rstest/blob/master/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/la10736/rstest/blob/master/LICENSE-MIT> <content MIT License>>
+    >
+    <row
+        <elink <url https://github.com/rust-pretty-assertions/rust-pretty-assertions> <content pretty_assertions>> |
+        pretty_assertions is used for testing |
+        <elink <url https://github.com/rust-pretty-assertions/rust-pretty-assertions/blob/main/LICENSE-APACHE> <content Apache License 2.0>>,
+        <elink <url https://github.com/rust-pretty-assertions/rust-pretty-assertions/blob/main/LICENSE-MIT> <content MIT License>>
+    >
+>

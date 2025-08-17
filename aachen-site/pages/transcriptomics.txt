@@ -1,0 +1,387 @@
+<header
+    <title In Silico Part Identification>
+    <subtitle Identification of Novel Endogenous Regulatory Parts Using Transcriptomics>
+    <image https://static.igem.wiki/teams/5088/wiki/hero-header/transcriptomics-min.jpg>
+>
+
+<section Abstract>
+
+<i Taraxacum kok-saghyz> (TKS), commonly known as the Russian dandelion, shows great potential as a sustainable alternative source of natural rubber. However, scaling up TKS cultivation faces significant challenges, particularly in the genetic engineering needed to optimize this crop for large-scale production. Current efforts are hindered by a reliance on a limited set of heterologous genetic parts, restricting the ability to finely control gene expression essential for complex trait engineering.
+
+
+To overcome this limitation, we developed a comprehensive toolkit of endogenous constitutive regulatory elements for TKS. We built a computational pipeline designed to identify regulatory elements with stable and consistent expression patterns, which integrates and analyzes publicly available transcriptomic data across multiple tissue types and developmental stages. By performing statistical analyses focusing on the mean and variance of gene expression across samples, we selected candidates exhibiting high mean expression and low-variance-traits indicative of strong and ubiquitous promoters suitable for diverse applications.
+
+
+These parts were cloned and assembled into a Modular Cloning (MoClo)-based toolbox, facilitating their use in TKS genetic engineering. The availability of these endogenous parts enhances the capacity for nuanced and refined genetic modifications, enabling more sophisticated engineering efforts to establish TKS as a viable and sustainable source of natural rubber.
+
+
+The methodologies developed in this study offer a foundation for future identification of regulatory elements, including tissue-specific and developmentally regulated ones. This work not only fills a critical technical gap but also contributes to the broader objective of advancing sustainable bioproduction through plant biotechnology. Furthermore, it serves as a valuable resource for future iGEM teams, offering tools that are not only applicable to rubber production but also highly useful for any projects involving dandelion as a novel chassis.
+
+<section Introduction>
+<subsection Motivation>
+<i Taraxacum kok-saghyz> (TKS), commonly known as the Russian dandelion, holds significant promise as a sustainable source of natural rubber <doi 10.1016/j.tibtech.2007.08.009>. However, scaling up TKS cultivation to meet the growing demand for natural rubber faces <b several challenges> <doi 10.1038/s41598-024-54862-8>.
+
+
+In discussions with key stakeholders, such as dandelion breeder <l <path /human-practices/implementation/eickmeyer> <content Dr. Fred Eickmeyer>>, it became clear that improving agricultural traits – such as larger seed size, synchronized flowering, enhanced seed germination rates, and adapted leaf morphology – is essential to overcoming current obstacles in cultivation and harvesting.
+
+
+To gain deeper insights into how to engineer these traits, we consulted with experts like <l <path /human-practices/challenges/pruefer> <content Prof. Dr. Dirk Prüfer>>, a specialist in dandelion molecular biology. These discussions underscored a critical bottleneck in ongoing genetic engineering efforts: <b TKS lacks the necessary basic regulatory parts> for engineering complex traits. Our literature review confirmed this, revealing that most genetic constructs in TKS rely heavily on a limited set of regulatory elements – primarily the Cauliflower mosaic virus 35S (CaMV 35S) promoter and the nopaline synthase (NOS) terminator (Table 1).
+
+
+
+<table
+    <row Part type | Part name | Origin | References>
+    <row Promoter + 5'UTR | 35S | <i Cauliflower mosaic virus> | <refs <doi 10.1016/j.phytochem.2012.04.015> <doi 10.1016/j.xinn.2022.100345> <doi 10.1111/pbi.12672> <doi 10.3390/molecules24152703> <doi 10.3389/fpls.2023.1228961> <doi 10.1093/jxb/erz512>> >
+    <row Promoter + 5'UTR | NOS | <i Agrobacterium tumefaciens> | <doi 10.1016/j.phytochem.2012.04.015>>
+    <row Promoter + 5'UTR | PEP16 | <i Hevea brasiliensis> | <doi 10.1038/s41598-020-67328-4> >
+    <row Promoter + 5'UTR | Ubiquitin4-2 | <i Petroselinum crispum> | <doi 10.1371/journal.pone.0217454> >
+    <row Promoter | UBQ1 | <i Arabidopsis thaliana> | <doi 10.1016/j.xinn.2022.100345>>
+    <row Promoter | U6-26 | <i Arabidopsis thaliana> | <doi 10.1016/j.xinn.2022.100345>>
+    <row Promoter | CPTL1 | <i Taraxacum kok-saghyz> | <doi 10.1111/tpj.14471> >
+    <row 3'UTR | 35S | <i Cauliflower mosaic virus> | <refs <doi 10.1016/j.phytochem.2012.04.015> <doi 10.1016/j.xinn.2022.100345> <doi 10.1111/pbi.12672> <doi 10.3390/molecules24152703> <doi 10.3389/fpls.2023.1228961> <doi 10.1093/jxb/erz512>> >
+    <row 3'UTR | NOS | <i Agrobacterium tumefaciens> | <doi 10.1016/j.phytochem.2012.04.015> >
+    <row 3'UTR | UBQ1 | <i Arabidopsis thaliana> | <doi 10.1016/j.xinn.2022.100345> >
+    <row 3'UTR | 3A | <i Pisum sativum> | <doi 10.1371/journal.pone.0217454> >
+    <caption <b Table 1>: Regulatory elements identified in T. kok-saghyz literature.>
+>
+
+
+Recognizing the need for a more diverse set of basic regulatory parts, such as promoters and untranslated regions (UTRs), we set out to design a <l <path /part-collection> <content comprehensive toolbox>> to support ambitious engineering efforts in TKS.
+
+
+One of the key decisions we faced was selecting the type of regulatory elements to include in our toolbox. We deliberated whether to design synthetic regulatory sequences, characterize well functioning parts from other organisms, or to focus on endogenous elements native to TKS.
+
+
+Our discussions with several experts led us to ultimately choose endogenous parts. This decision was mainly driven by proposed <l <path /human-practices/legal-political/political> <content changes to European Union (EU) regulations>> regarding genetically modified organisms (GMOs). The EU Parliament is considering exempting certain plants developed through New Genomic Techniques (NGTs) – specifically NGT 1 plants, which are equivalent to conventionally bred varieties – from existing GMO laws. The NGT 1 group would include plants developed using methods such as cisgenesis. To align with these potential regulatory shifts and ensure that these engineered plants could be used within the EU, we chose to focus on developing <b endogenous regulatory elements>.
+
+
+<subsection Design Strategy>
+To achieve our goal of developing a comprehensive toolbox of endogenous parts for TKS, it was necessary to start with a suitable reference genome. To our surprise, a chromosomal-level genome assembly of <i T. kok-saghyz> was already available <doi 10.1007/s11427-021-2033-2>, providing additional basic annotations for both coding sequences (CDS) and UTRs (<el <url https://ngdc.cncb.ac.cn/gwh/Assembly/19732/show> <content GWH:19732>>). The total genome size of TKS is approximately 1.1 Gbp, containing roughly 47,000 protein-coding sequences distributed across eight chromosomes. The table below highlights the distribution of protein-coding genes and pseudogenes across the chromosomes, giving us a better understanding of the genomic architecture of TKS.
+
+
+<table
+    <row ChrID | Protein | Pseudogene | Total>
+    <row chr1 | 6,686 | 1,354 | 8,040>
+    <row chr2 | 7,384 | 1,293 | 8,677>
+    <row chr3 | 6,499 | 1,231 | 7,730>
+    <row chr4 | 5,691 | 1,044 | 6,735>
+    <row chr5 | 4,228 | 848 | 5,076>
+    <row chr6 | 4,404 | 841 | 5,245>
+    <row chr7 | 4,992 | 915 | 5,907>
+    <row chr8 | 5,522 | 1,120 | 6,642>
+    <caption <b Table 2>: Overview of the chromosomal assembly and genomic architecture of <i T. kok-saghyz>. The table presents the number of protein-coding genes and pseudogenes distributed across each of the eight chromosomes.>
+>
+
+
+The availability of this chromosomal-level assembly, along with its annotations, was an invaluable resource in guiding our search for regulatory elements. However, this data alone could not provide the quantitative information on gene expression required to design functioning promoters and UTRs.
+
+
+To address this need, we sought out raw datasets that would allow us to quantify gene expression levels across different tissues (and ideally developmental stages), focusing on sources such as RNA-Seq or proteomics data.
+
+
+After an extensive search for publicly available data, we identified a suitable RNA-Seq dataset from the <i Genome Sequencing Archive at the China National Center for Bioinformation> (<el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851> <content GSA:CRA003851>>) <doi 10.1093/nsr/nwx101>. This dataset provided raw sequencing runs across various tissues and developmental stages, making it particularly well suited for our subsequent analysis and regulatory part design (Figure 1).
+
+
+<img <url https://static.igem.wiki/teams/5088/wiki/lab/transcriptomics/samples.png> <caption <b Figure 1:> Illustration of plant developmental stages and tissues used in the RNA-seq study <doi 10.1093/nsr/nwx101>. The left side shows growth at 1.5 and 3 months, while the right side shows a 7-month-old plant. Sampled tissues include leaf, lateral root, main root, and stem for the 1.5- and 3-month-old plants, and flowers, laticifer, peduncle, and seeds for the 7-month-old plants.>>
+
+
+Inspired by the methodology from the study "<i A Suite of Constitutive Promoters for Tuning Gene Expression in Plants>" <doi 10.1021/acssynbio.3c00075>, which successfully leveraged RNA-Seq data to build a promoter library for <i Arabidopsis thaliana>, we <b adapted and expanded this strategy for <i T. kok-saghyz>>. The core of our approach was <b integrating transcriptomics data> into a computational pipeline designed to identify promoters with consistent expression across tissues and developmental stages.
+
+
+A critical part of our approach was the statistical analysis of gene expression data, particularly focusing on both the mean and variance of expression levels across various samples. Promoters associated with high mean expression were considered strong candidates for driving gene expression. At the same time, low variance across samples was crucial for ensuring that these promoters would provide reliable, stable expression across a variety of conditions – essential for their widespread utility in genetic engineering.
+
+
+Once the candidate genes were identified, we extracted their upstream regulatory regions, encompassing approximately 2 kilobases before the start codon. These regions likely contained the core promoter elements and critical cis-regulatory sequences responsible for the observed gene expression patterns <doi 10.34133/bdr.0013>. By focusing on these upstream regions, we aimed to capture the key elements required for robust and stable gene expression in <i T. kok-saghyz>.
+
+
+For the design of 3'UTR/terminator sequences, we utilized the corresponding annotated sequences from the reference genome. To ensure we captured essential regulatory elements like far upstream elements (FUE), near upstream elements (NUE), and cleavage sites (CS), we extended these sequences by an additional 150bp downstream <doi 10.3389/fpls.2020.01252>.
+
+
+<section Identification of Constitutive Parts via Transcriptomics>
+<subsection TKS RNA-Sequencing Runs>
+
+The selected dataset comprised RNA-seq data from various tissue samples collected at different developmental stages. Specifically, the dataset included tissue samples from flowers, laticifer, peduncle, and seeds of seven-month-old plants. Additionally, it contained samples from leaf, lateral root, main root, and stem tissues of 1.5-month-old plants (Figure 1). These tissues were sampled again after three months, providing a comprehensive dataset of 12 biological samples, each with three technical replicates.
+
+
+The corresponding RNA-seq runs were performed using Illumina paired-end sequencing, generating approximately 400Gb of raw data across all samples and replicates <doi 10.1093/nsr/nwx101>.
+
+<table
+    <row Accession | Run ID | Tissue type | # fwd reads | # rev reads |# sum reads | Sum (bp)>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258985> <content CRR258985>> | FL1 | Flower | 29.874.013 | 29.874.013 | 59.748.026 | 7.468.503.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258986> <content CRR258986>> | FL2 | Flower | 34.301.297 | 34.301.297 | 68.602.594 | 8.575.324.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258987> <content CRR258987>> | FL3 | Flower | 37.529.839 | 37.529.839 | 75.059.678 | 9.382.459.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258988> <content CRR258988>> | LA1 | Latex | 47.950.938 | 47.950.938 | 95.901.876 | 11.987.734.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258989> <content CRR258989>> | LA2 | Latex | 27.005.095 | 27.005.095 | 54.010.190 | 6.751.273.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258990> <content CRR258990>> | LA3 | Latex | 26.476.213 | 26.476.213 | 52.952.426 | 6.619.053.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258991> <content CRR258991>> | PE1 | Peduncle | 37.958.635 | 37.958.635 | 75.917.270 | 9.489.658.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258992> <content CRR258992>> | PE2 | Peduncle | 30.583.366 | 30.583.366 | 61.166.732 | 7.645.841.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258993> <content CRR258993>> | PE3 | Peduncle | 34.582.260 | 34.582.260 | 69.164.520 | 8.645.565.000>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258994> <content CRR258994>> | SE1 | Seed | 34.973.742 | 34.973.742 | 69.947.484 | 8.743.435.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258995> <content CRR258995>> | SE2 | Seed | 31.254.091 | 31.254.091 | 62.508.182 | 7.813.522.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258996> <content CRR258996>> | SE3 | Seed | 31.108.709 | 31.108.709 | 62.217.418 | 7.777.177.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258997> <content CRR258997>> | ML1 | (Mature) Leaf | 41.697.991 | 41.697.991 | 83.395.982 | 10.424.497.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258998> <content CRR258998>> | ML2 | (Mature) Leaf | 32.273.525 | 32.273.525 | 64.547.050 | 8.068.381.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR258999> <content CRR258999>> | ML3 | (Mature) Leaf | 24.191.509 | 24.191.509 | 48.383.018 | 6.047.877.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259000> <content CRR259000>> | MLR1 | (Mature) lateral root | 34.463.642 | 34.463.642 | 68.927.284 | 8.615.910.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259001> <content CRR259001>> | MLR2 | (Mature) lateral root | 30.173.619 | 30.173.619 | 60.347.238 | 7.543.404.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259002> <content CRR259002>> | MLR3 | (Mature) lateral root | 37.756.362 | 37.756.362 | 75.512.724 | 9.439.090.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259003> <content CRR259003>> | MMR1 | (Mature) main root | 41.498.841 | 41.498.841 | 82.997.682 | 10.374.710.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259004> <content CRR259004>> | MMR2 | (Mature) main root | 39.569.594 | 39.569.594 | 79.139.188 | 9.892.398.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259005> <content CRR259005>> | MMR3 | (Mature) main root | 34.654.652 | 34.654.652 | 69.309.304 | 8.663.663.000>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259006> <content CRR259006>> | MS1 | (Mature) stem | 51.322.187 | 51.322.187 | 102.644.374 | 12.830.546.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259007> <content CRR259007>> | MS2 | (Mature) stem | 42.789.456 | 42.789.456 | 85.578.912 | 10.697.364.000>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259008> <content CRR259008>> | MS3 | (Mature) stem | 37.970.548 | 37.970.548 | 75.941.096 | 9.492.637.000>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259009> <content CRR259009>> | YL1 | (Young) leaf | 38.940.308 | 38.940.308 | 77.880.616 | 9.735.077.000>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259010> <content CRR259010>> | YL2 | (Young) leaf | 35.631.609 | 35.631.609 | 1.263.218 | 8.907.902.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259011> <content CRR259011>> | YL3 | (Young) leaf | 41.300.548 | 41.300.548 | 82.601.096 | 10.325.137.000>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259012> <content CRR259012>> | YLR1 | (Young) lateral root | 35.520.025 | 35.520.025 | 71.040.050 | 8.880.006.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259013> <content CRR259013>> | YLR2 | (Young) lateral root | 36.962.661 | 36.962.661 | 73.925.322 | 9.240.665.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259014> <content CRR259014>> | YLR3 | (Young) lateral root | 40.513.031 | 40.513.031 | 81.026.062 | 10.128.257.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259015> <content CRR259015>> | YMR1 | (Young) main root | 32.062.873 | 32.062.873 | 64.125.746 | 8.015.718.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259016> <content CRR259016>> | YMR2 | (Young) main root | 43.213.442 | 43.213.442 | 86.426.884 | 10.803.360.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259017> <content CRR259017>> | YMR3 | (Young) main root | 41.683.677 | 41.683.677 | 83.367.354 | 10.420.919.250>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259018> <content CRR259018>> | YS1 | (Young) stem | 35.883.991 | 35.883.991 | 71.767.982 | 8.970.997.750>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259019> <content CRR259019>> | YS2 | (Young) stem | 34.487.850 | 34.487.850 | 68.975.700 | 8.621.962.500>
+    <row <el <url https://ngdc.cncb.ac.cn/gsa/browse/CRA003851/CRR259020> <content CRR259020>> | YS3 | (Young) stem | 50.271.853 | 50.271.853 | 100.543.706 | 12.567.963.250>
+    <caption <b Table 3>: Overview of the RNA-sequencing runs we've used in our project. >
+>
+
+
+With this comprehensive dataset in hand, we set out to develop a robust analysis pipeline to process and interpret the RNA-seq data.
+
+<subsection Quality Assessment of RNA-Seq Data>
+While RNA-Seq is a powerful tool, raw sequencing data may have quality issues that can significantly distort results, leading to erroneous conclusions. As a result, it is crucial to perform comprehensive <b quality control> (QC) on the raw data before proceeding with further downstream analyses.
+
+
+To this end, we employed FastQC, a widely used software tool for quality control of high-throughput sequencing data. FastQC provides a comprehensive set of analyses that help identify potential issues in raw sequencing data before proceeding further <web <author Babraham Bioinformatics> <title FastQC A Quality Control tool for High Throughput Sequence Data> <url https://www.bioinformatics.babraham.ac.uk/projects/fastqc/>>. Its modular design allows for the assessment of various quality metrics, ensuring that any anomalies can be detected and addressed accordingly.
+
+<img <url https://static.igem.wiki/teams/5088/wiki/lab/transcriptomics/fastqc.png> <caption <b Figure 2:> Exemplary quality assessment of one run using FastQC. Plots shown are produced by the modules for A) per base sequence quality, B) per sequence quality scores, C) sequence duplication levels, D) per base sequence content and E) adapter content.>>
+
+
+One of the key modules in FastQC is the "<b per base sequence quality>" plot. This analysis displays the distribution of quality scores at each base position across all reads. In our assessment, the quality scores were consistently high, with Phred scores significantly above 28 across all positions in all sequencing runs (Figure 2A). High Phred scores indicate low probabilities of base-calling errors, suggesting that the sequencing data is reliable.
+
+
+The "<b per sequence quality scores>" module further supported these findings. This analysis evaluates the overall quality scores for each read individually. Our results showed that the majority of reads fell well within the upper quantile of sequence quality (Figure 2B), confirming that the sequencing runs were of high quality.
+
+
+We also examined the "<b sequence duplication levels>" (Figure 2C), which assesses the proportion of duplicate sequences in the library. High levels of duplication can be indicative of issues such as low library complexity, over-amplification during PCR, or insufficient starting material. In our data, we observed a substantial number of duplicated sequences. However, this is an expected outcome for RNA-Seq libraries. Due to the natural variation in transcript abundance, highly expressed genes generate more sequencing reads, leading to apparent duplication. This results in high overall duplication in this test and often produces peaks in the higher duplication bins. The vast majority of RNA-Seq data are analyzed without duplicate removal, as de-duplication is more likely to harm the analysis than provide benefits, even for paired-end data <doi 10.1038/srep25533>.
+
+
+The "<b per base sequence content>" module (Figure 2D) flagged deviations from the expected base composition, particularly in the initial bases of the reads. This result is typical for RNA-Seq data due to biases introduced during library preparation. The 'random' hexamer primers used for reverse transcription are not entirely random, leading to an enrichment of certain nucleotides at the beginning of the reads <doi 10.1093/nar/gkq224>. This bias does not adversely affect downstream analyses, as it is a well-understood and accounted-for phenomenon in RNA-Seq data processing.
+
+
+Lastly, the "<b adapter content>" module (Figure 2E) was examined to detect any residual adapter sequences that might not have been trimmed during preprocessing. Our analysis showed no adapter contamination across all sequencing runs.
+
+
+After completing the quality assessment of all sequencing runs, we verified that the raw RNA-Seq data is suitable for our analysis pipeline, with no evidence of common problems like signal decay, phasing errors, or overclustering artifacts.
+
+<subsection Quantifying Expression>
+
+Accurate quantification of gene expression was crucial for identifying potential regulatory elements in our toolbox. Given this critical importance of precise transcript quantification, we explored several transcriptomics pipelines, which can be broadly categorized into two main approaches: alignment-based and alignment-free methods (Figure 3).
+
+
+Initially, we investigated an alignment-based approach using a custom pipeline centered around the popular STAR aligner <doi 10.1093/bioinformatics/bts635>. Traditionally, RNA-seq analysis has involved mapping reads to a reference genome using splice-aware aligners like STAR, followed by quantification using tools such as featureCounts or HTSeq-count to generate the final expression matrix. However, after thorough testing, we became concerned that reliance on annotated splicing sites might introduce inaccuracies in quantification, particularly when annotations are incomplete or inaccurate – a common issue in non-model organisms like <i T. kok-saghyz>.
+
+
+With these concerns in mind, we turned to the literature to explore more recent approaches. We found that the field of transcriptomics has shifted towards using alignment-free tools like Kallisto and Salmon as standard practice. Common to all these tools is that they avoid base-to-base alignment of reads, which is the time-consuming step in alignment tools such as STAR and HISAT2. Alignment-free methods, in contrast, provide much faster quantification – typically more than 20 times faster – while also improving accuracy <doi 10.1186/s13059-015-0734-x>.
+
+
+Rather than relying on predefined annotated splicing sites, these tools operate directly on the transcriptome. Since alignment-free methods bypass the need for exact splicing site annotations, they are better suited for our approach, providing more accurate quantification of transcript abundance, particularly for novel or unannotated transcripts that may not be well represented in the genome annotation.
+
+<img <url https://static.igem.wiki/teams/5088/registry/illustrations/transcriptomics-pipeline-overview.jpg> <caption <b Figure 3:> Schematic overview of the RNA-seq differential expression analysis pipeline we constructed. The figure illustrates both the alignment-based method that was investigated and the alignment-free pipeline that we ultimately chose for the analysis. The alignment-based approach involves steps such as splice-aware alignment using STAR, while the alignment-free method utilizes Salmon for generating pseudocounts directly from the reference transcriptome. Both pipelines include steps for quality control, feature counting, and statistical analysis of differential gene expression using DESeq2.
+>>
+
+
+Given these findings, we selected Salmon <doi 10.1038/nmeth.4197> for our primary transcriptomic analysis (Figure 3). Using the assembled transcriptome, we created a reference index for Salmon, which then mapped and quantified the sequencing reads efficiently <doi 10.1093/nsr/nwx101>.
+
+One significant advantage of Salmon over similar tools is its use of modeling approaches, such as the Expectation-Maximization (EM) algorithm, to estimate transcript abundances while correcting for any sample-specific biases or factors. These sample-specific bias models are helpful when needing to account for known biases present in RNA-Seq data including:
+<list
+    <e GC bias>
+    <e positional coverage biases>
+    <e sequence biases at 5' and 3' ends of the fragments>
+    <e fragment length distribution>
+    <e strand-specific methods>
+>
+
+
+These biases can, if unaccounted for, lead to false positive rates in differential expression studies. Salmon's algorithm learns these sample-specific biases and incorporates them into the transcript abundance estimates, resulting in more accurate quantification.
+
+
+To leverage these advantages, we ran each sample with the additional parameters:
+<list
+    <e <i useVBOpt>: use variational Bayesian EM algorithm rather than the 'standard EM' to optimize abundance estimates (more accurate)>
+    <e <i seqBias>: enable to learn and correct for sequence-specific biases in the input data>
+>
+
+
+The resulting transcript abundance quantification, given as pseudocounts in transcripts per million (TPM), can directly be used in further downstream analysis.
+
+
+Following the quantification, we conducted additional quality control measures, which were aggregated using MultiQC <doi 10.1093/bioinformatics/btw354> to provide a comprehensive overview of both the data quality and the analytical workflow.
+
+<subsection Differential Gene Expression Analysis>
+
+To identify genes with stable and constitutive expression across different tissues, we performed differential gene expression analysis (DE) using DESeq2 <doi 10.1186/s13059-014-0550-8>, one of the most popular tools for analyzing differential gene expression from RNAseq data <doi 10.1016/j.csbj.2024.02.018>.
+
+
+For this, we imported the pseudocount data generated by Salmon into DESeq2 via the tximport package <doi 10.12688/f1000research.7563.2>. Before proceeding with differential expression analysis, it is crucial to <b normalize the counts> to ensure accurate comparisons of gene expression between samples. Normalization addresses various factors that can affect the comparability of gene expression data, including sequencing depth, gene length, and RNA composition.
+
+
+While Salmon provides normalized counts in the form of TPM, which account for gene length and sequencing depth, additional normalization is necessary to adjust for differences in RNA composition across samples. After reviewing the literature, we evaluated various normalization methods for our analysis (Table 4).
+
+<table
+    <row Normalization Method | Description | Accounted factors | Recommendations for use>
+    <row <b CPM> (counts per million) | Counts scaled by total number of reads | Sequencing depth | Gene count comparison between replicates of the same sample group; <b NOT for within sample comparisons or DE analysis>>
+    <row <b TPM> (transcripts per kilobase million) | Counts per length of transcript (kb) per million reads mapped | Sequencing depth and gene length | Gene count comparisons within a sample or between samples of the same sample group; <b NOT for DE analysis>>
+    <row <b RPKM/FPKM> (reads/fragments per kilobase of exon per million reads/fragments mapped) | Similar to TPM | Sequencing depth and gene length | Gene count comparisons between genes within a sample; <b NOT for between sample comparisons or DE analysis>>
+    <row DESeq2's <b median of ratios> | Counts divided by sample-specific size factors determined by median ratio of gene counts relative to geometric mean per gene | Sequencing depth and RNA composition | Gene count comparisons between samples and for <b DE analysis; NOT for within sample comparisons >>
+    <row EdgeR's <b trimmed mean of M values> | Uses a weighted trimmed mean of the log expression ratios between samples | Sequencing depth, RNA composition | Gene count comparisons between samples and for <b DE analysis; NOT for within sample comparisons >>
+    <caption <b Table 4>: Summary of popular count normalization methods in RNA-Seq, highlighting their key features, the factors they account for, and their recommended applications for either within-group comparisons or differential expression (DE) analysis. Table was adapted from <web <author M. Mistry, M. Piper, J. Liu, R. Khetani> <title hbctraining> <url https://zenodo.org/records/4783481>>.>
+>
+
+
+From these findings, we chose DESeq2's median of ratios method. To apply this approach, we converted the pseudocount data into a DESeqDataSet object, allowing DESeq2 to perform its built-in normalization process.
+
+
+Upon examining the DESeq2 object, we noticed a significant number of genes with zero counts across all samples. Since measurement noise tends to be more severe in low-expression genes, filtering out such genes is a common practice to increase the reliability of differentially expressed gene (DEG) detection <doi 10.1109/EMBC.2015.7319872>. By removing low-count genes, we can improve the power and accuracy of the analysis, as recommended by various DEG identification tools <refs <doi 10.1186/s13059-014-0550-8> <doi 10.1093/bioinformatics/btp616>>.
+
+
+Although DESeq2 can handle low counts by estimating gene-wise dispersion and applying shrinkage, filtering out genes with extremely low counts offers additional benefits. It reduces the dataset size, leading to lower memory requirements and faster analysis. Therefore, before proceeding, we filtered out genes with near-zero counts across all samples to streamline the process and ensure more robust results.
+
+
+After addressing normalization and filtering, we turned our attention to <b quality control> (QC) at both the <b sample and gene levels> to ensure the integrity of the data. An essential initial step in RNA-seq analysis is to assess the overall similarity between samples to determine whether they cluster according to expected biological conditions. This involves exploring which samples are similar or different, verifying if the observed patterns align with expectations, and identifying major sources of variation in the dataset.
+
+
+To evaluate sample similarity and detect any potential outliers, we performed <b principal component analysis (PCA)> and <b hierarchical clustering>. These methods allowed us to visualize the variance in our data and confirm that the major sources of variation corresponded to the biological samples rather than technical artifacts (Figure 4).
+
+<img <url https://static.igem.wiki/teams/5088/wiki/lab/transcriptomics/clustering.png> <caption <b Figure 4>: Sample-level QC for normalized count data. A) Principal component analysis (PCA) shows strong intra-group clustering and clear inter-group separation. B) Hierarchical clustering further confirms this separation. Additionally, the samples cluster according to the biological tissue types we expected. Sample abbreviations are taken from Table 3.>>
+
+
+In the PCA plot (Figure 4A), we observe strong intra-group clustering, with replicates grouping tightly together, indicating consistent expression profiles within each biological sample. Additionally, we see clear separation between different tissue types, which aligns with our expectation.
+
+
+Similarly, the hierarchical clustering heatmap (Figure 4B) reinforces these findings, as replicates cluster closely together while samples from different tissue types are clearly separated into distinct groups.
+
+
+This strong inter-sample separation is a good indication that the data <b effectively captures the biological differences> we aimed to study, without significant effects from technical noise.
+
+
+Both plots clearly show sample clusters that align with the expected biological tissue types. Specifically, we can distinguish three major clusters: in the top left corner of the PCA plot, we observe the leaf samples (young and mature), while on the right, there is a large cluster associated with the root samples, which includes both main and lateral roots, as well as stem samples in both young and mature conditions. At the bottom, we see the flower and seed samples clustered together, which is consistent with biological expectations.
+
+
+With these results in hand, we moved forward to begin identifying gene candidates for our toolbox. Our goal was to develop a plant part library mainly consisting of regulatory elements with a high dynamic range and ubiquitous expression across different tissues. To achieve this, we focused on maximizing the gene expression variance space, followed by filtering and constraining this space for elements with low gene expression variance. By doing so, we enriched the dataset with gene candidates that are likely to exhibit <b stable expression patterns across various developmental stages and tissue types>.
+
+
+We hoped that these enriched genes are likely to contain an abundance of cis-regulatory elements tuned for constitutive expression.
+Due to the conserved nature of many of these elements, they are more likely to display desirable regulatory activity across various plant species.
+
+
+To identify promising gene candidates, we applied <b regularized log (rlog)> and <b variance stabilizing transformations (VST)> to the data, both of which are standard methods in DESeq2 for reducing noise and stabilizing variance across expression values. These transformations remove the dependence of variance on the mean, particularly addressing the high variance of logarithm-transformed count data when the mean is low, ensuring more reliable downstream analysis.
+
+
+Next, we performed quantile filtering by selecting genes with mean expression levels in the top 95th percentile and expression variance below 30%. This stringent filtering process identified a subset of genes with the most stable expression profiles. These genes were then ranked by their coefficient of variation (variance/mean), resulting in a <b refined list of 764 unique genes> for further analysis (Figure 5).
+
+<img <url https://static.igem.wiki/teams/5088/wiki/lab/transcriptomics/mean-variance.png> <caption <b Figure 5>: Transcript mean vs. variance after applying regularized log (rlog) and variance stabilizing transformation (VST). Each point represents a single gene, with the x-axis showing the mean expression and the y-axis representing the variance across samples. The dashed lines indicate the thresholds for filtering: genes with high mean expression (above the 95th percentile) and low variance (below 30%) are highlighted in the purple shaded area for further selection.>>
+
+
+To further narrow down this list, we analyzed the selected genes for unwanted MoClo restriction sites both upstream and downstream of their coding regions. After this refinement step, we were left with a few hundred candidates. These genes were then inspected in greater detail to evaluate their potential use in our toolbox.
+
+<section Gene Annotation Transfer>
+After identifying a refined list of candidate genes exhibiting stable and constitutive expression profiles, our next objective was to investigate the functions of the associated proteins. This step was crucial for assessing the validity of our method and ensuring that our filtered selection included known housekeeping genes, which are consistently expressed across various tissues and are ideal sources for constitutive parts.
+
+
+To achieve this, we mapped the transcripts to the annotated genes within the chromosomal assembly of <i Taraxacum kok-saghyz>. While the genome assembly provided annotations for coding sequences, these were primarily limited to chromosomal-based nomenclature, comparable to those in <i A. thaliana> and <i S. cerevisiae>, lacking detailed information such as gene names or protein functions. This limitation posed a challenge for functional interpretation and further analysis.
+
+
+To gain deeper insights into the genes under study, we explored several annotation tools and ultimately selected eggNOG-mapper <refs <doi 10.1093/molbev/msab293> <doi 10.1093/nar/gky1085>> for functional annotation transfer. EggNOG-mapper is a bioinformatics pipeline and database that offers orthology assignments and functional annotations across a wide range of organisms, including plants. It identifies orthologous groups within species, enabling the inference of functional information based on homology.
+
+
+To achieve our goal, we extracted all coding sequences from the reference genome of TKS and used them as input for eggNOG-mapper. To ensure the annotations were both relevant and accurate, we limited the taxonomic scope to "Streptophyta" (land plants). Additionally, we fine-tuned parameters such as e-value thresholds, identity percentages, and coverage thresholds. For instance, we applied strict criteria, including an e-value cutoff of 0.001, a minimum sequence identity of 40%, and a minimum query and subject coverage of 20%. These settings improved the reliability of the orthologous assignments and functional predictions.
+
+
+By employing eggNOG-mapper, we obtained annotations for approximately 35,000 proteins, covering the majority of known genes in <i T. kok-saghyz>. The pipeline provided not only the predicted protein names but also functional information through the assignment of Gene Ontology (GO) terms and KEGG pathways. To support future iGEM teams and researchers working with TKS and related projects, we have made all of these annotations publicly available on our <el <url https://gitlab.igem.org/2024/software-tools/aachen/-/tree/main/Transcriptomics> <content GitLab repository>>.
+
+
+To further analyse their biological significance, we examined both the genetic context and the functions of the associated proteins.
+
+
+<section Functional Genomics>
+
+Building on the gene annotation transfer, we utilized eggNOG-mapper to explore the functional roles of our candidate genes in more detail. Specifically, we aimed to confirm whether these genes were housekeeping genes, which are typically expressed consistently across different tissues – reflecting the stable transcriptional profiles we had observed.
+
+
+The functional annotations provided by eggNOG-mapper offered strong insights, with high-confidence matches supported by significant e-values. Many genes were linked to numerous Gene Ontology (GO) terms and KEGG Orthology entries, giving us a comprehensive view of their potential biological functions and reinforcing their suitability as constitutive parts in our research.
+
+
+To better understand the functions and interactions of these genes within the cell, we explored their GO annotations. We utilized the European Bioinformatics Institute's QuickGO tool <doi 10.1093/bioinformatics/btp536> to generate hierarchical overviews of the genes' associated functions. The GO terms were organized into categories representing <i Molecular Function, Biological Process>, and <i Cellular Component>, illustrating the relationships and hierarchies among them (Figure 6A).
+
+<img <url https://static.igem.wiki/teams/5088/wiki/lab/transcriptomics/functional.png> <caption <b Figure 6>: Functional annotation for the CLTC gene (Clathrin). A) Hierarchical overview of Gene Ontology (GO) terms associated with CLTC, predicted by eggNOG. GO terms are grouped into Molecular Function, Biological Process, and Cellular Component, showing their relationships and hierarchies. This visualization was generated using the EBI's QuickGO tool. B) Ribbon diagram summarizing high-level GO annotations for CLTC, with the color gradient (white to green) indicating the number of corresponding annotations, where darker shades represent higher values.>>
+
+
+However, the hierarchical GO views often included more detail than necessary, making them challenging to interpret effectively. Inspired by the GO ribbon visualization on UniProt, which provides a simplified summary of gene functions, we sought a similar approach for our candidate genes. Unfortunately, existing tools did not offer this type of visualization for non-model organisms like <i T. kok-saghyz>.
+
+
+To address this limitation, we developed a custom tool to map the GO terms of our candidate genes to the <el <url https://geneontology.org/docs/download-ontology/#subsets> <content Plant Slim Set>>, a condensed version of GO terms specifically tailored to highlight key functional categories in plants. This mapping allowed us to create ribbon diagrams summarizing the GO annotations across Biological Process, Molecular Function, and Cellular Component for each gene.
+
+
+The ribbon diagrams provided a clear and concise visualization of the functional profiles of our candidate genes. By using a color gradient to indicate the number of corresponding annotations – from lighter to darker shades – we could quickly assess the functional breadth and focus of each gene. This approach facilitated the identification of genes associated with fundamental cellular processes typical of housekeeping genes.
+
+
+<section Final Part Selection>
+Based on the functional genomics analysis and expression profiling, we finalized a <b selection of 20 genes> for inclusion in our toolbox. These genes exhibited large dynamic range, low variance across different tissues, and were associated with essential cellular functions, confirming their suitability as sources of constitutive regulatory elements.
+
+The selected genes were then prioritized for cloning and experimental validation. For each gene, we isolated or synthesized the upstream regulatory regions – including promoters and 5′ untranslated regions (UTRs) – and downstream elements such as 3′ UTRs and terminators. These regions are expected to contain the necessary cis-regulatory elements to drive stable and strong gene expression.
+
+By compiling this curated library of endogenous regulatory parts, we addressed a critical need in the genetic engineering of <i Taraxacum kok-saghyz>. The availability of diverse and well-characterized promoters and regulatory elements enables more sophisticated and precise genetic modifications, facilitating efforts to improve agricultural traits and rubber production in this promising species.
+
+<table
+    <row GenomeID | Protein Name | Description | VST Mean | VST SD | rlog Mean | rlog SD | CV >
+    <row TkA07G241230 | CUL1 | Cullin | 11.641 | 0.124 | 11.543 | 0.132 | 94.219 >
+    <row TkA02G508310 | GSK3B | Glycogen synthase kinase 3 | 13.212 | 0.144 | 13.180 | 0.147 | 91.691 >
+    <row TkA04G026380 | FKBP4_5 | FK506-binding protein 4/5 | 12.134 | 0.144 | 12.064 | 0.150 | 84.369 >
+    <row TkA01G185860 | PTI1 | Protein tyrosine kinase | 11.620 | 0.165 | 11.520 | 0.176 | 70.247 >
+    <row TkA02G352900 | EPS15 | Epidermal growth factor receptor substrate 15 | 11.493 | 0.182 | 11.384 | 0.195 | 63.119 >
+    <row TkA08G215380 | VPS4 | Vacuolar protein-sorting-associated protein 4 | 11.720 | 0.190 | 11.626 | 0.202 | 61.763 >
+    <row TkA08G257550 | EIF2S3 | Translation initiation factor 2 subunit 3 | 12.232 | 0.227 | 12.166 | 0.236 | 53.939 >
+    <row TkA02G546200 | MGRN1 | E3 ubiquitin-protein ligase | 12.049 | 0.236 | 11.974 | 0.247 | 51.153 >
+    <row TkA03G450310 | betB | Betaine-aldehyde dehydrogenase | 12.201 | 0.349 | 12.132 | 0.369 | 34.938 >
+    <row TkA03G585180 | pgm | Phosphoglucomutase | 13.056 | 0.387 | 13.018 | 0.395 | 33.723 >
+    <row TkA04G169950 | CLTC | Clathrin | 13.795 | 0.410 | 13.772 | 0.417 | 33.634 >
+    <row TkA07G266290 | PSMB6 | 20S proteasome subunit beta 1 | 11.603 | 0.353 | 11.499 | 0.380 | 32.906 >
+    <row TkA01G180680 | Tubulin | Tubulin | 13.488 | 0.447 | 13.460 | 0.454 | 30.205 >
+    <row TkA01G480700 | RPL28 | Large subunit ribosomal protein L28e | 12.703 | 0.424 | 12.655 | 0.435 | 29.971 >
+    <row TkA07G126340 | TM9SF2_4 | Transmembrane 9 superfamily member 2/4 | 12.147 | 0.413 | 12.076 | 0.435 | 29.382 >
+    <row TkA08G163170 | RPSA | Small subunit ribosomal protein SAe | 14.236 | 0.488 | 14.219 | 0.492 | 29.145 >
+    <row TkA07G104050 | RPL31 | Large subunit ribosomal protein L31e | 11.945 | 0.455 | 11.862 | 0.478 | 26.275 >
+    <row TkA02G572320 | RPL35A | Large subunit ribosomal protein L35Ae | 12.345 | 0.470 | 12.282 | 0.488 | 26.246 >
+    <row TkA03G346980 | EIF5A | Translation initiation factor 5A | 13.965 | 0.549 | 13.945 | 0.554 | 25.454 >
+    <row TkA05G069290 | ATP-synt | ATPase subunit gamma | 12.728 | 0.613 | 12.677 | 0.633 | 20.780 >
+    <caption <b Table 5>: The table presents selected parts along with VST and rlog transformation statistics, including mean, standard deviation (SD), and coefficient of variation (CV), as well as their corresponding protein annotation based on homology transfer.>
+>
+
+
+A comprehensive table (Table 5) lists the selected parts along with their identifiers, associated protein names, and key statistics such as mean expression levels, variance, and coefficient of variation (CV). This resource not only serves our current project but also contributes to the broader scientific community's efforts in plant synthetic biology and biotechnology.
+
+
+<section Outlook & Vision>
+While our pipeline was specifically designed and tested for the creation of constitutive regulatory elements in <i Taraxacum kok-saghyz>, its versatility offers exciting opportunities for broader applications. Notably, this methodology can be extended to identify <b tissue-specific promoters>, which would be particularly valuable for engineering agriculturally relevant traits.
+
+
+Adapting our pipeline for tissue-specific promoter discovery would involve adjusting the selection criteria to prioritize high expression in target tissues and minimal expression in non-target tissues. This approach would enable precise control over gene expression, reducing unintended effects in other tissues.
+
+
+To deepen our understanding of regulatory elements in TKS, integrating additional high-throughput sequencing techniques would be highly beneficial. Techniques such as Assay for Transposase-Accessible Chromatin using sequencing (ATAC-seq) <doi 10.1038/nmeth.2688> and Chromatin Immunoprecipitation sequencing (ChIP-seq) <doi 10.1126/science.1141319> could provide crucial insights into chromatin accessibility and transcription factor binding sites, respectively. This multi-omics approach would offer a more comprehensive view of gene regulation at multiple levels, helping to uncover the mechanisms that control gene expression in TKS.
+
+
+Moreover, generating larger datasets for TKS and related species would enhance the application of <b machine learning models> for understanding and predicting regulatory sequences <refs <doi 10.1093/bioadv/vbae074> <doi 10.1038/s41467-024-47744-0>>. Currently, these models are limited to a small number of well-studied species due to the scarcity of high-quality data. With sufficient data, machine learning algorithms could be trained to recognize complex regulatory patterns, including long-range interactions, such as distal enhancers that can regulate genes located up to 140 kilobases away, as observed with the bx1 gene in <i Zea mays> <doi 10.1093/jxb/erv192>.
+
+
+In conclusion, our work lays a foundation for expanding the tools available for <i T. kok-saghyz>. We hope that the tools we developed will not only facilitate the engineering of agriculturally important traits in TKS, but also serve as a valuable resource for the iGEM community, enabling future teams to leverage this system for a wide range of synthetic biology applications.
+
+
+<section Methods>
+<subsection Software Packages>
+All data processing and analysis were performed in containers using Docker version 4.21.1 with the base image <el <url https://hub.docker.com/r/continuumio/miniconda3> <content continuumio/miniconda3>>. Virtual environment files for all software used in our pipeline, including version numbers, have been uploaded to our GitLab repository. For the analysis, Python 3.10.5 and RStudio 2024.04.0 were used, along with the following packages: DESeq2, tidyverse, gplots, RColorBrewer, limma, ggbeeswarm, and patchwork.
+
+<subsection Data Availability>
+The data generated by this project is available on our <el <url https://gitlab.igem.org/2024/software-tools/aachen/-/tree/main/Transcriptomics> <content GitLab repository>>. This dataset includes all annotations, normalization data, quality control metrics, salmon pseudogene counts, and final statistical analysis.

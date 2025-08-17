@@ -1,0 +1,59 @@
+<header
+    <title Special Thanks>
+    <image https://static.igem.wiki/teams/5088/wiki/images/special-thanks/specialthanks-02.webp>
+    <parent /team>
+>
+
+
+This season we couldn't be happier to have René, Cedric, Burgy and Amanta guiding us with their advice through the season.
+To René we want to reserve a special thanks. He not only provided us with valuable feedback both in the project planning and while troubleshooting but furthermore he was always there to help out with questions. His ability to lend us an ear when it was most needed, even during his preparation for his defense, was truly impressive and gave the team confidence in both our project direction and experiment planning.
+While we were stressing out about occurring problems, Cedric with his calm presence offered helpful ideas when they were needed most. His ability to come up with creative ideas and figuring out how to implement them often left us speechless. Even though many ideas for side projects didn't germinate in the team, the dedication Cedric put into pushing them forward was always appreciated.
+Burgy was always eager to assist the team, consistently offering valuable support, especially when it comes to troubleshooting, implementation in the lab and proofreading texts, as he consistently contributes useful suggestions and innovative ideas.
+A huge shout-out also to our amazing Amanta, who was from the beginning there for us. Always spreading a great feeling in the team, helping us to learn crucial protocols and always having an open ear for our questions.
+
+
+<sec Incredible Support from Our PIs>
+
+This year we are extremely grateful to have the support of three outstanding PIs who guided us with great support and guidance through the season.
+
+
+Professor Anke Becker consistently offered valuable insights and recommendations. When the solution to complex problems wasn't always clear, her input reliably guided us in the right direction.
+
+
+Professor Felix Willmund was always our safety net, stepping in when things went wrong and kindly supported us to organize our first own lab space in the university.
+
+
+With Professor Lars Voll as our first PI our Team had amazing support in various meetings, contributing crucial questions and generously allowing us to use parts of his laboratory equipment. He was not only there for scientific questions but furthermore helped us with various iGEM organizational tasks.
+
+
+<sec A Space for Science>
+Our team is extremely grateful for the opportunity iGEM provided not just to implement scientific ideas, but to see them come to life in a project crafted from the ground up. It provided a chance to explore the full spectrum of a scientific journey – from the first project ideas, to research, experiment design, fundraising, design and communication. More than that, it brought together a vibrant community of students who are passionate about synthetic biology. A big shout-out also goes to the iGEM sponsors, who laid the foundation for iGEM projects to grow, thanks IDT, Twist Bioscience, GenScript, Asimov, Ginkgo Bioworks.
+We were especially thankful for the plant committee Meetup, meeting some judges and getting feedback to implement early on in the season. Furthermore, it was awesome to meet other teams participating in the plant village. It is truly amazing to see this village grow.
+
+
+
+<sec Some People to Be Extra Thankful for>
+
+We want to express our outstanding gratitude to Professor Dirk Prüfer for not only inviting us to his laboratory and giving us insights to his research but furthermore always helping us out with occurring problems and even providing us with seeds of <italic Taraxakum kok-saghz>.
+
+Professor Katharina Bürstenbinder and her AG were so generous to help us out in the last steps of our project with giving us access to their fluorescence bino that provided the foundation to our achieved results.
+We truly appreciate the university workgroups that generously provided us with the lab space crucial for our project. In particular, we are deeply thankful to Professor Lars Voll, and Professor Felix Willmund for granting us access to their labs and equipment. We are also immensely grateful to the members of their teams, especially Christiane Rohrbach and Jeanette Schermuly whose support and guidance were invaluable throughout our research.
+In the last few weeks of our project, we had difficulties writing so many texts for the wiki that needed to be reviewed, but Peter Emelin jumped in to give us feedback. He also always had good advice and was a great support to our team.
+
+
+
+
+<sec Meet-Ups to Get the iGEM Feeling>
+Our team was excited to attend the Bielefeld meet-up early in the season. This event not only offered a fun experience but also showcased a variety of inspiring projects within the iGEM community. We gained valuable feedback on our project from judges, which helped us refine our approach. The workshops provided insights into the diverse fields represented in iGEM, equipping us for the challenges ahead. A big thanks to the iGEM team Bielefeld, Frankfurt and Hamburg for organizing this fantastic event!
+The Münster meet-up energized us as we entered the final phase of our project. It was exciting and motivating to see the progress of other teams in their results and lab work, and to hear in a variety of inspiring talks about the broad field of synthetic biology. We were also inspired by the emergence of innovative projects, motivating us as we approached the culmination of our iGEM journey. We want to thank the iGEM team Münster for organizing this amazing event.
+
+
+
+
+<sec Münster Collaboration>
+Early in the planning phase of our 2024 project, we aimed to establish <italic Taraxacum kok-saghyz> as a novel model plant chassis for the iGEM community, due to its unique ability to produce natural rubber in its roots. We believe research on this plant chassis is crucial for a more sustainable future.
+During our research, we were fortunate to connect with Professor Dirk Prüfer, a leading expert in <i T. kok-saghyz> research, who invited us to his laboratory.
+While in Münster, we also met with the <el <url https://2024.igem.wiki/unimuenster/> <content iGEM Team Münster>> to exchange project ideas. From this meeting team members of the iGEM team Münster shared their personal experience with this plant chassis and kindly provided protocols. In exchange, we provided iGEM Münster with the <i Rhizobium rhizogenes> K599 strain and detailed protocol information on plant transformation, which included optimization hints and strain-specific insights that <el <url https://2023.igem.wiki/aachen/experiments> <content iGEM Aachen 2023>> had developed.
+
+
+We are grateful to have fostered such a meaningful partnership, which has allowed us to move forward confidently with our project. Collaborations like this not only strengthen our research but also embody the collaborative spirit of the iGEM community.

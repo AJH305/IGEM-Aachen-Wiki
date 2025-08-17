@@ -1,0 +1,63 @@
+<header
+    <title Achievements>
+    <subtitle Our Teams Achievements at the Grand Jamboree 2024>
+    <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/achievements-header.webp>
+    <parent /team>
+>
+
+The Grand Jamboree 2024 was an unforgettable experience for our team, filled with challenges, learning opportunities, and incredible moments of joy.
+We are deeply honored to have received recognition for our hard work and creativity, and we extend our heartfelt gratitude to the judges and fellow iGEMers who made this event so special.
+
+<sec Awards & Special Prizes>
+
+At the Grand Jamboree, our team's dedication and innovation were recognized with several prestigious awards.
+Each of these honors reflects the collective effort of our <l <path /team> <content team members, PIs, instructors, advisors>>, <l <path /team/special-thanks> <content supporters>> and <l <path /team/sponsors> <content sponsors>>.
+We are incredibly proud of these achievements and grateful for the opportunity to showcase our project on the global stage.
+
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/biobrick-overgrad.webp>
+        <title Grand Prize Winner>
+        <text Overgrad>
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/agriculture.webp>
+        <title Best Agriculture Project>
+        <text Undergrad & Overgrad>
+    >
+>
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/part-collection.webp>
+        <title Best Part Collection>
+        <text Overgrad>
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/plant-synthetic-biology.webp>
+        <title Best Plant Synthetic Biology>
+        <text Overgrad>
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/wiki.webp>
+        <title Best Wiki>
+        <text Overgrad>
+    >
+>
+
+<sec Nominations>
+
+In addition to the awards we received, our project was also nominated in several other categories.
+These nominations highlight the breadth and depth of our team's work, and we are incredibly thankful for this recognition.
+
+<blockblock
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/integrated-human-practices.webp>
+        <title Best Integrated Human Practices>
+        <text Overgrad>
+    >
+    <block
+        <image https://static.igem.wiki/teams/5088/wiki/images/team/achievements/presentation.webp>
+        <title Best Presentation>
+        <text Overgrad>
+    >
+>
